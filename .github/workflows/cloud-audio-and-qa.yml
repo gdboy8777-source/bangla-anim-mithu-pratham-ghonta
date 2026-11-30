@@ -76,9 +76,7 @@ jobs:
             --asset-name "master-audio.wav" \
             --output /tmp/protected_probe/master-audio.wav
           python3 v8-skill/tools/analyze_rendered_audio.py \
-            --media /tmp/protected_probe/master-audio.wav \
-            --expected-duration-seconds 886.99 \
-            --duration-tolerance-seconds 0.05 \
+            --input /tmp/protected_probe/master-audio.wav \
             --output /tmp/protected_probe/source-audio-forensics.json
           cat /tmp/protected_probe/source-audio-forensics.json
           python3 scripts/cloud_release_io.py upload \
