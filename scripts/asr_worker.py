@@ -74,6 +74,11 @@ def main() -> int:
         subprocess.run(cmd, check=True)
 
         from faster_whisper import WhisperModel
+        import numpy as np
+
+        with wave.open(str(slice_wav), "rb") as wf_slice:
+            pcm_bytes = wf_slice.readframes(wf_slice.getnframes())
+        audio_np = np.frombuffer(pcm_bytes, dtype=np.int16).astype(np.float32) / 32768.0
 
         model = WhisperModel(
             args.model,
@@ -82,7 +87,7 @@ def main() -> int:
             cpu_threads=args.threads,
         )
         segments_iter, info = model.transcribe(
-            str(slice_wav),
+            audio_np,
             language="bn",
             task="transcribe",
             beam_size=5,
