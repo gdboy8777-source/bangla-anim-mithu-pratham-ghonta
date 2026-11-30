@@ -60,7 +60,7 @@ jobs:
           python3 v8-skill/tools/tests/test_validators.py
           python3 v8-skill/tools/tests/test_v6_validators.py
           python3 v8-skill/tools/tests/test_v8_validators.py
-          pip install --quiet jsonschema referencing
+          pip install --quiet -r v8-skill/tools/requirements-video-audit.txt
           python3 v8-skill/tools/validate_schema_templates.py --root v8-skill
           python3 v8-skill/tools/tests/test_v7_validators.py
 
