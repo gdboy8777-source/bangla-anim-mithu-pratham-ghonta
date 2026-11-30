@@ -53,3 +53,8 @@ public/*.webm
 *storyboard*.md
 *aligned-production-bundle*
 *final-deliverable*
+
+# Never ignore audited public V8 skill package documentation/schemas/tools
+!v8-skill/
+!v8-skill/**
+

@@ -35,6 +35,13 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install FFmpeg
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq --no-install-recommends ffmpeg
+          fi
+
       - name: Live Cloud Runner Hardware & Environment Probe
         run: |
           echo "=== LIVE GITHUB ACTIONS RUNNER PROBE ==="
@@ -50,12 +57,12 @@ jobs:
         run: |
           python3 v8-skill/tools/validate_package.py --root v8-skill
           python3 v8-skill/tools/validate_public_repo_policy.py --root .
-          python3 -m unittest v8-skill/tools/test_validators.py
-          python3 -m unittest v8-skill/tools/test_v6_validators.py
-          python3 -m unittest v8-skill/tools/test_v8_validators.py
+          python3 v8-skill/tools/tests/test_validators.py
+          python3 v8-skill/tools/tests/test_v6_validators.py
+          python3 v8-skill/tools/tests/test_v8_validators.py
           pip install --quiet jsonschema referencing
           python3 v8-skill/tools/validate_schema_templates.py --root v8-skill
-          python3 -m unittest v8-skill/tools/test_v7_validators.py
+          python3 v8-skill/tools/tests/test_v7_validators.py
 
       - name: Download Master Audio from Draft Release & Run Forensic Probe
         env:
@@ -111,8 +118,12 @@ jobs:
           restore-keys: |
             faster-whisper-medium-v1-
 
-      - name: Install faster-whisper
+      - name: Install FFmpeg & faster-whisper
         run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq --no-install-recommends ffmpeg
+          fi
           pip install --quiet faster-whisper==1.1.1
 
       - name: Run Bengali Word-Timestamp Extraction for Chunk ${{ matrix.chunk }}
