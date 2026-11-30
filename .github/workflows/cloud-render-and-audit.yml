@@ -1,0 +1,146 @@
+name: Cloud 20-Way Parallel Remotion Render and V8 Forensic Audit
+
+on:
+  workflow_dispatch:
+    inputs:
+      input_release_id:
+        description: "Numeric ID of unpublished draft release holding protected input assets"
+        required: true
+        type: string
+      work_release_id:
+        description: "Numeric ID of unpublished draft release for rendered chunks and final artifacts"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cloud-render-audit-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  static-gates:
+    name: V8 Static Policy, Dependency Lock & TypeScript Gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@39370e3970a6d050c480ffad4ff0ed4d3fdee5af
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@0b93645e9fea7318ecaed2b359559ac225c90a2b
+        with:
+          python-version: "3.12"
+
+      - name: Install locked npm dependencies
+        run: npm ci
+
+      - name: Run V8 Static Repo & Remotion Source Gates
+        run: |
+          npm run typecheck
+          (cd v8-skill && python3 tools/validate_package.py)
+          python3 v8-skill/tools/validate_dependency_lock.py --root .
+          python3 v8-skill/tools/validate_public_repo_policy.py --root .
+          python3 v8-skill/tools/validate_remotion_source_policy.py --root . --paths src
+          python3 v8-skill/tools/scan_svg_ids.py --root src --strict
+          python3 v8-skill/tools/validate_timeline_contract.py --input src/data/timeline.sanitized.json
+          python3 v8-skill/tools/validate_timeline_strobe.py --input src/data/timeline.sanitized.json
+          python3 v8-skill/tools/validate_lipsync_coverage.py --timeline src/data/timeline.sanitized.json --lipsync src/data/lipsync.sanitized.json
+
+  render-chunks:
+    name: Parallel Remotion 1080p24 Chunk ${{ matrix.chunk }}
+    needs: static-gates
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: true
+      max-parallel: 20
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@39370e3970a6d050c480ffad4ff0ed4d3fdee5af
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@0b93645e9fea7318ecaed2b359559ac225c90a2b
+        with:
+          python-version: "3.12"
+
+      - name: Install Bengali Noto fonts, FFmpeg & Headless Chromium libraries
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends \
+            ffmpeg fontconfig fonts-noto-core fonts-beng \
+            libnss3 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1
+          sudo apt-get install -y -qq --no-install-recommends \
+            libatk1.0-0t64 libatk-bridge2.0-0t64 libcups2t64 libasound2t64 || \
+          sudo apt-get install -y -qq --no-install-recommends \
+            libatk1.0-0 libatk-bridge2.0-0 libcups2 libasound2
+          fc-cache -fv >/dev/null 2>&1 || true
+
+      - name: Install locked npm dependencies & ensure Remotion Headless Shell
+        run: |
+          npm ci
+          npx remotion browser ensure
+
+      - name: Render Chunk ${{ matrix.chunk }} and Upload to Draft Release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/render_chunk_worker.py \
+            --repo "${{ github.repository }}" \
+            --work-release-id "${{ inputs.work_release_id }}" \
+            --chunk-index "${{ matrix.chunk }}" \
+            --num-chunks 20 \
+            --total-frames 21288 \
+            --fps 24
+
+  assemble-and-audit:
+    name: Lossless Concat, -16 LUFS Master Mix & Two-Wave/Five-Wave Forensic Audit
+    needs: render-chunks
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@0b93645e9fea7318ecaed2b359559ac225c90a2b
+        with:
+          python-version: "3.12"
+
+      - name: Install FFmpeg & Pinned Video/Audio Forensic Requirements
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends ffmpeg fonts-noto-core
+          python3 -m pip install --upgrade pip
+          python3 -m pip install -r v8-skill/tools/requirements-video-audit.txt
+
+      - name: Assemble Full Film, Master Audio & Run V8 Forensic Gate Suite
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/assemble_and_forensic_audit.py \
+            --repo "${{ github.repository }}" \
+            --input-release-id "${{ inputs.input_release_id }}" \
+            --work-release-id "${{ inputs.work_release_id }}" \
+            --num-chunks 20 \
+            --total-frames 21288 \
+            --fps 24

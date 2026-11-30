@@ -1,0 +1,2997 @@
+{
+  "schemaVersion": "8.0.0",
+  "projectId": "mithu-pratham-ghonta",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "audioDurationSeconds": 886.99,
+  "durationFrames": 21288,
+  "quantizationDeltaSeconds": 0.01,
+  "titleSpokenInAudio": true,
+  "titleEndSec": 4.35,
+  "intentionalGaps": [],
+  "shots": [
+    {
+      "id": "SHOT_001",
+      "shotId": "SHOT_001",
+      "sequenceId": "SEQ_01",
+      "locationId": "LOC_SCHOOL_EXT",
+      "lineIds": [
+        "L002"
+      ],
+      "startFrame": 0,
+      "endFrame": 409,
+      "durationFrames": 409,
+      "durationSeconds": 17.0417,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_001",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_001 in SEQ_01 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_002",
+      "shotId": "SHOT_002",
+      "sequenceId": "SEQ_01",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L003"
+      ],
+      "startFrame": 409,
+      "endFrame": 460,
+      "durationFrames": 51,
+      "durationSeconds": 2.125,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_002",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_002 in SEQ_01 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_003",
+      "shotId": "SHOT_003",
+      "sequenceId": "SEQ_01",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L004"
+      ],
+      "startFrame": 460,
+      "endFrame": 566,
+      "durationFrames": 106,
+      "durationSeconds": 4.4167,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_003",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_003 in SEQ_01 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_004",
+      "shotId": "SHOT_004",
+      "sequenceId": "SEQ_01",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L005"
+      ],
+      "startFrame": 566,
+      "endFrame": 713,
+      "durationFrames": 147,
+      "durationSeconds": 6.125,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_004",
+      "speakerId": "teacher",
+      "activeDialogueSpeakers": [
+        "teacher"
+      ],
+      "editRationale": "Script-locked shot SHOT_004 in SEQ_01 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_005",
+      "shotId": "SHOT_005",
+      "sequenceId": "SEQ_01",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L006",
+        "L007"
+      ],
+      "startFrame": 713,
+      "endFrame": 973,
+      "durationFrames": 260,
+      "durationSeconds": 10.8333,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_005",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_005 in SEQ_01 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_006",
+      "shotId": "SHOT_006",
+      "sequenceId": "SEQ_02",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L008"
+      ],
+      "startFrame": 973,
+      "endFrame": 1067,
+      "durationFrames": 94,
+      "durationSeconds": 3.9167,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_006",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_006 in SEQ_02 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_007",
+      "shotId": "SHOT_007",
+      "sequenceId": "SEQ_02",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L008"
+      ],
+      "startFrame": 1067,
+      "endFrame": 1168,
+      "durationFrames": 101,
+      "durationSeconds": 4.2083,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_007",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_007 in SEQ_02 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_008",
+      "shotId": "SHOT_008",
+      "sequenceId": "SEQ_02",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L009"
+      ],
+      "startFrame": 1168,
+      "endFrame": 1360,
+      "durationFrames": 192,
+      "durationSeconds": 8.0,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_008",
+      "speakerId": "teacher",
+      "activeDialogueSpeakers": [
+        "teacher"
+      ],
+      "editRationale": "Script-locked shot SHOT_008 in SEQ_02 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_009",
+      "shotId": "SHOT_009",
+      "sequenceId": "SEQ_02",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L010"
+      ],
+      "startFrame": 1360,
+      "endFrame": 1455,
+      "durationFrames": 95,
+      "durationSeconds": 3.9583,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_009",
+      "speakerId": "mithu",
+      "activeDialogueSpeakers": [
+        "mithu"
+      ],
+      "editRationale": "Script-locked shot SHOT_009 in SEQ_02 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_010",
+      "shotId": "SHOT_010",
+      "sequenceId": "SEQ_02",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L011",
+        "L012",
+        "L013"
+      ],
+      "startFrame": 1455,
+      "endFrame": 1758,
+      "durationFrames": 303,
+      "durationSeconds": 12.625,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_010",
+      "speakerId": "ensemble",
+      "activeDialogueSpeakers": [
+        "teacher",
+        "mithu"
+      ],
+      "editRationale": "Script-locked shot SHOT_010 in SEQ_02 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_011",
+      "shotId": "SHOT_011",
+      "sequenceId": "SEQ_03",
+      "locationId": "LOC_MITHU_HOME",
+      "lineIds": [
+        "L014"
+      ],
+      "startFrame": 1758,
+      "endFrame": 1885,
+      "durationFrames": 127,
+      "durationSeconds": 5.2917,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_011",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_011 in SEQ_03 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_012",
+      "shotId": "SHOT_012",
+      "sequenceId": "SEQ_03",
+      "locationId": "LOC_BUS_STAND_MARKET",
+      "lineIds": [
+        "L014"
+      ],
+      "startFrame": 1885,
+      "endFrame": 1997,
+      "durationFrames": 112,
+      "durationSeconds": 4.6667,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_012",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_012 in SEQ_03 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_013",
+      "shotId": "SHOT_013",
+      "sequenceId": "SEQ_03",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L015"
+      ],
+      "startFrame": 1997,
+      "endFrame": 2167,
+      "durationFrames": 170,
+      "durationSeconds": 7.0833,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_013",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_013 in SEQ_03 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_014",
+      "shotId": "SHOT_014",
+      "sequenceId": "SEQ_03",
+      "locationId": "LOC_MITHU_HOME",
+      "lineIds": [
+        "L016"
+      ],
+      "startFrame": 2167,
+      "endFrame": 2288,
+      "durationFrames": 121,
+      "durationSeconds": 5.0417,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_014",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_014 in SEQ_03 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_015",
+      "shotId": "SHOT_015",
+      "sequenceId": "SEQ_03",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L017",
+        "L018",
+        "L019"
+      ],
+      "startFrame": 2288,
+      "endFrame": 2705,
+      "durationFrames": 417,
+      "durationSeconds": 17.375,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_015",
+      "speakerId": "ensemble",
+      "activeDialogueSpeakers": [
+        "rehana",
+        "narrator_mother"
+      ],
+      "editRationale": "Script-locked shot SHOT_015 in SEQ_03 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_016",
+      "shotId": "SHOT_016",
+      "sequenceId": "SEQ_04",
+      "locationId": "LOC_MITHU_HOME",
+      "lineIds": [
+        "L020"
+      ],
+      "startFrame": 2705,
+      "endFrame": 2773,
+      "durationFrames": 68,
+      "durationSeconds": 2.8333,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_016",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_016 in SEQ_04 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_017",
+      "shotId": "SHOT_017",
+      "sequenceId": "SEQ_04",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L020"
+      ],
+      "startFrame": 2773,
+      "endFrame": 2839,
+      "durationFrames": 66,
+      "durationSeconds": 2.75,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_017",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_017 in SEQ_04 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_018",
+      "shotId": "SHOT_018",
+      "sequenceId": "SEQ_04",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L020"
+      ],
+      "startFrame": 2839,
+      "endFrame": 2888,
+      "durationFrames": 49,
+      "durationSeconds": 2.0417,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_018",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_018 in SEQ_04 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_019",
+      "shotId": "SHOT_019",
+      "sequenceId": "SEQ_04",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L021"
+      ],
+      "startFrame": 2888,
+      "endFrame": 2969,
+      "durationFrames": 81,
+      "durationSeconds": 3.375,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_019",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_019 in SEQ_04 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_020",
+      "shotId": "SHOT_020",
+      "sequenceId": "SEQ_04",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L021",
+        "L022"
+      ],
+      "startFrame": 2969,
+      "endFrame": 3103,
+      "durationFrames": 134,
+      "durationSeconds": 5.5833,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_020",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_020 in SEQ_04 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_021",
+      "shotId": "SHOT_021",
+      "sequenceId": "SEQ_04",
+      "locationId": "LOC_BUS_STAND_MARKET",
+      "lineIds": [
+        "L022",
+        "L023"
+      ],
+      "startFrame": 3103,
+      "endFrame": 3261,
+      "durationFrames": 158,
+      "durationSeconds": 6.5833,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_021",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_021 in SEQ_04 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_022",
+      "shotId": "SHOT_022",
+      "sequenceId": "SEQ_04",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L024",
+        "L025"
+      ],
+      "startFrame": 3261,
+      "endFrame": 3442,
+      "durationFrames": 181,
+      "durationSeconds": 7.5417,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_022",
+      "speakerId": "customer",
+      "activeDialogueSpeakers": [
+        "customer"
+      ],
+      "editRationale": "Script-locked shot SHOT_022 in SEQ_04 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_023",
+      "shotId": "SHOT_023",
+      "sequenceId": "SEQ_04",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L025"
+      ],
+      "startFrame": 3442,
+      "endFrame": 3565,
+      "durationFrames": 123,
+      "durationSeconds": 5.125,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_023",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_023 in SEQ_04 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_024",
+      "shotId": "SHOT_024",
+      "sequenceId": "SEQ_04",
+      "locationId": "LOC_BUS_STAND_MARKET",
+      "lineIds": [
+        "L026",
+        "L027"
+      ],
+      "startFrame": 3565,
+      "endFrame": 3795,
+      "durationFrames": 230,
+      "durationSeconds": 9.5833,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_024",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_024 in SEQ_04 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_025",
+      "shotId": "SHOT_025",
+      "sequenceId": "SEQ_05",
+      "locationId": "LOC_SCHOOL_EXT",
+      "lineIds": [
+        "L028"
+      ],
+      "startFrame": 3795,
+      "endFrame": 3921,
+      "durationFrames": 126,
+      "durationSeconds": 5.25,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_025",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_025 in SEQ_05 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_026",
+      "shotId": "SHOT_026",
+      "sequenceId": "SEQ_05",
+      "locationId": "LOC_MITHU_HOME",
+      "lineIds": [
+        "L029"
+      ],
+      "startFrame": 3921,
+      "endFrame": 4076,
+      "durationFrames": 155,
+      "durationSeconds": 6.4583,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_026",
+      "speakerId": "mithu",
+      "activeDialogueSpeakers": [
+        "mithu"
+      ],
+      "editRationale": "Script-locked shot SHOT_026 in SEQ_05 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_027",
+      "shotId": "SHOT_027",
+      "sequenceId": "SEQ_05",
+      "locationId": "LOC_MITHU_HOME",
+      "lineIds": [
+        "L030",
+        "L031"
+      ],
+      "startFrame": 4076,
+      "endFrame": 4296,
+      "durationFrames": 220,
+      "durationSeconds": 9.1667,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_027",
+      "speakerId": "mithu",
+      "activeDialogueSpeakers": [
+        "mithu"
+      ],
+      "editRationale": "Script-locked shot SHOT_027 in SEQ_05 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_028",
+      "shotId": "SHOT_028",
+      "sequenceId": "SEQ_05",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L032"
+      ],
+      "startFrame": 4296,
+      "endFrame": 4412,
+      "durationFrames": 116,
+      "durationSeconds": 4.8333,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_028",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_028 in SEQ_05 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_029",
+      "shotId": "SHOT_029",
+      "sequenceId": "SEQ_05",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L033"
+      ],
+      "startFrame": 4412,
+      "endFrame": 4606,
+      "durationFrames": 194,
+      "durationSeconds": 8.0833,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_029",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_029 in SEQ_05 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_030",
+      "shotId": "SHOT_030",
+      "sequenceId": "SEQ_05",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L034",
+        "L035",
+        "L036"
+      ],
+      "startFrame": 4606,
+      "endFrame": 4849,
+      "durationFrames": 243,
+      "durationSeconds": 10.125,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_030",
+      "speakerId": "mithu",
+      "activeDialogueSpeakers": [
+        "mithu"
+      ],
+      "editRationale": "Script-locked shot SHOT_030 in SEQ_05 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_031",
+      "shotId": "SHOT_031",
+      "sequenceId": "SEQ_05",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L037"
+      ],
+      "startFrame": 4849,
+      "endFrame": 5132,
+      "durationFrames": 283,
+      "durationSeconds": 11.7917,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_031",
+      "speakerId": "mithu",
+      "activeDialogueSpeakers": [
+        "mithu"
+      ],
+      "editRationale": "Script-locked shot SHOT_031 in SEQ_05 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_032",
+      "shotId": "SHOT_032",
+      "sequenceId": "SEQ_05",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L038",
+        "L039"
+      ],
+      "startFrame": 5132,
+      "endFrame": 5403,
+      "durationFrames": 271,
+      "durationSeconds": 11.2917,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_032",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_032 in SEQ_05 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_033",
+      "shotId": "SHOT_033",
+      "sequenceId": "SEQ_06",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L040",
+        "L041"
+      ],
+      "startFrame": 5403,
+      "endFrame": 5607,
+      "durationFrames": 204,
+      "durationSeconds": 8.5,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_033",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_033 in SEQ_06 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_034",
+      "shotId": "SHOT_034",
+      "sequenceId": "SEQ_06",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L041"
+      ],
+      "startFrame": 5607,
+      "endFrame": 5733,
+      "durationFrames": 126,
+      "durationSeconds": 5.25,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_034",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_034 in SEQ_06 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_035",
+      "shotId": "SHOT_035",
+      "sequenceId": "SEQ_06",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L042",
+        "L043",
+        "L044"
+      ],
+      "startFrame": 5733,
+      "endFrame": 6051,
+      "durationFrames": 318,
+      "durationSeconds": 13.25,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_035",
+      "speakerId": "teacher",
+      "activeDialogueSpeakers": [
+        "teacher"
+      ],
+      "editRationale": "Script-locked shot SHOT_035 in SEQ_06 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_036",
+      "shotId": "SHOT_036",
+      "sequenceId": "SEQ_06",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L045"
+      ],
+      "startFrame": 6051,
+      "endFrame": 6183,
+      "durationFrames": 132,
+      "durationSeconds": 5.5,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_036",
+      "speakerId": "mithu",
+      "activeDialogueSpeakers": [
+        "mithu"
+      ],
+      "editRationale": "Script-locked shot SHOT_036 in SEQ_06 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_037",
+      "shotId": "SHOT_037",
+      "sequenceId": "SEQ_06",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L046"
+      ],
+      "startFrame": 6183,
+      "endFrame": 6327,
+      "durationFrames": 144,
+      "durationSeconds": 6.0,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_037",
+      "speakerId": "teacher",
+      "activeDialogueSpeakers": [
+        "teacher"
+      ],
+      "editRationale": "Script-locked shot SHOT_037 in SEQ_06 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_038",
+      "shotId": "SHOT_038",
+      "sequenceId": "SEQ_06",
+      "locationId": "LOC_BUS_STAND_MARKET",
+      "lineIds": [
+        "L047",
+        "L048"
+      ],
+      "startFrame": 6327,
+      "endFrame": 6664,
+      "durationFrames": 337,
+      "durationSeconds": 14.0417,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_038",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_038 in SEQ_06 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_039",
+      "shotId": "SHOT_039",
+      "sequenceId": "SEQ_06",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L049"
+      ],
+      "startFrame": 6664,
+      "endFrame": 6964,
+      "durationFrames": 300,
+      "durationSeconds": 12.5,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_039",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_039 in SEQ_06 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_040",
+      "shotId": "SHOT_040",
+      "sequenceId": "SEQ_07",
+      "locationId": "LOC_SCHOOL_EXT",
+      "lineIds": [
+        "L050",
+        "L051"
+      ],
+      "startFrame": 6964,
+      "endFrame": 7175,
+      "durationFrames": 211,
+      "durationSeconds": 8.7917,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_040",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_040 in SEQ_07 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_041",
+      "shotId": "SHOT_041",
+      "sequenceId": "SEQ_07",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L052",
+        "L053"
+      ],
+      "startFrame": 7175,
+      "endFrame": 7368,
+      "durationFrames": 193,
+      "durationSeconds": 8.0417,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_041",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_041 in SEQ_07 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_042",
+      "shotId": "SHOT_042",
+      "sequenceId": "SEQ_07",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L054",
+        "L055"
+      ],
+      "startFrame": 7368,
+      "endFrame": 7649,
+      "durationFrames": 281,
+      "durationSeconds": 11.7083,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_042",
+      "speakerId": "teacher",
+      "activeDialogueSpeakers": [
+        "teacher"
+      ],
+      "editRationale": "Script-locked shot SHOT_042 in SEQ_07 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_043",
+      "shotId": "SHOT_043",
+      "sequenceId": "SEQ_07",
+      "locationId": "LOC_BUS_STAND_MARKET",
+      "lineIds": [
+        "L056"
+      ],
+      "startFrame": 7649,
+      "endFrame": 7776,
+      "durationFrames": 127,
+      "durationSeconds": 5.2917,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_043",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_043 in SEQ_07 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_044",
+      "shotId": "SHOT_044",
+      "sequenceId": "SEQ_07",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L057",
+        "L058",
+        "L059"
+      ],
+      "startFrame": 7776,
+      "endFrame": 8115,
+      "durationFrames": 339,
+      "durationSeconds": 14.125,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_044",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_044 in SEQ_07 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_045",
+      "shotId": "SHOT_045",
+      "sequenceId": "SEQ_07",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L060"
+      ],
+      "startFrame": 8115,
+      "endFrame": 8395,
+      "durationFrames": 280,
+      "durationSeconds": 11.6667,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_045",
+      "speakerId": "rehana",
+      "activeDialogueSpeakers": [
+        "rehana"
+      ],
+      "editRationale": "Script-locked shot SHOT_045 in SEQ_07 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_046",
+      "shotId": "SHOT_046",
+      "sequenceId": "SEQ_07",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L061",
+        "L062"
+      ],
+      "startFrame": 8395,
+      "endFrame": 8581,
+      "durationFrames": 186,
+      "durationSeconds": 7.75,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_046",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_046 in SEQ_07 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_047",
+      "shotId": "SHOT_047",
+      "sequenceId": "SEQ_07",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L063",
+        "L064"
+      ],
+      "startFrame": 8581,
+      "endFrame": 8734,
+      "durationFrames": 153,
+      "durationSeconds": 6.375,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_047",
+      "speakerId": "mithu",
+      "activeDialogueSpeakers": [
+        "mithu"
+      ],
+      "editRationale": "Script-locked shot SHOT_047 in SEQ_07 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_048",
+      "shotId": "SHOT_048",
+      "sequenceId": "SEQ_07",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L065"
+      ],
+      "startFrame": 8734,
+      "endFrame": 8849,
+      "durationFrames": 115,
+      "durationSeconds": 4.7917,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_048",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_048 in SEQ_07 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_049",
+      "shotId": "SHOT_049",
+      "sequenceId": "SEQ_07",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L066",
+        "L067"
+      ],
+      "startFrame": 8849,
+      "endFrame": 9162,
+      "durationFrames": 313,
+      "durationSeconds": 13.0417,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_049",
+      "speakerId": "mithu",
+      "activeDialogueSpeakers": [
+        "mithu"
+      ],
+      "editRationale": "Script-locked shot SHOT_049 in SEQ_07 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_050",
+      "shotId": "SHOT_050",
+      "sequenceId": "SEQ_07",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L068",
+        "L069",
+        "L070",
+        "L071",
+        "L072"
+      ],
+      "startFrame": 9162,
+      "endFrame": 9741,
+      "durationFrames": 579,
+      "durationSeconds": 24.125,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_050",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_050 in SEQ_07 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_051",
+      "shotId": "SHOT_051",
+      "sequenceId": "SEQ_07",
+      "locationId": "LOC_BUS_STAND_MARKET",
+      "lineIds": [
+        "L073"
+      ],
+      "startFrame": 9741,
+      "endFrame": 9887,
+      "durationFrames": 146,
+      "durationSeconds": 6.0833,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_051",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_051 in SEQ_07 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_052",
+      "shotId": "SHOT_052",
+      "sequenceId": "SEQ_08",
+      "locationId": "LOC_MEETING_ROOM",
+      "lineIds": [
+        "L074"
+      ],
+      "startFrame": 9887,
+      "endFrame": 10017,
+      "durationFrames": 130,
+      "durationSeconds": 5.4167,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_052",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_052 in SEQ_08 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_053",
+      "shotId": "SHOT_053",
+      "sequenceId": "SEQ_08",
+      "locationId": "LOC_MEETING_ROOM",
+      "lineIds": [
+        "L075"
+      ],
+      "startFrame": 10017,
+      "endFrame": 10167,
+      "durationFrames": 150,
+      "durationSeconds": 6.25,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_053",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_053 in SEQ_08 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_054",
+      "shotId": "SHOT_054",
+      "sequenceId": "SEQ_08",
+      "locationId": "LOC_MEETING_ROOM",
+      "lineIds": [
+        "L076",
+        "L077"
+      ],
+      "startFrame": 10167,
+      "endFrame": 10401,
+      "durationFrames": 234,
+      "durationSeconds": 9.75,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_054",
+      "speakerId": "head_teacher",
+      "activeDialogueSpeakers": [
+        "head_teacher"
+      ],
+      "editRationale": "Script-locked shot SHOT_054 in SEQ_08 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_055",
+      "shotId": "SHOT_055",
+      "sequenceId": "SEQ_08",
+      "locationId": "LOC_MEETING_ROOM",
+      "lineIds": [
+        "L078"
+      ],
+      "startFrame": 10401,
+      "endFrame": 10590,
+      "durationFrames": 189,
+      "durationSeconds": 7.875,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_055",
+      "speakerId": "second_teacher",
+      "activeDialogueSpeakers": [
+        "second_teacher"
+      ],
+      "editRationale": "Script-locked shot SHOT_055 in SEQ_08 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_056",
+      "shotId": "SHOT_056",
+      "sequenceId": "SEQ_08",
+      "locationId": "LOC_MEETING_ROOM",
+      "lineIds": [
+        "L079"
+      ],
+      "startFrame": 10590,
+      "endFrame": 10946,
+      "durationFrames": 356,
+      "durationSeconds": 14.8333,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_056",
+      "speakerId": "rehana",
+      "activeDialogueSpeakers": [
+        "rehana"
+      ],
+      "editRationale": "Script-locked shot SHOT_056 in SEQ_08 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_057",
+      "shotId": "SHOT_057",
+      "sequenceId": "SEQ_08",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L080"
+      ],
+      "startFrame": 10946,
+      "endFrame": 11052,
+      "durationFrames": 106,
+      "durationSeconds": 4.4167,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_057",
+      "speakerId": "rehana",
+      "activeDialogueSpeakers": [
+        "rehana"
+      ],
+      "editRationale": "Script-locked shot SHOT_057 in SEQ_08 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_058",
+      "shotId": "SHOT_058",
+      "sequenceId": "SEQ_08",
+      "locationId": "LOC_MEETING_ROOM",
+      "lineIds": [
+        "L081",
+        "L082",
+        "L083"
+      ],
+      "startFrame": 11052,
+      "endFrame": 11519,
+      "durationFrames": 467,
+      "durationSeconds": 19.4583,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_058",
+      "speakerId": "ensemble",
+      "activeDialogueSpeakers": [
+        "second_teacher",
+        "rehana"
+      ],
+      "editRationale": "Script-locked shot SHOT_058 in SEQ_08 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_059",
+      "shotId": "SHOT_059",
+      "sequenceId": "SEQ_08",
+      "locationId": "LOC_MEETING_ROOM",
+      "lineIds": [
+        "L084",
+        "L085"
+      ],
+      "startFrame": 11519,
+      "endFrame": 11746,
+      "durationFrames": 227,
+      "durationSeconds": 9.4583,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_059",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_059 in SEQ_08 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_060",
+      "shotId": "SHOT_060",
+      "sequenceId": "SEQ_09",
+      "locationId": "LOC_BUS_STAND_MARKET",
+      "lineIds": [
+        "L086"
+      ],
+      "startFrame": 11746,
+      "endFrame": 11840,
+      "durationFrames": 94,
+      "durationSeconds": 3.9167,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_060",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_060 in SEQ_09 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_061",
+      "shotId": "SHOT_061",
+      "sequenceId": "SEQ_09",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L087",
+        "L088"
+      ],
+      "startFrame": 11840,
+      "endFrame": 12012,
+      "durationFrames": 172,
+      "durationSeconds": 7.1667,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_061",
+      "speakerId": "mithu",
+      "activeDialogueSpeakers": [
+        "mithu"
+      ],
+      "editRationale": "Script-locked shot SHOT_061 in SEQ_09 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_062",
+      "shotId": "SHOT_062",
+      "sequenceId": "SEQ_09",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L089",
+        "L090"
+      ],
+      "startFrame": 12012,
+      "endFrame": 12293,
+      "durationFrames": 281,
+      "durationSeconds": 11.7083,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_062",
+      "speakerId": "ensemble",
+      "activeDialogueSpeakers": [
+        "teacher",
+        "mithu"
+      ],
+      "editRationale": "Script-locked shot SHOT_062 in SEQ_09 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_063",
+      "shotId": "SHOT_063",
+      "sequenceId": "SEQ_09",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L091",
+        "L092",
+        "L093",
+        "L094"
+      ],
+      "startFrame": 12293,
+      "endFrame": 12584,
+      "durationFrames": 291,
+      "durationSeconds": 12.125,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_063",
+      "speakerId": "ensemble",
+      "activeDialogueSpeakers": [
+        "teacher",
+        "mithu"
+      ],
+      "editRationale": "Script-locked shot SHOT_063 in SEQ_09 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_064",
+      "shotId": "SHOT_064",
+      "sequenceId": "SEQ_09",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L095"
+      ],
+      "startFrame": 12584,
+      "endFrame": 12810,
+      "durationFrames": 226,
+      "durationSeconds": 9.4167,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_064",
+      "speakerId": "mithu",
+      "activeDialogueSpeakers": [
+        "mithu"
+      ],
+      "editRationale": "Script-locked shot SHOT_064 in SEQ_09 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_065",
+      "shotId": "SHOT_065",
+      "sequenceId": "SEQ_09",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L096",
+        "L097",
+        "L098"
+      ],
+      "startFrame": 12810,
+      "endFrame": 13151,
+      "durationFrames": 341,
+      "durationSeconds": 14.2083,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_065",
+      "speakerId": "teacher",
+      "activeDialogueSpeakers": [
+        "teacher"
+      ],
+      "editRationale": "Script-locked shot SHOT_065 in SEQ_09 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_066",
+      "shotId": "SHOT_066",
+      "sequenceId": "SEQ_10",
+      "locationId": "LOC_MEETING_ROOM",
+      "lineIds": [
+        "L099"
+      ],
+      "startFrame": 13151,
+      "endFrame": 13280,
+      "durationFrames": 129,
+      "durationSeconds": 5.375,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_066",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_066 in SEQ_10 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_067",
+      "shotId": "SHOT_067",
+      "sequenceId": "SEQ_10",
+      "locationId": "LOC_HASHEM_GROCERY",
+      "lineIds": [
+        "L100"
+      ],
+      "startFrame": 13280,
+      "endFrame": 13491,
+      "durationFrames": 211,
+      "durationSeconds": 8.7917,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_067",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_067 in SEQ_10 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_068",
+      "shotId": "SHOT_068",
+      "sequenceId": "SEQ_10",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L101"
+      ],
+      "startFrame": 13491,
+      "endFrame": 13751,
+      "durationFrames": 260,
+      "durationSeconds": 10.8333,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_068",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_068 in SEQ_10 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_069",
+      "shotId": "SHOT_069",
+      "sequenceId": "SEQ_10",
+      "locationId": "LOC_HASHEM_GROCERY",
+      "lineIds": [
+        "L102"
+      ],
+      "startFrame": 13751,
+      "endFrame": 14009,
+      "durationFrames": 258,
+      "durationSeconds": 10.75,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_069",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_069 in SEQ_10 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_070",
+      "shotId": "SHOT_070",
+      "sequenceId": "SEQ_10",
+      "locationId": "LOC_MEETING_ROOM",
+      "lineIds": [
+        "L103"
+      ],
+      "startFrame": 14009,
+      "endFrame": 14160,
+      "durationFrames": 151,
+      "durationSeconds": 6.2917,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_070",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_070 in SEQ_10 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_071",
+      "shotId": "SHOT_071",
+      "sequenceId": "SEQ_10",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L104"
+      ],
+      "startFrame": 14160,
+      "endFrame": 14278,
+      "durationFrames": 118,
+      "durationSeconds": 4.9167,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_071",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_071 in SEQ_10 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_072",
+      "shotId": "SHOT_072",
+      "sequenceId": "SEQ_10",
+      "locationId": "LOC_HASHEM_GROCERY",
+      "lineIds": [
+        "L105"
+      ],
+      "startFrame": 14278,
+      "endFrame": 14410,
+      "durationFrames": 132,
+      "durationSeconds": 5.5,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_072",
+      "speakerId": "rehana",
+      "activeDialogueSpeakers": [
+        "rehana"
+      ],
+      "editRationale": "Script-locked shot SHOT_072 in SEQ_10 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_073",
+      "shotId": "SHOT_073",
+      "sequenceId": "SEQ_10",
+      "locationId": "LOC_HASHEM_GROCERY",
+      "lineIds": [
+        "L106",
+        "L107"
+      ],
+      "startFrame": 14410,
+      "endFrame": 14664,
+      "durationFrames": 254,
+      "durationSeconds": 10.5833,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_073",
+      "speakerId": "hashem",
+      "activeDialogueSpeakers": [
+        "hashem"
+      ],
+      "editRationale": "Script-locked shot SHOT_073 in SEQ_10 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_074",
+      "shotId": "SHOT_074",
+      "sequenceId": "SEQ_10",
+      "locationId": "LOC_MITHU_HOME",
+      "lineIds": [
+        "L108",
+        "L109",
+        "L110",
+        "L111"
+      ],
+      "startFrame": 14664,
+      "endFrame": 14994,
+      "durationFrames": 330,
+      "durationSeconds": 13.75,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_074",
+      "speakerId": "ensemble",
+      "activeDialogueSpeakers": [
+        "rehana",
+        "mithu"
+      ],
+      "editRationale": "Script-locked shot SHOT_074 in SEQ_10 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_075",
+      "shotId": "SHOT_075",
+      "sequenceId": "SEQ_11",
+      "locationId": "LOC_SCHOOL_EXT",
+      "lineIds": [
+        "L112",
+        "L113"
+      ],
+      "startFrame": 14994,
+      "endFrame": 15181,
+      "durationFrames": 187,
+      "durationSeconds": 7.7917,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_075",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_075 in SEQ_11 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_076",
+      "shotId": "SHOT_076",
+      "sequenceId": "SEQ_11",
+      "locationId": "LOC_SCHOOL_EXT",
+      "lineIds": [
+        "L114"
+      ],
+      "startFrame": 15181,
+      "endFrame": 15424,
+      "durationFrames": 243,
+      "durationSeconds": 10.125,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_076",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_076 in SEQ_11 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_077",
+      "shotId": "SHOT_077",
+      "sequenceId": "SEQ_11",
+      "locationId": "LOC_SCHOOL_EXT",
+      "lineIds": [
+        "L115",
+        "L116"
+      ],
+      "startFrame": 15424,
+      "endFrame": 15580,
+      "durationFrames": 156,
+      "durationSeconds": 6.5,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_077",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_077 in SEQ_11 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_078",
+      "shotId": "SHOT_078",
+      "sequenceId": "SEQ_11",
+      "locationId": "LOC_SCHOOL_EXT",
+      "lineIds": [
+        "L117",
+        "L118"
+      ],
+      "startFrame": 15580,
+      "endFrame": 15839,
+      "durationFrames": 259,
+      "durationSeconds": 10.7917,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_078",
+      "speakerId": "mithu",
+      "activeDialogueSpeakers": [
+        "mithu"
+      ],
+      "editRationale": "Script-locked shot SHOT_078 in SEQ_11 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_079",
+      "shotId": "SHOT_079",
+      "sequenceId": "SEQ_11",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L119",
+        "L120"
+      ],
+      "startFrame": 15839,
+      "endFrame": 16002,
+      "durationFrames": 163,
+      "durationSeconds": 6.7917,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_079",
+      "speakerId": "teacher",
+      "activeDialogueSpeakers": [
+        "teacher"
+      ],
+      "editRationale": "Script-locked shot SHOT_079 in SEQ_11 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_080",
+      "shotId": "SHOT_080",
+      "sequenceId": "SEQ_11",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L121",
+        "L122"
+      ],
+      "startFrame": 16002,
+      "endFrame": 16178,
+      "durationFrames": 176,
+      "durationSeconds": 7.3333,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_080",
+      "speakerId": "mithu",
+      "activeDialogueSpeakers": [
+        "mithu"
+      ],
+      "editRationale": "Script-locked shot SHOT_080 in SEQ_11 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_081",
+      "shotId": "SHOT_081",
+      "sequenceId": "SEQ_11",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L123",
+        "L124",
+        "L125"
+      ],
+      "startFrame": 16178,
+      "endFrame": 16566,
+      "durationFrames": 388,
+      "durationSeconds": 16.1667,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_081",
+      "speakerId": "ensemble",
+      "activeDialogueSpeakers": [
+        "teacher",
+        "mithu"
+      ],
+      "editRationale": "Script-locked shot SHOT_081 in SEQ_11 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_082",
+      "shotId": "SHOT_082",
+      "sequenceId": "SEQ_12",
+      "locationId": "LOC_SCHOOL_EXT",
+      "lineIds": [
+        "L126",
+        "L127"
+      ],
+      "startFrame": 16566,
+      "endFrame": 16870,
+      "durationFrames": 304,
+      "durationSeconds": 12.6667,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_082",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_082 in SEQ_12 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_083",
+      "shotId": "SHOT_083",
+      "sequenceId": "SEQ_12",
+      "locationId": "LOC_SCHOOL_EXT",
+      "lineIds": [
+        "L128"
+      ],
+      "startFrame": 16870,
+      "endFrame": 16983,
+      "durationFrames": 113,
+      "durationSeconds": 4.7083,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_083",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_083 in SEQ_12 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_084",
+      "shotId": "SHOT_084",
+      "sequenceId": "SEQ_12",
+      "locationId": "LOC_SCHOOL_EXT",
+      "lineIds": [
+        "L129",
+        "L130"
+      ],
+      "startFrame": 16983,
+      "endFrame": 17241,
+      "durationFrames": 258,
+      "durationSeconds": 10.75,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_084",
+      "speakerId": "rehana",
+      "activeDialogueSpeakers": [
+        "rehana"
+      ],
+      "editRationale": "Script-locked shot SHOT_084 in SEQ_12 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_085",
+      "shotId": "SHOT_085",
+      "sequenceId": "SEQ_12",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L131"
+      ],
+      "startFrame": 17241,
+      "endFrame": 17454,
+      "durationFrames": 213,
+      "durationSeconds": 8.875,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_085",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_085 in SEQ_12 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_086",
+      "shotId": "SHOT_086",
+      "sequenceId": "SEQ_12",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L132",
+        "L133",
+        "L134"
+      ],
+      "startFrame": 17454,
+      "endFrame": 17838,
+      "durationFrames": 384,
+      "durationSeconds": 16.0,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_086",
+      "speakerId": "mithu",
+      "activeDialogueSpeakers": [
+        "mithu"
+      ],
+      "editRationale": "Script-locked shot SHOT_086 in SEQ_12 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_087",
+      "shotId": "SHOT_087",
+      "sequenceId": "SEQ_12",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L135",
+        "L136",
+        "L137"
+      ],
+      "startFrame": 17838,
+      "endFrame": 18224,
+      "durationFrames": 386,
+      "durationSeconds": 16.0833,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_087",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_087 in SEQ_12 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_088",
+      "shotId": "SHOT_088",
+      "sequenceId": "SEQ_12",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L138",
+        "L139"
+      ],
+      "startFrame": 18224,
+      "endFrame": 18455,
+      "durationFrames": 231,
+      "durationSeconds": 9.625,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_088",
+      "speakerId": "mithu",
+      "activeDialogueSpeakers": [
+        "mithu"
+      ],
+      "editRationale": "Script-locked shot SHOT_088 in SEQ_12 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_089",
+      "shotId": "SHOT_089",
+      "sequenceId": "SEQ_12",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L140",
+        "L141"
+      ],
+      "startFrame": 18455,
+      "endFrame": 18644,
+      "durationFrames": 189,
+      "durationSeconds": 7.875,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_089",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_089 in SEQ_12 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_090",
+      "shotId": "SHOT_090",
+      "sequenceId": "SEQ_13",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L142"
+      ],
+      "startFrame": 18644,
+      "endFrame": 18794,
+      "durationFrames": 150,
+      "durationSeconds": 6.25,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_090",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_090 in SEQ_13 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_091",
+      "shotId": "SHOT_091",
+      "sequenceId": "SEQ_13",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L143",
+        "L144"
+      ],
+      "startFrame": 18794,
+      "endFrame": 18964,
+      "durationFrames": 170,
+      "durationSeconds": 7.0833,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_091",
+      "speakerId": "teacher",
+      "activeDialogueSpeakers": [
+        "teacher"
+      ],
+      "editRationale": "Script-locked shot SHOT_091 in SEQ_13 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_092",
+      "shotId": "SHOT_092",
+      "sequenceId": "SEQ_13",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L145"
+      ],
+      "startFrame": 18964,
+      "endFrame": 19056,
+      "durationFrames": 92,
+      "durationSeconds": 3.8333,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_092",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_092 in SEQ_13 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_093",
+      "shotId": "SHOT_093",
+      "sequenceId": "SEQ_13",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L146"
+      ],
+      "startFrame": 19056,
+      "endFrame": 19190,
+      "durationFrames": 134,
+      "durationSeconds": 5.5833,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_093",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_093 in SEQ_13 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_094",
+      "shotId": "SHOT_094",
+      "sequenceId": "SEQ_13",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L147",
+        "L148"
+      ],
+      "startFrame": 19190,
+      "endFrame": 19356,
+      "durationFrames": 166,
+      "durationSeconds": 6.9167,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_094",
+      "speakerId": "mithu",
+      "activeDialogueSpeakers": [
+        "mithu"
+      ],
+      "editRationale": "Script-locked shot SHOT_094 in SEQ_13 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_095",
+      "shotId": "SHOT_095",
+      "sequenceId": "SEQ_13",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L149"
+      ],
+      "startFrame": 19356,
+      "endFrame": 19497,
+      "durationFrames": 141,
+      "durationSeconds": 5.875,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_095",
+      "speakerId": "teacher",
+      "activeDialogueSpeakers": [
+        "teacher"
+      ],
+      "editRationale": "Script-locked shot SHOT_095 in SEQ_13 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_096",
+      "shotId": "SHOT_096",
+      "sequenceId": "SEQ_13",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L150"
+      ],
+      "startFrame": 19497,
+      "endFrame": 19584,
+      "durationFrames": 87,
+      "durationSeconds": 3.625,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_096",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_096 in SEQ_13 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_097",
+      "shotId": "SHOT_097",
+      "sequenceId": "SEQ_14",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L151"
+      ],
+      "startFrame": 19584,
+      "endFrame": 19833,
+      "durationFrames": 249,
+      "durationSeconds": 10.375,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_097",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_097 in SEQ_14 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_098",
+      "shotId": "SHOT_098",
+      "sequenceId": "SEQ_14",
+      "locationId": "LOC_SCHOOL_EXT",
+      "lineIds": [
+        "L152"
+      ],
+      "startFrame": 19833,
+      "endFrame": 19961,
+      "durationFrames": 128,
+      "durationSeconds": 5.3333,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_098",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_098 in SEQ_14 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_099",
+      "shotId": "SHOT_099",
+      "sequenceId": "SEQ_14",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L152",
+        "L153"
+      ],
+      "startFrame": 19961,
+      "endFrame": 20164,
+      "durationFrames": 203,
+      "durationSeconds": 8.4583,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_099",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_099 in SEQ_14 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_100",
+      "shotId": "SHOT_100",
+      "sequenceId": "SEQ_14",
+      "locationId": "LOC_TEA_STALL",
+      "lineIds": [
+        "L154"
+      ],
+      "startFrame": 20164,
+      "endFrame": 20328,
+      "durationFrames": 164,
+      "durationSeconds": 6.8333,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_100",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_100 in SEQ_14 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_101",
+      "shotId": "SHOT_101",
+      "sequenceId": "SEQ_14",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L154"
+      ],
+      "startFrame": 20328,
+      "endFrame": 20430,
+      "durationFrames": 102,
+      "durationSeconds": 4.25,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_101",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_101 in SEQ_14 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_102",
+      "shotId": "SHOT_102",
+      "sequenceId": "SEQ_14",
+      "locationId": "LOC_SCHOOL_EXT",
+      "lineIds": [
+        "L155"
+      ],
+      "startFrame": 20430,
+      "endFrame": 20652,
+      "durationFrames": 222,
+      "durationSeconds": 9.25,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_102",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_102 in SEQ_14 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_103",
+      "shotId": "SHOT_103",
+      "sequenceId": "SEQ_14",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L156"
+      ],
+      "startFrame": 20652,
+      "endFrame": 20906,
+      "durationFrames": 254,
+      "durationSeconds": 10.5833,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_103",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_103 in SEQ_14 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_104",
+      "shotId": "SHOT_104",
+      "sequenceId": "SEQ_14",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L157"
+      ],
+      "startFrame": 20906,
+      "endFrame": 21025,
+      "durationFrames": 119,
+      "durationSeconds": 4.9583,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_104",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_104 in SEQ_14 snapped to -45dBFS acoustic pause valley"
+    },
+    {
+      "id": "SHOT_105",
+      "shotId": "SHOT_105",
+      "sequenceId": "SEQ_14",
+      "locationId": "LOC_CLASSROOM",
+      "lineIds": [
+        "L158",
+        "L159"
+      ],
+      "startFrame": 21025,
+      "endFrame": 21288,
+      "durationFrames": 263,
+      "durationSeconds": 10.9583,
+      "shotType": "CINEMATIC_STORY_SHOT",
+      "compositionKey": "COMP_SHOT_105",
+      "speakerId": "narrator",
+      "activeDialogueSpeakers": [],
+      "editRationale": "Script-locked shot SHOT_105 in SEQ_14 snapped to -45dBFS acoustic pause valley"
+    }
+  ],
+  "dialogueSpans": [
+    {
+      "id": "DSP_L005_C2",
+      "clauseId": "L005_C2",
+      "lineId": "L005",
+      "speakerId": "teacher",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 611,
+      "endFrame": 692,
+      "voicedIntervals": [
+        {
+          "startFrame": 611,
+          "endFrame": 653
+        },
+        {
+          "startFrame": 672,
+          "endFrame": 692
+        }
+      ]
+    },
+    {
+      "id": "DSP_L009_C2",
+      "clauseId": "L009_C2",
+      "lineId": "L009",
+      "speakerId": "teacher",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 1231,
+      "endFrame": 1350,
+      "voicedIntervals": [
+        {
+          "startFrame": 1231,
+          "endFrame": 1277
+        },
+        {
+          "startFrame": 1293,
+          "endFrame": 1350
+        }
+      ]
+    },
+    {
+      "id": "DSP_L010_C2",
+      "clauseId": "L010_C2",
+      "lineId": "L010",
+      "speakerId": "mithu",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 1422,
+      "endFrame": 1444,
+      "voicedIntervals": [
+        {
+          "startFrame": 1422,
+          "endFrame": 1444
+        }
+      ]
+    },
+    {
+      "id": "DSP_L011_C2",
+      "clauseId": "L011_C2",
+      "lineId": "L011",
+      "speakerId": "teacher",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 1493,
+      "endFrame": 1520,
+      "voicedIntervals": [
+        {
+          "startFrame": 1493,
+          "endFrame": 1520
+        }
+      ]
+    },
+    {
+      "id": "DSP_L012_C2",
+      "clauseId": "L012_C2",
+      "lineId": "L012",
+      "speakerId": "mithu",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 1603,
+      "endFrame": 1629,
+      "voicedIntervals": [
+        {
+          "startFrame": 1603,
+          "endFrame": 1629
+        }
+      ]
+    },
+    {
+      "id": "DSP_L017_C2",
+      "clauseId": "L017_C2",
+      "lineId": "L017",
+      "speakerId": "rehana",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 2355,
+      "endFrame": 2451,
+      "voicedIntervals": [
+        {
+          "startFrame": 2355,
+          "endFrame": 2378
+        },
+        {
+          "startFrame": 2397,
+          "endFrame": 2451
+        }
+      ]
+    },
+    {
+      "id": "DSP_L018_C2",
+      "clauseId": "L018_C2",
+      "lineId": "L018",
+      "speakerId": "narrator_mother",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 2505,
+      "endFrame": 2585,
+      "voicedIntervals": [
+        {
+          "startFrame": 2505,
+          "endFrame": 2521
+        },
+        {
+          "startFrame": 2538,
+          "endFrame": 2585
+        }
+      ]
+    },
+    {
+      "id": "DSP_L019_C2",
+      "clauseId": "L019_C2",
+      "lineId": "L019",
+      "speakerId": "rehana",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 2673,
+      "endFrame": 2695,
+      "voicedIntervals": [
+        {
+          "startFrame": 2673,
+          "endFrame": 2695
+        }
+      ]
+    },
+    {
+      "id": "DSP_L024_C1",
+      "clauseId": "L024_C1",
+      "lineId": "L024",
+      "speakerId": "customer",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 3283,
+      "endFrame": 3362,
+      "voicedIntervals": [
+        {
+          "startFrame": 3283,
+          "endFrame": 3322
+        },
+        {
+          "startFrame": 3342,
+          "endFrame": 3362
+        }
+      ]
+    },
+    {
+      "id": "DSP_L029_C2",
+      "clauseId": "L029_C2",
+      "lineId": "L029",
+      "speakerId": "mithu",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 3960,
+      "endFrame": 4062,
+      "voicedIntervals": [
+        {
+          "startFrame": 3960,
+          "endFrame": 3995
+        },
+        {
+          "startFrame": 4009,
+          "endFrame": 4030
+        },
+        {
+          "startFrame": 4050,
+          "endFrame": 4062
+        }
+      ]
+    },
+    {
+      "id": "DSP_L031_C2",
+      "clauseId": "L031_C2",
+      "lineId": "L031",
+      "speakerId": "mithu",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 4188,
+      "endFrame": 4286,
+      "voicedIntervals": [
+        {
+          "startFrame": 4188,
+          "endFrame": 4211
+        },
+        {
+          "startFrame": 4221,
+          "endFrame": 4286
+        }
+      ]
+    },
+    {
+      "id": "DSP_L036_C2",
+      "clauseId": "L036_C2",
+      "lineId": "L036",
+      "speakerId": "mithu",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 4810,
+      "endFrame": 4821,
+      "voicedIntervals": [
+        {
+          "startFrame": 4810,
+          "endFrame": 4821
+        }
+      ]
+    },
+    {
+      "id": "DSP_L037_C2",
+      "clauseId": "L037_C2",
+      "lineId": "L037",
+      "speakerId": "mithu",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 4936,
+      "endFrame": 5104,
+      "voicedIntervals": [
+        {
+          "startFrame": 4936,
+          "endFrame": 4977
+        },
+        {
+          "startFrame": 4999,
+          "endFrame": 5104
+        }
+      ]
+    },
+    {
+      "id": "DSP_L042_C2",
+      "clauseId": "L042_C2",
+      "lineId": "L042",
+      "speakerId": "teacher",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 5788,
+      "endFrame": 5888,
+      "voicedIntervals": [
+        {
+          "startFrame": 5788,
+          "endFrame": 5843
+        },
+        {
+          "startFrame": 5858,
+          "endFrame": 5888
+        }
+      ]
+    },
+    {
+      "id": "DSP_L044_C2",
+      "clauseId": "L044_C2",
+      "lineId": "L044",
+      "speakerId": "teacher",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 6005,
+      "endFrame": 6038,
+      "voicedIntervals": [
+        {
+          "startFrame": 6005,
+          "endFrame": 6038
+        }
+      ]
+    },
+    {
+      "id": "DSP_L045_C2",
+      "clauseId": "L045_C2",
+      "lineId": "L045",
+      "speakerId": "mithu",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 6108,
+      "endFrame": 6176,
+      "voicedIntervals": [
+        {
+          "startFrame": 6108,
+          "endFrame": 6148
+        },
+        {
+          "startFrame": 6160,
+          "endFrame": 6176
+        }
+      ]
+    },
+    {
+      "id": "DSP_L046_C2",
+      "clauseId": "L046_C2",
+      "lineId": "L046",
+      "speakerId": "teacher",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 6253,
+      "endFrame": 6307,
+      "voicedIntervals": [
+        {
+          "startFrame": 6253,
+          "endFrame": 6307
+        }
+      ]
+    },
+    {
+      "id": "DSP_L055_C2",
+      "clauseId": "L055_C2",
+      "lineId": "L055",
+      "speakerId": "teacher",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 7557,
+      "endFrame": 7604,
+      "voicedIntervals": [
+        {
+          "startFrame": 7557,
+          "endFrame": 7604
+        }
+      ]
+    },
+    {
+      "id": "DSP_L060_C2",
+      "clauseId": "L060_C2",
+      "lineId": "L060",
+      "speakerId": "rehana",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 8168,
+      "endFrame": 8385,
+      "voicedIntervals": [
+        {
+          "startFrame": 8168,
+          "endFrame": 8210
+        },
+        {
+          "startFrame": 8225,
+          "endFrame": 8266
+        },
+        {
+          "startFrame": 8285,
+          "endFrame": 8322
+        },
+        {
+          "startFrame": 8339,
+          "endFrame": 8385
+        }
+      ]
+    },
+    {
+      "id": "DSP_L064_C2",
+      "clauseId": "L064_C2",
+      "lineId": "L064",
+      "speakerId": "mithu",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 8684,
+      "endFrame": 8725,
+      "voicedIntervals": [
+        {
+          "startFrame": 8684,
+          "endFrame": 8698
+        },
+        {
+          "startFrame": 8712,
+          "endFrame": 8725
+        }
+      ]
+    },
+    {
+      "id": "DSP_L067_C2",
+      "clauseId": "L067_C2",
+      "lineId": "L067",
+      "speakerId": "mithu",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 9060,
+      "endFrame": 9153,
+      "voicedIntervals": [
+        {
+          "startFrame": 9060,
+          "endFrame": 9116
+        },
+        {
+          "startFrame": 9134,
+          "endFrame": 9153
+        }
+      ]
+    },
+    {
+      "id": "DSP_L076_C2",
+      "clauseId": "L076_C2",
+      "lineId": "L076",
+      "speakerId": "head_teacher",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 10220,
+      "endFrame": 10327,
+      "voicedIntervals": [
+        {
+          "startFrame": 10220,
+          "endFrame": 10242
+        },
+        {
+          "startFrame": 10260,
+          "endFrame": 10327
+        }
+      ]
+    },
+    {
+      "id": "DSP_L078_C2",
+      "clauseId": "L078_C2",
+      "lineId": "L078",
+      "speakerId": "second_teacher",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 10453,
+      "endFrame": 10585,
+      "voicedIntervals": [
+        {
+          "startFrame": 10453,
+          "endFrame": 10516
+        },
+        {
+          "startFrame": 10535,
+          "endFrame": 10585
+        }
+      ]
+    },
+    {
+      "id": "DSP_L079_C2",
+      "clauseId": "L079_C2",
+      "lineId": "L079",
+      "speakerId": "rehana",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 10656,
+      "endFrame": 10931,
+      "voicedIntervals": [
+        {
+          "startFrame": 10656,
+          "endFrame": 10710
+        },
+        {
+          "startFrame": 10731,
+          "endFrame": 10767
+        },
+        {
+          "startFrame": 10781,
+          "endFrame": 10885
+        },
+        {
+          "startFrame": 10900,
+          "endFrame": 10931
+        }
+      ]
+    },
+    {
+      "id": "DSP_L080_C2",
+      "clauseId": "L080_C2",
+      "lineId": "L080",
+      "speakerId": "rehana",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 10976,
+      "endFrame": 11047,
+      "voicedIntervals": [
+        {
+          "startFrame": 10976,
+          "endFrame": 11047
+        }
+      ]
+    },
+    {
+      "id": "DSP_L081_C2",
+      "clauseId": "L081_C2",
+      "lineId": "L081",
+      "speakerId": "second_teacher",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 11116,
+      "endFrame": 11154,
+      "voicedIntervals": [
+        {
+          "startFrame": 11116,
+          "endFrame": 11154
+        }
+      ]
+    },
+    {
+      "id": "DSP_L082_C2",
+      "clauseId": "L082_C2",
+      "lineId": "L082",
+      "speakerId": "rehana",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 11249,
+      "endFrame": 11435,
+      "voicedIntervals": [
+        {
+          "startFrame": 11249,
+          "endFrame": 11291
+        },
+        {
+          "startFrame": 11323,
+          "endFrame": 11435
+        }
+      ]
+    },
+    {
+      "id": "DSP_L088_C2",
+      "clauseId": "L088_C2",
+      "lineId": "L088",
+      "speakerId": "mithu",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 11989,
+      "endFrame": 12002,
+      "voicedIntervals": [
+        {
+          "startFrame": 11989,
+          "endFrame": 12002
+        }
+      ]
+    },
+    {
+      "id": "DSP_L089_C2",
+      "clauseId": "L089_C2",
+      "lineId": "L089",
+      "speakerId": "teacher",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 12069,
+      "endFrame": 12099,
+      "voicedIntervals": [
+        {
+          "startFrame": 12069,
+          "endFrame": 12099
+        }
+      ]
+    },
+    {
+      "id": "DSP_L090_C2",
+      "clauseId": "L090_C2",
+      "lineId": "L090",
+      "speakerId": "mithu",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 12164,
+      "endFrame": 12276,
+      "voicedIntervals": [
+        {
+          "startFrame": 12164,
+          "endFrame": 12185
+        },
+        {
+          "startFrame": 12201,
+          "endFrame": 12228
+        },
+        {
+          "startFrame": 12246,
+          "endFrame": 12276
+        }
+      ]
+    },
+    {
+      "id": "DSP_L092_C1",
+      "clauseId": "L092_C1",
+      "lineId": "L092",
+      "speakerId": "teacher",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 12440,
+      "endFrame": 12459,
+      "voicedIntervals": [
+        {
+          "startFrame": 12440,
+          "endFrame": 12459
+        }
+      ]
+    },
+    {
+      "id": "DSP_L093_C2",
+      "clauseId": "L093_C2",
+      "lineId": "L093",
+      "speakerId": "mithu",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 12508,
+      "endFrame": 12520,
+      "voicedIntervals": [
+        {
+          "startFrame": 12508,
+          "endFrame": 12520
+        }
+      ]
+    },
+    {
+      "id": "DSP_L094_C1",
+      "clauseId": "L094_C1",
+      "lineId": "L094",
+      "speakerId": "teacher",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 12546,
+      "endFrame": 12571,
+      "voicedIntervals": [
+        {
+          "startFrame": 12546,
+          "endFrame": 12571
+        }
+      ]
+    },
+    {
+      "id": "DSP_L095_C2",
+      "clauseId": "L095_C2",
+      "lineId": "L095",
+      "speakerId": "mithu",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 12676,
+      "endFrame": 12792,
+      "voicedIntervals": [
+        {
+          "startFrame": 12676,
+          "endFrame": 12708
+        },
+        {
+          "startFrame": 12724,
+          "endFrame": 12792
+        }
+      ]
+    },
+    {
+      "id": "DSP_L097_C2",
+      "clauseId": "L097_C2",
+      "lineId": "L097",
+      "speakerId": "teacher",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 12933,
+      "endFrame": 13047,
+      "voicedIntervals": [
+        {
+          "startFrame": 12933,
+          "endFrame": 12982
+        },
+        {
+          "startFrame": 13002,
+          "endFrame": 13047
+        }
+      ]
+    },
+    {
+      "id": "DSP_L105_C2",
+      "clauseId": "L105_C2",
+      "lineId": "L105",
+      "speakerId": "rehana",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 14362,
+      "endFrame": 14404,
+      "voicedIntervals": [
+        {
+          "startFrame": 14362,
+          "endFrame": 14404
+        }
+      ]
+    },
+    {
+      "id": "DSP_L106_C2",
+      "clauseId": "L106_C2",
+      "lineId": "L106",
+      "speakerId": "hashem",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 14459,
+      "endFrame": 14599,
+      "voicedIntervals": [
+        {
+          "startFrame": 14459,
+          "endFrame": 14495
+        },
+        {
+          "startFrame": 14506,
+          "endFrame": 14556
+        },
+        {
+          "startFrame": 14568,
+          "endFrame": 14599
+        }
+      ]
+    },
+    {
+      "id": "DSP_L108_C2",
+      "clauseId": "L108_C2",
+      "lineId": "L108",
+      "speakerId": "rehana",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 14725,
+      "endFrame": 14759,
+      "voicedIntervals": [
+        {
+          "startFrame": 14725,
+          "endFrame": 14759
+        }
+      ]
+    },
+    {
+      "id": "DSP_L110_C2",
+      "clauseId": "L110_C2",
+      "lineId": "L110",
+      "speakerId": "rehana",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 14874,
+      "endFrame": 14892,
+      "voicedIntervals": [
+        {
+          "startFrame": 14874,
+          "endFrame": 14892
+        }
+      ]
+    },
+    {
+      "id": "DSP_L111_C2",
+      "clauseId": "L111_C2",
+      "lineId": "L111",
+      "speakerId": "mithu",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 14934,
+      "endFrame": 14985,
+      "voicedIntervals": [
+        {
+          "startFrame": 14934,
+          "endFrame": 14985
+        }
+      ]
+    },
+    {
+      "id": "DSP_L118_C2",
+      "clauseId": "L118_C2",
+      "lineId": "L118",
+      "speakerId": "mithu",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 15765,
+      "endFrame": 15819,
+      "voicedIntervals": [
+        {
+          "startFrame": 15765,
+          "endFrame": 15819
+        }
+      ]
+    },
+    {
+      "id": "DSP_L120_C1",
+      "clauseId": "L120_C1",
+      "lineId": "L120",
+      "speakerId": "teacher",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 15977,
+      "endFrame": 15988,
+      "voicedIntervals": [
+        {
+          "startFrame": 15977,
+          "endFrame": 15988
+        }
+      ]
+    },
+    {
+      "id": "DSP_L121_C1",
+      "clauseId": "L121_C1",
+      "lineId": "L121",
+      "speakerId": "mithu",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 16014,
+      "endFrame": 16031,
+      "voicedIntervals": [
+        {
+          "startFrame": 16014,
+          "endFrame": 16031
+        }
+      ]
+    },
+    {
+      "id": "DSP_L123_C2",
+      "clauseId": "L123_C2",
+      "lineId": "L123",
+      "speakerId": "teacher",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 16354,
+      "endFrame": 16371,
+      "voicedIntervals": [
+        {
+          "startFrame": 16354,
+          "endFrame": 16371
+        }
+      ]
+    },
+    {
+      "id": "DSP_L124_C2",
+      "clauseId": "L124_C2",
+      "lineId": "L124",
+      "speakerId": "mithu",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 16434,
+      "endFrame": 16448,
+      "voicedIntervals": [
+        {
+          "startFrame": 16434,
+          "endFrame": 16448
+        }
+      ]
+    },
+    {
+      "id": "DSP_L129_C2",
+      "clauseId": "L129_C2",
+      "lineId": "L129",
+      "speakerId": "rehana",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 17057,
+      "endFrame": 17111,
+      "voicedIntervals": [
+        {
+          "startFrame": 17057,
+          "endFrame": 17111
+        }
+      ]
+    },
+    {
+      "id": "DSP_L134_C2",
+      "clauseId": "L134_C2",
+      "lineId": "L134",
+      "speakerId": "mithu",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 17687,
+      "endFrame": 17831,
+      "voicedIntervals": [
+        {
+          "startFrame": 17687,
+          "endFrame": 17728
+        },
+        {
+          "startFrame": 17749,
+          "endFrame": 17771
+        },
+        {
+          "startFrame": 17791,
+          "endFrame": 17831
+        }
+      ]
+    },
+    {
+      "id": "DSP_L139_C2",
+      "clauseId": "L139_C2",
+      "lineId": "L139",
+      "speakerId": "mithu",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 18378,
+      "endFrame": 18433,
+      "voicedIntervals": [
+        {
+          "startFrame": 18378,
+          "endFrame": 18384
+        },
+        {
+          "startFrame": 18408,
+          "endFrame": 18433
+        }
+      ]
+    },
+    {
+      "id": "DSP_L144_C2",
+      "clauseId": "L144_C2",
+      "lineId": "L144",
+      "speakerId": "teacher",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 18942,
+      "endFrame": 18958,
+      "voicedIntervals": [
+        {
+          "startFrame": 18942,
+          "endFrame": 18958
+        }
+      ]
+    },
+    {
+      "id": "DSP_L147_C2",
+      "clauseId": "L147_C2",
+      "lineId": "L147",
+      "speakerId": "mithu",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 19220,
+      "endFrame": 19294,
+      "voicedIntervals": [
+        {
+          "startFrame": 19220,
+          "endFrame": 19294
+        }
+      ]
+    },
+    {
+      "id": "DSP_L149_C2",
+      "clauseId": "L149_C2",
+      "lineId": "L149",
+      "speakerId": "teacher",
+      "mode": "DIALOGUE",
+      "requiresLipSync": true,
+      "startFrame": 19472,
+      "endFrame": 19487,
+      "voicedIntervals": [
+        {
+          "startFrame": 19472,
+          "endFrame": 19487
+        }
+      ]
+    }
+  ]
+}

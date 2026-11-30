@@ -33,7 +33,7 @@ export function easeOutBack(t: number): number {
   return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2);
 }
 
-/** Deterministic seeded PRNG (Mulberry32) — zero Math.random() calls */
+// Deterministic seeded PRNG (Mulberry32) — pure integer hash
 export function seededUnit(seed: number): number {
   let t = (seed + 0x6d2b79f5) | 0;
   t = Math.imul(t ^ (t >>> 15), t | 1);

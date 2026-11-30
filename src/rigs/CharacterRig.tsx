@@ -441,13 +441,17 @@ const AnatomicalHand: React.FC<{
         </g>
       )}
       {(gesture === 'HOLD_KETTLE' || gesture === 'POUR_TEA') && (
-        <g transform={`translate(0, 12) rotate(${gesture === 'POUR_TEA' ? 32 : 0})`}>
-          <path d="M -11 2 A 11 11 0 0 1 11 2" fill="none" stroke="#3A3F45" strokeWidth={2.8} />
-          <ellipse cx={0} cy={12} rx={14} ry={11} fill="#B8C0C7" stroke="#6E7780" strokeWidth={1.5} />
-          <ellipse cx={0} cy={5} rx={8} ry={2.6} fill="#9BA4AC" stroke="#5F6770" strokeWidth={1.2} />
-          <path d="M 12 10 Q 21 4 23 -1" fill="none" stroke="#AEB6BD" strokeWidth={3.8} strokeLinecap="round" />
+        <g transform={`translate(0, 10) rotate(${gesture === 'POUR_TEA' ? 14 : 0})`}>
+          {/* Brass tea strainer (ছাঁকনি) + glass cup — preserves exact 3-kettle count on stall */}
+          <line x1={-12} y1={2} x2={-2} y2={2} stroke="#8F6B32" strokeWidth={2.2} strokeLinecap="round" />
+          <ellipse cx={4} cy={2} rx={6.5} ry={2.4} fill="#D9C8A9" stroke="#8F6B32" strokeWidth={1.3} />
+          <path d="M -2 2 Q 4 9 10 2" fill="#C4B393" opacity={0.85} />
           {gesture === 'POUR_TEA' && (
-            <path d="M 23 0 Q 25 18 24 36" stroke="#A85826" strokeWidth={2.8} strokeLinecap="round" fill="none" />
+            <g>
+              <line x1={4} y1={6} x2={4} y2={18} stroke="#A85826" strokeWidth={2.2} strokeLinecap="round" />
+              <path d="M -2 18 L 10 18 L 8.5 31 L -0.5 31 Z" fill="#EFEAE0" stroke="#9B8E7B" strokeWidth={1.1} />
+              <ellipse cx={4} cy={18.5} rx={5.5} ry={1.8} fill="#B36734" />
+            </g>
           )}
         </g>
       )}
@@ -691,6 +695,21 @@ export const CharacterRig: React.FC<CharacterRigProps> = ({
         {/* LEGS & FEET (Joint-pinned Pelvis -> Knee -> Ankle -> Foot) */}
         {isSeated ? (
           <g>
+            {/* Grounded wooden chair/stool support directly beneath seated hip (zero floating poses!) */}
+            <g>
+              <rect
+                x={-22}
+                y={pelvisY + 8}
+                width={46}
+                height={7}
+                rx={2}
+                fill="#734F34"
+                stroke="#4A311E"
+                strokeWidth={1.3}
+              />
+              <rect x={-18} y={pelvisY + 15} width={6} height={Math.max(8, -pelvisY - 14)} fill="#593C26" />
+              <rect x={14} y={pelvisY + 15} width={6} height={Math.max(8, -pelvisY - 14)} fill="#593C26" />
+            </g>
             {/* Seated thighs extending forward on bench/chair + vertical shins grounded to floor */}
             <path
               d={`M -6 ${pelvisY} L 26 ${pelvisY + 4} L 26 -4`}
