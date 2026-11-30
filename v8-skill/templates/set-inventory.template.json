@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0.0",
+  "sets": [
+    {
+      "id": "replace-mudir-dokan-01",
+      "locationId": "replace-kamal-store",
+      "shotScale": "ESTABLISHING",
+      "referenceIds": [
+        "research-ref-01",
+        "research-ref-02"
+      ],
+      "depthLayers": [
+        "foreground",
+        "midground",
+        "background"
+      ],
+      "items": [
+        {
+          "id": "counter-01",
+          "category": "furniture",
+          "storyRole": "shopkeeper-customer-divider",
+          "count": 1,
+          "exactDuplicateCount": 1,
+          "uniqueVariants": 1,
+          "storyCritical": true,
+          "recognitionPassed": true,
+          "physicalScaleReviewed": true,
+          "nativeEvidence": "qa/sets/replace-counter.png"
+        },
+        {
+          "id": "oil-bottle-group",
+          "category": "merchandise",
+          "storyRole": "shop-stock",
+          "count": 8,
+          "exactDuplicateCount": 2,
+          "uniqueVariants": 4,
+          "storyCritical": false,
+          "recognitionPassed": true,
+          "physicalScaleReviewed": true,
+          "nativeEvidence": "qa/sets/replace-oils.png"
+        }
+      ],
+      "negativeSpaceIntentional": true,
+      "negativeSpaceReason": "Keep the customer-side counter area clear for the handoff action.",
+      "visualHierarchyReviewed": true,
+      "nativeEvidence": "qa/sets/replace-mudir-wide.png",
+      "referenceResearchStatus": "VERIFIED",
+      "cameraView": "three-quarter"
+    }
+  ]
+}

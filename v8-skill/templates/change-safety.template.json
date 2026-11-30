@@ -1,0 +1,10 @@
+{
+  "repositoryUrl": "https://github.com/OWNER/REPOSITORY",
+  "baseCommit": "REPLACE_WITH_COMMIT_SHA",
+  "preexistingChangesPreserved": true,
+  "dedicatedBranch": true,
+  "diffReviewed": true,
+  "testsPassed": true,
+  "protectedFileChanges": [],
+  "destructiveOperations": []
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "project-id",
+  "source_commit": "sha",
+  "render_plan_hash": "sha",
+  "output_asset_id": "draft-release-asset-id",
+  "output": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "frame_count": 1000,
+    "duration_seconds": 41.667,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_tracks": 1,
+    "master_audio_mux_count": 1
+  },
+  "chunk_integrity": {
+    "expected": 10,
+    "received": 10,
+    "gaps": 0,
+    "overlaps": 0,
+    "boundary_checks": "pass"
+  },
+  "qa": {
+    "video_decode": "pass",
+    "audio_sync": "pass",
+    "lip_sync": "pass",
+    "visual_regression": "pass",
+    "full_playback_completed": false,
+    "unresolved_defects": []
+  },
+  "github": {
+    "runner_label": "ubuntu-latest",
+    "peak_concurrency_observed": 20,
+    "draft_release_id": 123,
+    "published": false
+  },
+  "published": false,
+  "reviewer": "agent",
+  "completed_at": "ISO-8601"
+}

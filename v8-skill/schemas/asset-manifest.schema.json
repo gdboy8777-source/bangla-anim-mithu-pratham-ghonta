@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/bangla-remotion-v6/asset-manifest.schema.json",
+  "title": "Asset Provenance Manifest",
+  "type": "object",
+  "required": [
+    "assets"
+  ],
+  "properties": {
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "path",
+          "used",
+          "licenseStatus",
+          "repoIncluded",
+          "publicApproved"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "used": {
+            "type": "boolean"
+          },
+          "licenseStatus": {
+            "enum": [
+              "ORIGINAL",
+              "LICENSED",
+              "PUBLIC_DOMAIN",
+              "CC0",
+              "CC_BY",
+              "CC_BY_SA",
+              "NOT_USED",
+              "UNKNOWN"
+            ]
+          },
+          "source": {
+            "type": "string"
+          },
+          "attribution": {
+            "type": "string"
+          },
+          "repoIncluded": {
+            "type": "boolean"
+          },
+          "publicApproved": {
+            "type": "boolean"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-fA-F0-9]{64}$"
+          }
+        }
+      }
+    }
+  }
+}

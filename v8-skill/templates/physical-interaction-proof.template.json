@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "REPLACE_ME",
+  "fps": 24,
+  "interactions": [
+    {
+      "interactionId": "ACT_001",
+      "actorId": "CHARACTER_A",
+      "receiverId": "CHARACTER_B",
+      "action": "HANDOFF",
+      "targetId": "PROP_001",
+      "startFrame": 0,
+      "approachFrame": 8,
+      "contactStartFrame": 9,
+      "contactEndFrame": 16,
+      "releaseFrame": 17,
+      "recoveryEndFrame": 25,
+      "shotIds": [
+        "SHOT001"
+      ],
+      "evidenceFrameNumbers": [
+        8,
+        9,
+        16,
+        17
+      ],
+      "reviewStatus": "NOT_REVIEWED"
+    }
+  ]
+}

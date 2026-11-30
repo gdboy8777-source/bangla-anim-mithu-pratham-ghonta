@@ -1,0 +1,9 @@
+{
+  "reviewer": "REPLACE_WITH_REVIEWER",
+  "reviewedAt": "REPLACE_WITH_ISO_TIMESTAMP",
+  "sourceVideoSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "approvedShortSegments": [],
+  "approvedExposureJumps": [],
+  "approvedStaticShots": [],
+  "motionContracts": []
+}

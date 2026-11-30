@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Native-resolution forensic visual evidence plan",
+  "type": "object",
+  "required": ["requiredCategories", "items"],
+  "properties": {
+    "expectedVideoSha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "requiredCategories": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,79}$"}},
+    "items": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "category"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,79}$"},
+          "category": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,79}$"},
+          "description": {"type": "string"},
+          "frames": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "integer", "minimum": 0}},
+          "startFrame": {"type": "integer", "minimum": 0},
+          "endFrame": {"type": "integer", "minimum": 0},
+          "roi": {
+            "type": "object", "required": ["coordinateSpace", "x", "y", "width", "height"],
+            "properties": {
+              "coordinateSpace": {"enum": ["normalized", "pixels"]},
+              "x": {"type": "number", "minimum": 0}, "y": {"type": "number", "minimum": 0},
+              "width": {"type": "number", "exclusiveMinimum": 0}, "height": {"type": "number", "exclusiveMinimum": 0}
+            },
+            "additionalProperties": false
+          },
+          "motionClip": {"type": "boolean"},
+          "saveFullFrame": {"type": "boolean"}
+        },
+        "oneOf": [
+          {"required": ["frames"]},
+          {"required": ["startFrame", "endFrame"]}
+        ],
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

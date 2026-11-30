@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "REPLACE_ME",
+  "sourceCommit": "REPLACE_ME",
+  "renderPlanHash": "REPLACE_ME",
+  "durationFrames": 48,
+  "passes": [
+    {
+      "passId": "P1_AUDIO_TIMELINE",
+      "status": "NOT_TESTED",
+      "coveragePercent": 0,
+      "evidenceIds": [],
+      "defectIds": []
+    },
+    {
+      "passId": "P2_LIPSYNC_RIG",
+      "status": "NOT_TESTED",
+      "coveragePercent": 0,
+      "evidenceIds": [],
+      "defectIds": []
+    },
+    {
+      "passId": "P3_MOUTH_IDENTITY",
+      "status": "NOT_TESTED",
+      "coveragePercent": 0,
+      "evidenceIds": [],
+      "defectIds": []
+    },
+    {
+      "passId": "P4_EDIT_CAMERA_LOCATION",
+      "status": "NOT_TESTED",
+      "coveragePercent": 0,
+      "evidenceIds": [],
+      "defectIds": []
+    },
+    {
+      "passId": "P5_ACTING_CONTACT",
+      "status": "NOT_TESTED",
+      "coveragePercent": 0,
+      "evidenceIds": [],
+      "defectIds": []
+    },
+    {
+      "passId": "P6_SEMANTIC_COVERAGE",
+      "status": "NOT_TESTED",
+      "coveragePercent": 0,
+      "evidenceIds": [],
+      "defectIds": []
+    },
+    {
+      "passId": "P7_NATIVE_RENDER_EVIDENCE",
+      "status": "NOT_TESTED",
+      "coveragePercent": 0,
+      "evidenceIds": [],
+      "defectIds": []
+    }
+  ],
+  "evidenceLevels": {
+    "stillFrames": "E0",
+    "motion": "E0",
+    "audioSync": "E0",
+    "fullFilmPlayback": "E0"
+  },
+  "unresolvedP0": 0,
+  "unresolvedP1": 0,
+  "reviewedDurationSeconds": 0,
+  "fullPlaybackCompleted": false
+}

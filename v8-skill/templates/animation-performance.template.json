@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "project-id",
+  "character_id": "character-id",
+  "clip_id": "clip-id",
+  "fps": 24,
+  "intent": "what the character intends",
+  "attention_target": "target-id-or-null",
+  "start_frame": 0,
+  "end_frame_exclusive": 48,
+  "phases": [
+    {
+      "name": "anticipation",
+      "start_frame": 0,
+      "end_frame_exclusive": 8
+    },
+    {
+      "name": "action",
+      "start_frame": 8,
+      "end_frame_exclusive": 32
+    },
+    {
+      "name": "follow_through",
+      "start_frame": 32,
+      "end_frame_exclusive": 48
+    }
+  ],
+  "key_poses": [
+    {
+      "frame": 0,
+      "pose_id": "pose-001",
+      "root_position": [
+        0,
+        0
+      ],
+      "facing": "right",
+      "contact_markers": []
+    }
+  ],
+  "motion_tracks": {
+    "body": "track-id",
+    "head": "track-id",
+    "eyes": "track-id",
+    "hands": "track-id",
+    "secondary": "track-id"
+  },
+  "deterministic_seed": 1,
+  "render_test_ids": [
+    "test-id"
+  ],
+  "qa_status": "not_tested"
+}

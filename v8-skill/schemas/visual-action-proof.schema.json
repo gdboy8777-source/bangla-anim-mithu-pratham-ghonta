@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Narration-Specific Visual Action and Rendered Proof Contract",
+  "type": "object", "required": ["schemaVersion", "events"],
+  "properties": {"schemaVersion": {"type": "string"}, "events": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["id", "sourceLineIds", "priority", "actor", "verb", "target", "visibleResult", "shotIds", "renderedActionVerified", "frameEvidence"], "properties": {
+    "id": {"type": "string"}, "sourceLineIds": {"type": "array", "minItems": 1, "items": {"type": "string"}}, "priority": {"enum": ["MUST_SHOW", "SHOULD_SHOW", "OPTIONAL"]}, "actor": {"type": "string"}, "verb": {"type": "string"}, "target": {"type": "string"}, "visibleResult": {"type": "string"}, "shotIds": {"type": "array", "items": {"type": "string"}}, "requiresMotion": {"type": "boolean"}, "renderedActionVerified": {"type": "boolean"}, "frameEvidence": {"type": "array", "items": {"type": "string"}}, "motionEvidence": {"type": "string"}, "approvedMetaphorReason": {"type": "string"}, "reviewer": {"type": "string"}, "reviewStatus": {"enum": ["NOT_REVIEWED", "PASS", "FAIL"]}
+  }, "additionalProperties": true}}}, "additionalProperties": true
+}

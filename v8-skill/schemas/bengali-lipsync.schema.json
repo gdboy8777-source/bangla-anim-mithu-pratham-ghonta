@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/bengali-lipsync.schema.json",
+  "title": "Bengali Lip Sync Cue File",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "project_id",
+    "fps",
+    "audio_asset_id",
+    "speaker_profiles",
+    "cues",
+    "master_audio_unchanged"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "fps": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "audio_asset_id": {
+      "type": "string"
+    },
+    "speaker_profiles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "speaker_id",
+          "character_id"
+        ],
+        "properties": {
+          "speaker_id": {
+            "type": "string"
+          },
+          "character_id": {
+            "type": "string"
+          },
+          "viseme_profile": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "cues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "cue_id",
+          "speaker_id",
+          "start_frame",
+          "end_frame_exclusive",
+          "visemes"
+        ],
+        "properties": {
+          "cue_id": {
+            "type": "string"
+          },
+          "speaker_id": {
+            "type": "string"
+          },
+          "start_frame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_frame_exclusive": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "text_ref": {
+            "type": "string"
+          },
+          "phoneme_sequence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "visemes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "viseme",
+                "start_frame",
+                "end_frame_exclusive"
+              ],
+              "properties": {
+                "viseme": {
+                  "type": "string"
+                },
+                "start_frame": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "end_frame_exclusive": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "manual_review": {
+            "enum": [
+              "not_required",
+              "required",
+              "completed"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "alignment_tool": {
+      "type": "object"
+    },
+    "master_audio_unchanged": {
+      "const": true
+    }
+  },
+  "additionalProperties": false
+}

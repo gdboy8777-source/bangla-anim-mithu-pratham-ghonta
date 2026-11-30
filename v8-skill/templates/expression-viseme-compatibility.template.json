@@ -1,0 +1,11 @@
+{
+  "compatibilityMatrix": {
+    "ANGRY": {"D": ["ANGRY_OPEN", "TENSE_OPEN"], "B": ["ANGRY_OPEN", "TENSE_OPEN"]},
+    "SAD": {"D": ["SAD_OPEN", "SOFT_OPEN"], "B": ["SAD_OPEN", "SOFT_OPEN"]},
+    "NEUTRAL": {"D": ["OPEN"], "B": ["OPEN"]}
+  },
+  "samples": [
+    {"id": "rasel_angry_D", "emotion": "ANGRY", "viseme": "D", "mouthShape": "ANGRY_OPEN", "toothless": false, "teethVisible": true, "jawMotionRequired": true, "jawMotionVerified": true, "dialogueVisible": true, "mouthCoverageVerified": true, "nativeScaleEvidence": "qa/visemes/rasel-angry-D.mp4"},
+    {"id": "ma_toothless_B", "emotion": "SAD", "viseme": "B", "mouthShape": "SAD_OPEN", "toothless": true, "teethVisible": false, "jawMotionRequired": true, "jawMotionVerified": true, "dialogueVisible": true, "mouthCoverageVerified": true, "nativeScaleEvidence": "qa/visemes/ma-toothless-B.mp4"}
+  ]
+}

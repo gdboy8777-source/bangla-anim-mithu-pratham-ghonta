@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/bangla-remotion-v5/character-identity-ledger.schema.json",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "projectId",
+    "characters"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "projectId": {
+      "type": "string"
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "characterId",
+          "modelSheetId",
+          "canonicalFeatureSetId",
+          "requiredViews",
+          "availableViews",
+          "wardrobeStates",
+          "variants"
+        ],
+        "properties": {
+          "characterId": {
+            "type": "string"
+          },
+          "ageYears": {
+            "type": "number",
+            "minimum": 0
+          },
+          "modelSheetId": {
+            "type": "string"
+          },
+          "canonicalFeatureSetId": {
+            "type": "string"
+          },
+          "requiredViews": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "availableViews": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "wardrobeStates": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "stateId"
+              ],
+              "properties": {
+                "stateId": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "variants": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "variantId",
+                "rigComponent",
+                "modelSheetId",
+                "canonicalFeatureSetId",
+                "wardrobeStateId"
+              ],
+              "properties": {
+                "variantId": {
+                  "type": "string"
+                },
+                "rigComponent": {
+                  "type": "string"
+                },
+                "modelSheetId": {
+                  "type": "string"
+                },
+                "canonicalFeatureSetId": {
+                  "type": "string"
+                },
+                "wardrobeStateId": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

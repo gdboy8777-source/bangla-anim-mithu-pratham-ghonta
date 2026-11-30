@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "REPLACE_ME",
+  "dialogueSpans": [
+    {
+      "id": "D001",
+      "speakerId": "CHARACTER_A",
+      "startFrame": 10,
+      "endFrame": 60,
+      "requiresLipSync": true,
+      "visibleShotIds": [
+        "SHOT001"
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "SHOT001",
+      "startFrame": 0,
+      "endFrame": 72,
+      "shotScale": "MEDIUM_TWO_SHOT",
+      "visibleSpeakers": [
+        "CHARACTER_A",
+        "CHARACTER_B"
+      ],
+      "rigBindings": [
+        {
+          "speakerId": "CHARACTER_A",
+          "rigComponent": "CharacterRigA",
+          "hasMouthShapeProp": true,
+          "mouthCueSource": "canonical",
+          "enabled": true
+        },
+        {
+          "speakerId": "CHARACTER_B",
+          "rigComponent": "CharacterRigB",
+          "hasMouthShapeProp": true,
+          "mouthCueSource": "canonical",
+          "enabled": true
+        }
+      ]
+    }
+  ]
+}

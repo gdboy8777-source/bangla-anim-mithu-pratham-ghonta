@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0.0",
+  "repositoryVisibility": "public",
+  "repositoryName": "gdboy8777-source/bangla-anim-mithu-pratham-ghonta",
+  "allowedInGit": [
+    "Remotion TypeScript/React pure-2D engine source code",
+    "Procedural SVG rig components, prop registries, and layout solvers",
+    "V8.0.0 JSON schemas, validators, and regression test suites",
+    "SHA-pinned GitHub Actions workflow definitions",
+    "Sanitized structural timing/QA gate configurations without restricted story prose"
+  ],
+  "forbiddenInGit": [
+    "Source narration WAV/MP3/AAC/FLAC audio",
+    "Approved user Bengali script markdown and storyboard markdown",
+    "ASR word transcripts, SRT/VTT subtitles, and story-bearing dialogue ledgers",
+    "Rendered MP4/MOV/WEBM chunks and master video files",
+    "PATs, OAuth tokens, service-account keys, and cloud folder identifiers"
+  ],
+  "protectedTransport": "Unpublished GitHub Draft Releases (draft=true) accessed via ephemeral GITHUB_TOKEN over HTTPS API only"
+}

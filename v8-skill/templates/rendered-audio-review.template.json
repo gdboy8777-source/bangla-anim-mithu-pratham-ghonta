@@ -1,0 +1,33 @@
+{
+  "reviewer": "REPLACE_WITH_REVIEWER",
+  "reviewedAt": "REPLACE_WITH_ISO_TIMESTAMP",
+  "containerSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "fps": 24,
+  "expected": {
+    "durationSeconds": 600,
+    "durationToleranceSeconds": 0.05,
+    "maxAvDurationDriftSeconds": 0.05,
+    "maxStartOffsetSeconds": 0.05,
+    "sampleRate": 48000,
+    "channels": 2,
+    "codecName": "aac",
+    "maxTruePeakDbfs": -1.0
+  },
+  "intentionalSilenceRanges": [
+    {
+      "startSeconds": 120,
+      "endSeconds": 124,
+      "reason": "Approved dramatic silence",
+      "evidencePath": "qa/audio/intentional-silence.wav"
+    }
+  ],
+  "mustHearEvents": [
+    {
+      "id": "door-bolt",
+      "startFrame": 240,
+      "endFrame": 264
+    }
+  ],
+  "actualListeningReview": true,
+  "listeningEvidencePath": "qa/audio/full-mix-review.md"
+}

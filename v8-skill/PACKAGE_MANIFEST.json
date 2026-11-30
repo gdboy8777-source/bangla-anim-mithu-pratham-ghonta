@@ -1,0 +1,1235 @@
+{
+  "package": "Bangla Remotion Animation Studio",
+  "version": "8.0.0",
+  "upgrade_type": "cumulative-pose-topology-hand-anatomy-prop-anchor-authentic-set-design-opening-hook-and-proof-gates",
+  "base_package": "V7.0.0",
+  "preserved_foundations": [
+    "V3",
+    "V4",
+    "V4.1",
+    "V4.1.1",
+    "V4.2.0",
+    "V5.0.0",
+    "V6.0.0",
+    "V7.0.0"
+  ],
+  "active_skill": "SKILL.md",
+  "repository_visibility": "public-permanent-user-decision",
+  "local_workstation_role": "control-plane-only",
+  "cloud_compute": {
+    "provider": "GitHub Actions",
+    "runner_label": "ubuntu-latest",
+    "target_vcpu_per_worker": 4,
+    "target_ram_gb": 16,
+    "max_parallel_default": 20,
+    "actual_concurrency_requires_live_verification": true,
+    "user_pat_to_runner": false,
+    "local_heavy_compute": "prohibited unless user explicitly authorizes"
+  },
+  "forensic_model": {
+    "wave1": "source-data-story-visual-action-rig-asset-camera-audio-and-editing-contracts",
+    "wave2": "full-decoded-rendered-video-pixel-motion-exposure-contact-sheets-native-ROI-and-final-muxed-audio",
+    "v8_extension": "pose-topology-hand-anatomy-prop-body-anchors-set-inventory-opening-hook-and-narration-verb-proof",
+    "numeric_audit_fixes_are_build_specific": true,
+    "independent_review_required": true,
+    "actual_final_media_sha_binding_required": true
+  },
+  "playbook_range": "08–90",
+  "playbook_count": 83,
+  "new_playbooks": [
+    "playbooks/81-anatomical-pose-topology-seating-and-support-contacts.md",
+    "playbooks/82-anatomical-hand-forearm-finger-and-grip-system.md",
+    "playbooks/83-prop-body-anchor-mouth-tool-and-contact-geometry.md",
+    "playbooks/84-authentic-production-design-set-inventory-and-anti-duplication.md",
+    "playbooks/85-character-motion-turns-gaze-and-screen-direction-continuity.md",
+    "playbooks/86-opening-hook-retention-beat-design-and-shot-cadence.md",
+    "playbooks/87-story-action-specificity-and-narration-event-visual-proof.md",
+    "playbooks/88-production-scale-perspective-display-hierarchy-and-anti-monster-props.md",
+    "playbooks/89-reference-led-bangladeshi-location-design-and-continuity.md",
+    "playbooks/90-v8-five-wave-implementation-and-proof-gates.md"
+  ],
+  "new_validators": [
+    "tools/validate_pose_contacts.py",
+    "tools/validate_hand_anatomy.py",
+    "tools/validate_prop_anchors.py",
+    "tools/validate_set_inventory.py",
+    "tools/validate_opening_hook.py",
+    "tools/validate_visual_action_proof.py"
+  ],
+  "schemas_count": 36,
+  "templates_count": 53,
+  "validators_count": 34,
+  "regression_tests": {
+    "v5": "tools/tests/test_validators.py",
+    "v6": "tools/tests/test_v6_validators.py",
+    "v7": "tools/tests/test_v7_validators.py",
+    "v8": "tools/tests/test_v8_validators.py",
+    "v8_synthetic_case_count": 12
+  },
+  "files": [
+    {
+      "path": ".github/workflows/v8-skill-package-qa.yml",
+      "bytes": 2237,
+      "sha256": "980eca87a52428b37a5063e4248b8d63d1d1001976be96c9b215c12813ef2c3d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10909,
+      "sha256": "676a08745acf43287560e20638a7173e5693d4ff0f7c7f2612f36ad129f1c14b"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 238392,
+      "sha256": "d5e7e6a25d1355959434d1e2307b0e0ee28a115693c4373e01f9ef9d016a39bc"
+    },
+    {
+      "path": "V8.0.0_CHANGELOG.md",
+      "bytes": 3278,
+      "sha256": "05d6a71aba0fb13939c6f538d544ba2b543064dccae1ffa30f002e41ccc4ecee"
+    },
+    {
+      "path": "playbooks/08-illusion-of-life-and-character-acting.md",
+      "bytes": 2228,
+      "sha256": "aa6f111373b09c4acdc29f79e46a35436141beadd3919bfd6906ec50f4e0ef8b"
+    },
+    {
+      "path": "playbooks/09-camera-language-and-shot-composition.md",
+      "bytes": 1498,
+      "sha256": "4ae91498ef1941caa12ed8c3bdb359d177355e1ac8d43dbd363dab4fe7f4dd73"
+    },
+    {
+      "path": "playbooks/10-dialogue-lipsync-and-speech-bubbles.md",
+      "bytes": 1976,
+      "sha256": "d10d287de1906e370cdb97be4350c5a15750a901009e7ead7a9ec42061ef2a9a"
+    },
+    {
+      "path": "playbooks/11-physical-interaction-and-contact.md",
+      "bytes": 1265,
+      "sha256": "8ce19688da6323c3c4e815a9dd38db857db2247a626ca316f6573c28f2eb0182"
+    },
+    {
+      "path": "playbooks/12-emotion-gaze-and-character-personality.md",
+      "bytes": 997,
+      "sha256": "4fc38efc281bea0cf4e6adfd769455e84bc933ea85ca12c50a9c5022b14259dd"
+    },
+    {
+      "path": "playbooks/13-cinematic-lighting-depth-and-materials.md",
+      "bytes": 993,
+      "sha256": "ea540f8faa4b13df04886bf34f32fbad63a3d98ae5ce611a182c1bd493de3f75"
+    },
+    {
+      "path": "playbooks/14-visual-storytelling-editing-and-rhythm.md",
+      "bytes": 646,
+      "sha256": "cef17aaecba4ba8b627f2b233c5be01e17ff8539c023ea63e4626eb3194936a5"
+    },
+    {
+      "path": "playbooks/15-background-behaviour-and-environmental-response.md",
+      "bytes": 561,
+      "sha256": "e2791e112aeebc29c160c2feec6b6e23fe18cf780bdad2c3f84444bb204b3e7b"
+    },
+    {
+      "path": "playbooks/16-animation-defect-detection-and-regression.md",
+      "bytes": 1436,
+      "sha256": "bc9d53cc056528479d2e7b549066ed3cb78bc7dfc58deabd878b1b967f1a776a"
+    },
+    {
+      "path": "playbooks/17-shot-templates-and-production-data.md",
+      "bytes": 1424,
+      "sha256": "2707b3b9d7f688e9013183aa0b58ba284e33b4da8e887ccb2cc97ab2ba2c1376"
+    },
+    {
+      "path": "playbooks/18-character-turnaround-and-view-consistency.md",
+      "bytes": 1568,
+      "sha256": "88569aa94505fb1d11814b1611c38f07e271e8be5a9929117671e47f57a1eb42"
+    },
+    {
+      "path": "playbooks/19-environment-richness-and-set-dressing.md",
+      "bytes": 1736,
+      "sha256": "03deb56672842c4f18b1ff9d0cd43c3b1e944747e2515180207c8d7a91140cc9"
+    },
+    {
+      "path": "playbooks/20-detailed-prop-and-asset-craft.md",
+      "bytes": 1753,
+      "sha256": "df17aed81c122348189e395951032b145cb2240fcca781c3ed76cea174f38011"
+    },
+    {
+      "path": "playbooks/21-living-bangladeshi-world-ecosystem.md",
+      "bytes": 1430,
+      "sha256": "b84d7584bb96dd3b5bede67d2ec794e1a27d641642bbc5e085bc3964ab7ee5cf"
+    },
+    {
+      "path": "playbooks/22-shot-expansion-and-coverage-planning.md",
+      "bytes": 1509,
+      "sha256": "8ce2bfdff923642940dfb934b51de8631f6858a9014de99bb1e71d28123207c6"
+    },
+    {
+      "path": "playbooks/23-dynamic-cinematography-and-camera-motion.md",
+      "bytes": 1249,
+      "sha256": "7d011a99a8ce116cddbe8042b28690842931ba27c06d3fb56e0d8644f9232b28"
+    },
+    {
+      "path": "playbooks/24-scene-pacing-and-shot-duration.md",
+      "bytes": 1305,
+      "sha256": "8fc7080e4ab8c184b8d40cb0a9f6c58e033b401f0adc4bc58a3424eba18c22c6"
+    },
+    {
+      "path": "playbooks/25-character-performance-proof-and-acting-qa.md",
+      "bytes": 1164,
+      "sha256": "ee59bbf8ee259bdf053f92590fb1bb979e657a271ae0dbfd70fca8b8d2bf706a"
+    },
+    {
+      "path": "playbooks/26-practical-light-source-and-continuity.md",
+      "bytes": 1225,
+      "sha256": "a209b1981bcc9eb5d0e90b2f3935259e84e0518fc9a1b8062ce0221eaece20e3"
+    },
+    {
+      "path": "playbooks/27-reference-research-to-design-traceability.md",
+      "bytes": 1225,
+      "sha256": "171230a6437c59606d45fc24ae2b4062c3dd45a19634ce57249b6b0d46e69aa7"
+    },
+    {
+      "path": "playbooks/28-visual-richness-audit-and-regression.md",
+      "bytes": 1243,
+      "sha256": "66896245f64464872779b2014dfe637a3c3ef14d87b877c2595c56f69b9f1d3f"
+    },
+    {
+      "path": "playbooks/29-github-cloud-first-parallel-execution.md",
+      "bytes": 20373,
+      "sha256": "068e4db04e8f45a7beec10475ccc473a14e69a12c9ddd04952bf9c68837b1244"
+    },
+    {
+      "path": "playbooks/30-advanced-animation-performance-and-motion-design.md",
+      "bytes": 3965,
+      "sha256": "eeb2ad1d124b53c795fee603ada16079bb82fb7fe9a0838f2b8ef676412137f0"
+    },
+    {
+      "path": "playbooks/31-bengali-lipsync-engineering-and-verification.md",
+      "bytes": 3805,
+      "sha256": "87fd618d013a913b15a56e65d4792fb6a7bb89004582a01315ac7e80c7e3c23d"
+    },
+    {
+      "path": "playbooks/32-storyboard-animatic-and-previsualization.md",
+      "bytes": 2725,
+      "sha256": "bcbb193ced729ef3984c0d40f63f5174de808388618a811005e17c5fc08bcd45"
+    },
+    {
+      "path": "playbooks/33-automated-visual-and-motion-qa.md",
+      "bytes": 3129,
+      "sha256": "b0470b8594bdd853d5d0ec64fb0b10ea91ba13d7b4107b4ee91b42f811f0bb5f"
+    },
+    {
+      "path": "playbooks/34-structured-data-contracts-and-schema-validation.md",
+      "bytes": 2541,
+      "sha256": "8e9d3269bdf89b5a094112cffc2bc53a2c52e2c954dbf1f25719c042c254e34e"
+    },
+    {
+      "path": "playbooks/35-art-direction-and-style-consistency.md",
+      "bytes": 2526,
+      "sha256": "94917febadfcf5c2e455d8bbfd2e588cfeeb957234a58fef2f968b5870ee2a9e"
+    },
+    {
+      "path": "playbooks/36-background-characters-and-crowd-behaviour.md",
+      "bytes": 2023,
+      "sha256": "3d88744308100bfefe9753aa8f5bdb8c30e9c11236a5defa507db81e93a62084"
+    },
+    {
+      "path": "playbooks/37-cinematic-soundscape-and-environmental-audio.md",
+      "bytes": 2333,
+      "sha256": "781e422d481736277592b37302b0fe6e7cbc01318340f838607538bb5e02d962"
+    },
+    {
+      "path": "playbooks/38-scene-blocking-and-character-choreography.md",
+      "bytes": 1920,
+      "sha256": "37e642b6e7cb9ee46ecae2e8c2ffa0af3756702a192e932039878b9f705e12b6"
+    },
+    {
+      "path": "playbooks/39-asset-reuse-variation-and-version-governance.md",
+      "bytes": 2171,
+      "sha256": "a9e5261021a4a87ad68efd4366bb34f67c42b45406cb07ac89fa3b7b7db89c4c"
+    },
+    {
+      "path": "playbooks/40-render-performance-and-cloud-resource-optimization.md",
+      "bytes": 3460,
+      "sha256": "09ef1ba7c510677fe5e253f64460fe266e7e0f5fee13691e77e370bea687116f"
+    },
+    {
+      "path": "playbooks/41-full-film-regression-and-delivery-verification.md",
+      "bytes": 2695,
+      "sha256": "5864f5d6cd50f96f02c72209204934cadd4e48d57d9a0ff84e470c0bf7482a71"
+    },
+    {
+      "path": "playbooks/42-master-film-forensic-audit-and-defect-prevention.md",
+      "bytes": 5696,
+      "sha256": "a46945fa1080b9b327ab6239c15f4a2c67b24e206f345d30dcce3d191de4e47f"
+    },
+    {
+      "path": "playbooks/43-end-to-end-lipsync-coverage-and-chunk-integrity.md",
+      "bytes": 4668,
+      "sha256": "dcbc35f4a2a152bbd52d52dc0ce24b2b0a4e2aa9c1910a0049f9ad8d1c41148e"
+    },
+    {
+      "path": "playbooks/44-svg-mouth-anatomy-and-multi-scale-rig-validation.md",
+      "bytes": 3624,
+      "sha256": "215b712054de3e27ec61f69ae0451790b3e3a2cefb903f5f07c5ad042d828f33"
+    },
+    {
+      "path": "playbooks/45-character-identity-age-costume-and-cross-shot-lock.md",
+      "bytes": 3284,
+      "sha256": "c4d115aa6b893c16280c0c40d2e5c56495f0ea5e2439ab0f5546b21ca4961b20"
+    },
+    {
+      "path": "playbooks/46-dialogue-edit-continuity-and-anti-strobe-cut-engine.md",
+      "bytes": 3214,
+      "sha256": "764cf4df52f793266ef0a812b083cfc5ab964ef6c09cbe1b9e6ca1529fd55c95"
+    },
+    {
+      "path": "playbooks/47-location-geography-and-shot-continuity-contract.md",
+      "bytes": 2644,
+      "sha256": "a688544ddeebd8d9cca744c35aeb35f2f3f39d6d2d08cb63440024ae5b0aa506"
+    },
+    {
+      "path": "playbooks/48-camera-rig-math-overscan-parallax-and-motion-validation.md",
+      "bytes": 3027,
+      "sha256": "0546c0ddeb68b911a1ec19b550da362b452c6227d75819def61a284a6dc83a9e"
+    },
+    {
+      "path": "playbooks/49-physical-acting-contact-prop-transfer-and-reaction-proof.md",
+      "bytes": 2752,
+      "sha256": "6fb3438bafb4c22f7c9e3489c782c9674348c751569c2401feda18f7137b2bb0"
+    },
+    {
+      "path": "playbooks/50-story-fact-calendar-weather-number-and-prop-continuity.md",
+      "bytes": 2894,
+      "sha256": "3d5df32d3447659d6381667981f902a4d90a2b196073a44f76e9d67407c3bdff"
+    },
+    {
+      "path": "playbooks/51-line-by-line-narration-to-visual-coverage-and-event-order.md",
+      "bytes": 3010,
+      "sha256": "d86c397ef00851caa1633f5f5060bca08dcfe8ed25241e82dd1caeb984a8a786"
+    },
+    {
+      "path": "playbooks/52-full-film-render-evidence-and-regression-review.md",
+      "bytes": 2594,
+      "sha256": "9201d9989039499944ce2e53b958544b9d5b78b526db30d0fc5d45a75402f229"
+    },
+    {
+      "path": "playbooks/53-root-cause-defect-register-and-release-prevention.md",
+      "bytes": 1956,
+      "sha256": "199170735f85f72a3df17b600a53b50fe62d178b21ecc17fe95ff0daf8b148a2"
+    },
+    {
+      "path": "playbooks/54-agent-task-planning-source-of-truth-and-assumption-control.md",
+      "bytes": 2799,
+      "sha256": "3127a0a92154412e26a7e389282b8f3dbc19a1aa00bd66df91325b5cc4573709"
+    },
+    {
+      "path": "playbooks/55-safe-repository-editing-transactional-patches-and-recovery.md",
+      "bytes": 2554,
+      "sha256": "210a655718528d53817808b16e9b2597e5e8f45512645d4fc48ca6860af3328b"
+    },
+    {
+      "path": "playbooks/56-canonical-data-contracts-identifiers-and-schema-migrations.md",
+      "bytes": 2041,
+      "sha256": "2c73e5c965416cd8a3176a3bb9ec364c00540eed9b5c0a85918edb6f2b5b6335"
+    },
+    {
+      "path": "playbooks/57-media-ingest-file-integrity-and-asset-provenance.md",
+      "bytes": 1976,
+      "sha256": "e07085117d2b44cd43481ff955c622cec1e4da73112441d84291f7b5f583c2f7"
+    },
+    {
+      "path": "playbooks/58-master-audio-integrity-loudness-sync-and-final-mux.md",
+      "bytes": 2097,
+      "sha256": "69fc8da617e474d9d25730be82886b9c3c8b0cd72741c632f876f12d844a6414"
+    },
+    {
+      "path": "playbooks/59-bengali-typography-text-shaping-and-subtitle-layout.md",
+      "bytes": 2395,
+      "sha256": "5d16a82d1d6a1ec3c95a152288dd3ede0aecdd04011404e10d0f79f01a212573"
+    },
+    {
+      "path": "playbooks/60-stage-geometry-perspective-occlusion-and-collision-validation.md",
+      "bytes": 1740,
+      "sha256": "364fa5a201620e12aee97fa5b9a5e63acec71413a553f55193cf3d7859be8923"
+    },
+    {
+      "path": "playbooks/61-cross-scene-character-prop-costume-and-location-continuity.md",
+      "bytes": 1381,
+      "sha256": "5dfa95001452e36c5cba8815857d3849ef55f530743958b7bcd7d4f1a66bf377"
+    },
+    {
+      "path": "playbooks/62-deterministic-remotion-code-quality-and-dependency-reproducibility.md",
+      "bytes": 2454,
+      "sha256": "9277a8d3e13a7685f3ad8669513deed8b64dbb04e588828ad5eb70a9e1a0c281"
+    },
+    {
+      "path": "playbooks/63-timeline-timecode-frame-boundaries-and-transition-integrity.md",
+      "bytes": 1373,
+      "sha256": "7bec061cecea9e0ae9d4d1e68fd28c55a3bf4afb2e2e0b6279b30dac5092f4ed"
+    },
+    {
+      "path": "playbooks/64-chunk-render-assembly-codecs-and-output-delivery-validation.md",
+      "bytes": 1692,
+      "sha256": "f21934f6cb03c5d0fd3b290bb6b0dc8d92b2902f98f974a4971806bb3b9989b8"
+    },
+    {
+      "path": "playbooks/65-public-repository-security-secrets-supply-chain-and-licensing.md",
+      "bytes": 2242,
+      "sha256": "02413a110af657231060a0178f34c35540be9bfa71b620f817146eda60407f1b"
+    },
+    {
+      "path": "playbooks/66-github-actions-reliability-parallelism-cache-and-cost-control.md",
+      "bytes": 2314,
+      "sha256": "64a9c35ca052fe25fea4a47e0a5c9bacc38758f5bb1aac168555d879ca3c1511"
+    },
+    {
+      "path": "playbooks/67-visual-accessibility-colour-safe-areas-and-platform-delivery.md",
+      "bytes": 1344,
+      "sha256": "0294fb5070df26aebedfb6ec7d6c117f50d4e0b47e2344345f91e6fb8a4dcbf6"
+    },
+    {
+      "path": "playbooks/68-independent-critique-adversarial-review-and-evidence-quality.md",
+      "bytes": 1662,
+      "sha256": "f6768bb99aeb926ee587e407f7cffee7e64f425388b93c866fe9c348a87fc242"
+    },
+    {
+      "path": "playbooks/69-failure-recovery-rollback-incremental-repair-and-time-saving.md",
+      "bytes": 1763,
+      "sha256": "212c7ce684b1284a1fb632336a36daa37c67b4068353d6a96690d4b900b119ee"
+    },
+    {
+      "path": "playbooks/70-final-handoff-provenance-versioning-and-agent-honesty.md",
+      "bytes": 1462,
+      "sha256": "10a9d9882f340dca8bbfde60b0c6915144a1db2817075d72fa73692a2262f795"
+    },
+    {
+      "path": "playbooks/71-two-wave-forensic-film-audit-and-render-pixel-proof.md",
+      "bytes": 4157,
+      "sha256": "c9ecb60e116c2d0c610ba29ed5d0009a97248f41b0586debbab77b03007dbbfe"
+    },
+    {
+      "path": "playbooks/72-full-film-opencv-motion-cut-exposure-and-freeze-analysis.md",
+      "bytes": 2932,
+      "sha256": "dbfecfc1ad7f681b878797fd53685b6ad70e9e7b7aef946421fdc1e110287d87"
+    },
+    {
+      "path": "playbooks/73-soundscape-foley-coverage-and-mix-dynamics.md",
+      "bytes": 4198,
+      "sha256": "6e55b7c892553a8cd8faacdceeab90358a492a38446260e3fb93385baefebc94"
+    },
+    {
+      "path": "playbooks/74-prop-scale-semantic-recognition-hand-and-insert-craft.md",
+      "bytes": 2207,
+      "sha256": "34dbaefc5d3c1176744b56c0b9f88bcda93e06b8926379479a88436cb5455519"
+    },
+    {
+      "path": "playbooks/75-expression-aware-viseme-mouth-eye-and-tear-performance.md",
+      "bytes": 2179,
+      "sha256": "b47535c1776a4f34497a4505d67b859886efffa3a970d38ca6af9d8df9eecaaa"
+    },
+    {
+      "path": "playbooks/76-character-silhouette-anatomy-beard-hair-costume-and-posture.md",
+      "bytes": 2005,
+      "sha256": "013dfd17620db66c5daf09b6963bc652e7eed2defe9efec98e17bf3571fdb774"
+    },
+    {
+      "path": "playbooks/77-colour-exposure-lighting-and-shot-boundary-continuity.md",
+      "bytes": 1468,
+      "sha256": "bb77345ff0a1b50079a7bf775d4097b9e0283a4da9f34aa2f11b530a912d3c72"
+    },
+    {
+      "path": "playbooks/78-dialogue-bubble-geometry-tail-safe-area-and-mobile-render.md",
+      "bytes": 1622,
+      "sha256": "402e19df15788a66ef5614fb3aefeda8e57d6b68f9ecb3f3951e826ec01a76be"
+    },
+    {
+      "path": "playbooks/79-shot-rhythm-bookends-and-long-shot-activity-budget.md",
+      "bytes": 2183,
+      "sha256": "fa0324d3ff4c8250e5b81f02b4b82763e6cb239308c8b5c0b27ba7bfca004942"
+    },
+    {
+      "path": "playbooks/80-visual-regression-proof-pack-and-independent-release-approval.md",
+      "bytes": 2810,
+      "sha256": "8d6729e825635ae9317a1d3b70a4503db8457495e7410737299873acd0c5695c"
+    },
+    {
+      "path": "playbooks/81-anatomical-pose-topology-seating-and-support-contacts.md",
+      "bytes": 4454,
+      "sha256": "09f7b6b9a4ecdaec4e75fbee2cc121a39a14d72e5771a1a88147ac7876644790"
+    },
+    {
+      "path": "playbooks/82-anatomical-hand-forearm-finger-and-grip-system.md",
+      "bytes": 3668,
+      "sha256": "c893935bf731f50e9403a6d9c3d64b9fded07e47dfd1b875dda2f0659eb28e20"
+    },
+    {
+      "path": "playbooks/83-prop-body-anchor-mouth-tool-and-contact-geometry.md",
+      "bytes": 3303,
+      "sha256": "71ac35d064f94f584aced6504ef60fe3597c37be52ca3498c15383a2c2787626"
+    },
+    {
+      "path": "playbooks/84-authentic-production-design-set-inventory-and-anti-duplication.md",
+      "bytes": 3765,
+      "sha256": "06b95878a0c00eaf64975b31ca524edb397364af2ef6179466f5e8372146a24f"
+    },
+    {
+      "path": "playbooks/85-character-motion-turns-gaze-and-screen-direction-continuity.md",
+      "bytes": 2356,
+      "sha256": "7cf0c599ef72cd57025fba613a3f9f740e4e84d685ecdd53457060b6e7dd5740"
+    },
+    {
+      "path": "playbooks/86-opening-hook-retention-beat-design-and-shot-cadence.md",
+      "bytes": 2545,
+      "sha256": "19fc934daae4001e7eb0962be872f8b494ac9100ae55ed9222b3380b84e699e1"
+    },
+    {
+      "path": "playbooks/87-story-action-specificity-and-narration-event-visual-proof.md",
+      "bytes": 2241,
+      "sha256": "63d629c3dd0cc3c0607e64dff7352404f1d130472f302d86c460dc478946f12a"
+    },
+    {
+      "path": "playbooks/88-production-scale-perspective-display-hierarchy-and-anti-monster-props.md",
+      "bytes": 1977,
+      "sha256": "c20b6fe3d40ea5c529f65eb53e1fec979887bb5fbd0a2fe9d968b8524d6b9b7f"
+    },
+    {
+      "path": "playbooks/89-reference-led-bangladeshi-location-design-and-continuity.md",
+      "bytes": 2605,
+      "sha256": "01140c360994048fe08c779bebc1ae2a671707735da0b8c3142074715f8837f1"
+    },
+    {
+      "path": "playbooks/90-v8-five-wave-implementation-and-proof-gates.md",
+      "bytes": 3991,
+      "sha256": "69b735a0f288a7d87aef2896424868f473bcb556e532ce68d138167611894855"
+    },
+    {
+      "path": "qa/AGENT_FAILURE_MODE_TAXONOMY.md",
+      "bytes": 14948,
+      "sha256": "a07ebf648b289a4b51dd457c4fa818237319292bd80a9d292eb5bd4b8c910fa1"
+    },
+    {
+      "path": "qa/FORENSIC_FAILURE_PATTERN_CATALOG.md",
+      "bytes": 5556,
+      "sha256": "a1d85a5e9c7ecd5b9ad6dfa8f081abcc101bc76b2d1143f224bfa07eb4e1f912"
+    },
+    {
+      "path": "qa/PRODUCTION_QA_CHECKLIST.md",
+      "bytes": 43894,
+      "sha256": "e36a8fc5006434174748814fad885dfdced890d00fae85d5a000d40907b797cd"
+    },
+    {
+      "path": "qa/TWO_WAVE_FORENSIC_PROTOCOL.md",
+      "bytes": 4284,
+      "sha256": "34b76890c8bcf5227ecca131f485668d36331d5ddccfd01648afd5a8ad761c60"
+    },
+    {
+      "path": "qa/V8_REBUILD_BLUEPRINT.md",
+      "bytes": 6196,
+      "sha256": "a53235927819bb9fa16f60c907bfd0e00b6b7fef9c6fc63bf5376d19fa9e255c"
+    },
+    {
+      "path": "qa/WAVE2_RENDERED_FILM_FAILURE_CATALOG.md",
+      "bytes": 8110,
+      "sha256": "9b2779c03a8f733f5c14ba40689606fa1bae7315ac3baee993212e5f68aab24d"
+    },
+    {
+      "path": "schemas/README.md",
+      "bytes": 1606,
+      "sha256": "0a03313d7a691645b0ceb6012618a409f0980ef8f4d56c29da0b1c1c38e5586d"
+    },
+    {
+      "path": "schemas/animation-performance.schema.json",
+      "bytes": 2364,
+      "sha256": "6496035ae500bc0133e179d7ce6b95f290bcdb67d88bd3f76584893eb8614964"
+    },
+    {
+      "path": "schemas/asset-manifest.schema.json",
+      "bytes": 1407,
+      "sha256": "75655e9a3fafbb5dc34b9303c2e82dbdb748441fe7c87ec6bd089721017356b7"
+    },
+    {
+      "path": "schemas/audio-delivery.schema.json",
+      "bytes": 1254,
+      "sha256": "6edad71942d2756ffed80a435493d03642289e71c4aab551a644358652ff0ed6"
+    },
+    {
+      "path": "schemas/bengali-lipsync.schema.json",
+      "bytes": 3060,
+      "sha256": "084bc5324f45c5a19d43b29c0818f0bf3c371a508bd782af79f14a076662b2a2"
+    },
+    {
+      "path": "schemas/camera-motion-test.schema.json",
+      "bytes": 2052,
+      "sha256": "d8cf11e07ed4167f159a7b7ddbba520bfdfd52f0dfbf5534755265f68cd2b4af"
+    },
+    {
+      "path": "schemas/change-safety.schema.json",
+      "bytes": 1645,
+      "sha256": "c8536479796cd6d37aa0b69327be65587f3366646368f706671a4db6d0e95004"
+    },
+    {
+      "path": "schemas/character-identity-ledger.schema.json",
+      "bytes": 2537,
+      "sha256": "e1d747800cbfa63fa01fc650949cfab4c8d443825b6bf337fee524981f6fcf5a"
+    },
+    {
+      "path": "schemas/cloud-job-manifest.schema.json",
+      "bytes": 1932,
+      "sha256": "71ef23bcfcfa3db1f9f2c0f74b70a5bbb100b9699cf9f750b157a2373a7eae08"
+    },
+    {
+      "path": "schemas/continuity-fact-ledger.schema.json",
+      "bytes": 1641,
+      "sha256": "40ef1fae2bf516827c805d25ad5b5bc8b9f2c3881fbaafba13036c8d7b9a983a"
+    },
+    {
+      "path": "schemas/delivery-verification.schema.json",
+      "bytes": 2518,
+      "sha256": "8e4cc82e40e35a7d07c3c83fdf3d7ac73b9a1c3d8c29c848b53c37d79c92b2b7"
+    },
+    {
+      "path": "schemas/dialogue-ui-geometry.schema.json",
+      "bytes": 788,
+      "sha256": "24b39595d52eb8fcc5e81c7217cb75e384fb760c7c81b8e2779c221d624cfe85"
+    },
+    {
+      "path": "schemas/expression-viseme-compatibility.schema.json",
+      "bytes": 583,
+      "sha256": "0b100948f30d8c2aad86059543261bbb448494d08dfdb762e11ecd049199aa28"
+    },
+    {
+      "path": "schemas/forensic-audit.schema.json",
+      "bytes": 1902,
+      "sha256": "04fbd53948b2b49fc489f050feb2d61f106401a00d256de9d8b08442e83b7c11"
+    },
+    {
+      "path": "schemas/hand-anatomy.schema.json",
+      "bytes": 1677,
+      "sha256": "cf6073f7ffa65184d5871100a58332d26f4f81584aeb1dcd51e7aa7abd8c8bf0"
+    },
+    {
+      "path": "schemas/lipsync-integrity.schema.json",
+      "bytes": 3425,
+      "sha256": "e32c595f009a7ad3cd98594a4bbad6baeed96747c069e76a0fbf0e29ecf0d328"
+    },
+    {
+      "path": "schemas/narration-visual-matrix.schema.json",
+      "bytes": 2925,
+      "sha256": "f2248cdf0367d8b344502937d86a4f15e0751b73c596b5e979e4e8b04550393e"
+    },
+    {
+      "path": "schemas/opening-hook.schema.json",
+      "bytes": 1560,
+      "sha256": "7a3e6b654c8a27d9ca6d1ea1379fa790bb888fc75833296d22acd85db600effb"
+    },
+    {
+      "path": "schemas/pose-contact.schema.json",
+      "bytes": 2730,
+      "sha256": "51fa1190082fd9915110815e1d8d6baef2e6e48eeaa2677360ef8bd8ffa2b2cb"
+    },
+    {
+      "path": "schemas/prop-anchor.schema.json",
+      "bytes": 1884,
+      "sha256": "0ff5f0f3fb69f64669479dde1190c4e6d8c7cbd853f451580a49a5405f8b8332"
+    },
+    {
+      "path": "schemas/prop-scale.schema.json",
+      "bytes": 551,
+      "sha256": "b7c3bff85f772c482859a9016ccb3b893c9704370c451f1b21e2eabe5a218578"
+    },
+    {
+      "path": "schemas/release-evidence.schema.json",
+      "bytes": 1903,
+      "sha256": "d4d1440f8bd3de5d7b76814c7e1372ee35ef8b3dcab80c1cecc051079ec3e9e2"
+    },
+    {
+      "path": "schemas/render-chunks.schema.json",
+      "bytes": 1334,
+      "sha256": "1a9bd5afbfada9a00765158a071afc7878c8048fd6f9aad4e6c6ebf5bf19d1bb"
+    },
+    {
+      "path": "schemas/rendered-audio-analysis.schema.json",
+      "bytes": 900,
+      "sha256": "f391e0bf3e9ab91f3ed22b3994cd9b81dd119be7fc98426bb883da12faa08c08"
+    },
+    {
+      "path": "schemas/rendered-audio-review.schema.json",
+      "bytes": 1001,
+      "sha256": "c6be248fa8c7fde69d94e77984f95c5277588c7924acbf2a95f4ada3fb3d89d8"
+    },
+    {
+      "path": "schemas/rendered-film-analysis.schema.json",
+      "bytes": 1479,
+      "sha256": "f608abb47ed2861efe5f4a0aedc735866050af33b3a09009a3c3d63e43f68e7d"
+    },
+    {
+      "path": "schemas/rendered-film-review.schema.json",
+      "bytes": 692,
+      "sha256": "94fdac9de34c75adfd82fcf62f1dd91e0b917a0306d6b3113cd581d3ed3d2373"
+    },
+    {
+      "path": "schemas/set-inventory.schema.json",
+      "bytes": 3774,
+      "sha256": "73a1e0d5754c49b59e70d2bcece93597476f1b17abce701a16be858bce9f5fc0"
+    },
+    {
+      "path": "schemas/shot-rhythm.schema.json",
+      "bytes": 733,
+      "sha256": "6480b3142dde68446a8bfd4286fea8824203f7abf859489a084d032c7a4c6eb7"
+    },
+    {
+      "path": "schemas/soundscape-coverage.schema.json",
+      "bytes": 2657,
+      "sha256": "baf00300b4132027eedc70df20992ae7ca6a6a5108110767b93903f2939994bf"
+    },
+    {
+      "path": "schemas/speaker-rig-binding.schema.json",
+      "bytes": 2866,
+      "sha256": "5d846179a4f2b9c7051bdfa3035ee3f9c51dd6407ad10ec210361cb906214b17"
+    },
+    {
+      "path": "schemas/storyboard-animatic.schema.json",
+      "bytes": 2064,
+      "sha256": "4094da8521262427ee7739bc369470cb641706d27d20b1d6d25c51e7831fd0d2"
+    },
+    {
+      "path": "schemas/text-layout.schema.json",
+      "bytes": 2037,
+      "sha256": "c3488aef5d57d8150493a8eac8e1d8482fa7bf5dc973311fcbd41cd46d6857d8"
+    },
+    {
+      "path": "schemas/timeline-contract.schema.json",
+      "bytes": 1519,
+      "sha256": "7a97bd44abe6c020f7a47e479a85aba543d7c4439008f8a4f00a57f8373b522d"
+    },
+    {
+      "path": "schemas/visual-action-proof.schema.json",
+      "bytes": 1239,
+      "sha256": "22bc912aef0b0a88290798599e0f536fab15768534a2bb024708253f7b338e9b"
+    },
+    {
+      "path": "schemas/visual-evidence-plan.schema.json",
+      "bytes": 1855,
+      "sha256": "f819ad387152f6e2253e244bb77ed219bd4c4b2f30280acdff3e394bbae72780"
+    },
+    {
+      "path": "schemas/visual-proof-pack.schema.json",
+      "bytes": 554,
+      "sha256": "8e69defbf1b85b0a9f2a8acb18f782f088af3d74083dbce623e3a9448dfd360f"
+    },
+    {
+      "path": "templates/PUBLIC_REPOSITORY_CONTENT_POLICY.md",
+      "bytes": 2546,
+      "sha256": "f528762f219b2cff1cf4e17eb9034ba5e36c1d4d0362d99bd635dda5d911dc75"
+    },
+    {
+      "path": "templates/README.md",
+      "bytes": 815,
+      "sha256": "44dd6290e7d790f9c514a40e6471db55da7915baa80715199d8f3e9db30bf215"
+    },
+    {
+      "path": "templates/animation-performance.template.json",
+      "bytes": 1016,
+      "sha256": "02fe13e242c8c50df9ffc73a31b59d4bd13bc495fd16527f734d4e9b370427cb"
+    },
+    {
+      "path": "templates/art-direction-bible.template.json",
+      "bytes": 790,
+      "sha256": "a772af0d105bc4f493d710b8d2e6df84d0b466c2ecb8793b6457bc1889a10ee5"
+    },
+    {
+      "path": "templates/asset-inventory.template.json",
+      "bytes": 467,
+      "sha256": "23c6e4d392734eed83e3704052e843d0d597fdbedac5e665f7cb316fc0ebe999"
+    },
+    {
+      "path": "templates/asset-manifest.template.json",
+      "bytes": 370,
+      "sha256": "dc892dd58e759386dc1db9af889f01b96f37c7f357c14c30e1ea539022f9a2a8"
+    },
+    {
+      "path": "templates/asset-registry.template.json",
+      "bytes": 746,
+      "sha256": "495a3f8f92f62649c41a0ed67a8154fb4d85a0cce1af8be0fd63bdd20da18158"
+    },
+    {
+      "path": "templates/audio-delivery.template.json",
+      "bytes": 490,
+      "sha256": "71304a4ca3624db1ef69cf2643667f2009be8036f0006c9fede239db590514f2"
+    },
+    {
+      "path": "templates/bengali-lipsync.template.json",
+      "bytes": 969,
+      "sha256": "ce59c1ed12c1ab601eb1b22e46ee8de6fe3d839066b1576fcc453404891ff431"
+    },
+    {
+      "path": "templates/camera-motion-test.template.json",
+      "bytes": 704,
+      "sha256": "1fc99539de5871806d1c3245fd256d012734f19dd22d7843f56a70a59ebddb5e"
+    },
+    {
+      "path": "templates/change-safety.template.json",
+      "bytes": 277,
+      "sha256": "a99b532ebd2f715e3fae406ba16991320e425a13321d58b86cf024d7439d26fe"
+    },
+    {
+      "path": "templates/character-identity-ledger.template.json",
+      "bytes": 1002,
+      "sha256": "cc28fb0002a6867b89dcc5e1b46f6e25b527ea3ffda2e9fb021279a089cdce2b"
+    },
+    {
+      "path": "templates/character-view-coverage.template.json",
+      "bytes": 1002,
+      "sha256": "2b6ff1d80b6fa952205af3916bffe31c1375278bd3b03748384db62a77221b7d"
+    },
+    {
+      "path": "templates/cloud-job-manifest.template.json",
+      "bytes": 527,
+      "sha256": "7109e5bcfc82b5b5e1440bfbdbfe16a371a1a9289ef94f3ebf81b9789c2a0781"
+    },
+    {
+      "path": "templates/continuity-fact-ledger.template.json",
+      "bytes": 776,
+      "sha256": "c5305e7d65ddf9338db0ae938e50bd535b69cedbc06c32bfbd0ad29bba265b69"
+    },
+    {
+      "path": "templates/crowd-behaviour.template.json",
+      "bytes": 537,
+      "sha256": "0e63b205b71d404047b27adff41dd2dbf7b08b7117d98b26ea3c19401f005577"
+    },
+    {
+      "path": "templates/defect-register.template.json",
+      "bytes": 646,
+      "sha256": "c7591fe62ab4cf73c4c933084ad1b3459f21d20af08329e83c7539d3f712469f"
+    },
+    {
+      "path": "templates/delivery-verification.template.json",
+      "bytes": 947,
+      "sha256": "5877db7b6a1103bfd1b975ee438249c8b6e2dd259f1b0df19232e49380412b40"
+    },
+    {
+      "path": "templates/dialogue-ui-geometry.template.json",
+      "bytes": 455,
+      "sha256": "1ebdce50df3b768770643dff3863cbbffbf36cb56b85135ce1326ba60c96a6d1"
+    },
+    {
+      "path": "templates/environment-richness.template.json",
+      "bytes": 506,
+      "sha256": "8a6d03d73203ec4c950f5d68c306c7c7b9b6a8b50e141e74c52d9bb25d78558f"
+    },
+    {
+      "path": "templates/evidence-index.template.json",
+      "bytes": 430,
+      "sha256": "870b5979887f2fc965b043e9baf65c6191a6c32fe60867cee4004b847e822275"
+    },
+    {
+      "path": "templates/examples/sample-asset.svg",
+      "bytes": 210,
+      "sha256": "e0477697596ee0a1aa02dd75f4571deb7db46479372045d3017b868165998b59"
+    },
+    {
+      "path": "templates/expression-viseme-compatibility.template.json",
+      "bytes": 858,
+      "sha256": "f3ce80c6692a579b8f2f448b6a2e38df6c970ed7715214f6110d1996c0ab4973"
+    },
+    {
+      "path": "templates/forensic-audit.template.json",
+      "bytes": 1499,
+      "sha256": "4e314efea6562d2c411d2f85cb242166bd72565b50309113986ca08efb838ea5"
+    },
+    {
+      "path": "templates/github-cloud-execution.template.json",
+      "bytes": 2666,
+      "sha256": "5421fed0ecda57f9dc1b764069c5a4b68bd7483c3b85d12e0ec394f7edcaee61"
+    },
+    {
+      "path": "templates/hand-anatomy.template.json",
+      "bytes": 1225,
+      "sha256": "38f5249e17ef0ab6b5416d74a10249d3fc2177de25ebe53ef2440a9b35a5f002"
+    },
+    {
+      "path": "templates/lipsync-integrity.template.json",
+      "bytes": 838,
+      "sha256": "23001beab43ffdb9ca54f54a7d05d2d1261e05c29a2d8f4ca72622e3df2c3410"
+    },
+    {
+      "path": "templates/narration-visual-matrix.template.json",
+      "bytes": 1263,
+      "sha256": "99e59951979785fcd5d952c30f1cc78f52d0ef80ceb565b395a636ad3a7b1cfc"
+    },
+    {
+      "path": "templates/opening-hook.template.json",
+      "bytes": 1085,
+      "sha256": "be77420b03e21c93633d3150a0f0fc6728e25cd7ef6966472133b3d58b60211b"
+    },
+    {
+      "path": "templates/physical-interaction-proof.template.json",
+      "bytes": 601,
+      "sha256": "0e82d18681e054267caa63433dd05fc8ea81783aaacf2244cb8414e0d1cef5a0"
+    },
+    {
+      "path": "templates/pose-contact.template.json",
+      "bytes": 1345,
+      "sha256": "a19342bc3791f6a3ef4c9971513b31395daddc5c15387096f76b3f2e8e26603e"
+    },
+    {
+      "path": "templates/practical-light-continuity.template.json",
+      "bytes": 609,
+      "sha256": "12657786460e32e7d118e783fa4980fab8ce10eb2dd70374cac050b43e7eca4c"
+    },
+    {
+      "path": "templates/prop-anchor.template.json",
+      "bytes": 753,
+      "sha256": "64096a879a7df9eb6743f6154f934f43db84753cd09d48b694b20d29693bc3e9"
+    },
+    {
+      "path": "templates/prop-scale.template.json",
+      "bytes": 394,
+      "sha256": "70196fe7d61f3be8e8c640c4e00aa20bca367f9280b61383135838d781cd3e62"
+    },
+    {
+      "path": "templates/public-repository-policy.template.json",
+      "bytes": 337,
+      "sha256": "5375a436ccaa038904cdd38a98dbcd696c5829c53df2decd78257951b6827bfc"
+    },
+    {
+      "path": "templates/release-evidence.template.json",
+      "bytes": 457,
+      "sha256": "15d2c49c1bb626d46bea44eb74e73b5cdba3c91d434fd7318d0aeba2fdf1d2d1"
+    },
+    {
+      "path": "templates/remotion-source-allowlist.template.json",
+      "bytes": 116,
+      "sha256": "9ac48580546cd959132ae11097ccb1fdbdcdbd3bc6f80d7fa6482f620e28a49b"
+    },
+    {
+      "path": "templates/render-benchmark.template.json",
+      "bytes": 613,
+      "sha256": "0b4177645b201cf0460125b05081545d60ea7415cd5d166e032ddc699c7e8fdb"
+    },
+    {
+      "path": "templates/render-chunks.template.json",
+      "bytes": 519,
+      "sha256": "479445b3896621a9aed14f01fd4cce9a40f2368754b4fc69ba5d517f8db9a3dc"
+    },
+    {
+      "path": "templates/render-job-manifest.template.json",
+      "bytes": 1065,
+      "sha256": "1cad7b11d6c1adb73872daad8fca48bbdf10537a706bd92043bda75c364dd205"
+    },
+    {
+      "path": "templates/rendered-audio-review.template.json",
+      "bytes": 852,
+      "sha256": "2a2e544e8ed69ceda661732b940301eb5b541fb3e45c73077bbd1ec06660c39f"
+    },
+    {
+      "path": "templates/rendered-film-review.template.json",
+      "bytes": 295,
+      "sha256": "ffa99cef577f5781263dcac55d48bca282de13318f8c7968342c2384312fff56"
+    },
+    {
+      "path": "templates/runner-profile.template.json",
+      "bytes": 589,
+      "sha256": "25bc6ef106ad66a4ac6d8464422382ea32b7dd47b84b8c58fde40bd262b993cf"
+    },
+    {
+      "path": "templates/scene-blocking.template.json",
+      "bytes": 815,
+      "sha256": "dfe4610962f2ffd929813db1864bfb29264ec86b0c85720e266bcf7308945f58"
+    },
+    {
+      "path": "templates/set-inventory.template.json",
+      "bytes": 1484,
+      "sha256": "d60a0b30d08cf4388ca3c5a0e29597bb52a7cddcb4d4c90eb1f55633e8515e1c"
+    },
+    {
+      "path": "templates/shot-coverage.template.json",
+      "bytes": 1302,
+      "sha256": "5385b7468864749ec06dd44a136b96a6b1edc72e8e3b2b2767121b93dc6fd3f6"
+    },
+    {
+      "path": "templates/shot-rhythm.template.json",
+      "bytes": 651,
+      "sha256": "7c84c262c4562b7426ae949536d93d47482876be54d32adaba2a0b98f6e26fec"
+    },
+    {
+      "path": "templates/soundscape-coverage.template.json",
+      "bytes": 1365,
+      "sha256": "6349782aeab3314bbe0b516f20adba9aa2f517ff23536ff76b9507ef8c1f834b"
+    },
+    {
+      "path": "templates/soundscape-map.template.json",
+      "bytes": 551,
+      "sha256": "2e710e6460f0ff67ea0de6f7fae29a5818ccaed205396af4640253a62d0a9b38"
+    },
+    {
+      "path": "templates/speaker-rig-binding.template.json",
+      "bytes": 940,
+      "sha256": "2217ab326afced8e675da465e49dd9919812b56779a67eb9ee55a250a2154724"
+    },
+    {
+      "path": "templates/storyboard-animatic.template.json",
+      "bytes": 896,
+      "sha256": "d229527a0dbabddf8edf9b54c899c415a1624f643cf19298ca9f157eb84561ca"
+    },
+    {
+      "path": "templates/text-layout.template.json",
+      "bytes": 660,
+      "sha256": "e8eb7b5e6cffe77a1ca6abfe1fa82263672ec86cdcbe65d1c5deed931cbe5bd4"
+    },
+    {
+      "path": "templates/timeline-contract.template.json",
+      "bytes": 243,
+      "sha256": "851148c4593f0eb4d5773e5b747dc6528889dbd4cb7544a290d287b31fcbc517"
+    },
+    {
+      "path": "templates/visual-action-proof.template.json",
+      "bytes": 712,
+      "sha256": "af8de4224bcc0bcce19ce57de1fed12ab5fd36797f518d6cbead58545a15a903"
+    },
+    {
+      "path": "templates/visual-evidence-plan.template.json",
+      "bytes": 1569,
+      "sha256": "1f640bd67796777abedb14288896cf5fd7b26ac29263264accda88434d0da8c5"
+    },
+    {
+      "path": "templates/visual-proof-pack.template.json",
+      "bytes": 1395,
+      "sha256": "bc6a1d9d6829f93aefec28e81cba20aa69db57e116c725b8c82fc9a02041d06b"
+    },
+    {
+      "path": "tools/README.md",
+      "bytes": 8310,
+      "sha256": "2e450f5b9bb6c6b9ce13c2094aea9325828fee82dc8f3589b73bc22cd0dd0680"
+    },
+    {
+      "path": "tools/analyze_rendered_audio.py",
+      "bytes": 4996,
+      "sha256": "d130fc8c197cef0b880f64269d327b72aa66cb64daef7415837694be486ff6a0"
+    },
+    {
+      "path": "tools/analyze_rendered_video.py",
+      "bytes": 13266,
+      "sha256": "2a52938d2f45f438ec8750745d71e6503ba8d86643b1131bd80a50fd12bee244"
+    },
+    {
+      "path": "tools/generate_forensic_evidence.py",
+      "bytes": 9511,
+      "sha256": "27164f23f7c519d85627aff80a5542081bd74fb881e4face77292f31faec5f86"
+    },
+    {
+      "path": "tools/rendered_svg_id_check.example.js",
+      "bytes": 726,
+      "sha256": "fe7cb29dfd884705b5273eaecdc77a18d38c9de8e9686e0641ca7514401a3f1b"
+    },
+    {
+      "path": "tools/requirements-video-audit.txt",
+      "bytes": 229,
+      "sha256": "00f581503d94c9f965c83b49b1796ecca882d79fc4f86b8ce343c2b57c28d5ab"
+    },
+    {
+      "path": "tools/scan_svg_ids.py",
+      "bytes": 1683,
+      "sha256": "37276a613ebd653d1046c61de1dba88c0870288202d5f8dee70627165eb8466d"
+    },
+    {
+      "path": "tools/tests/test_v6_validators.py",
+      "bytes": 8670,
+      "sha256": "6254cc6913e69af98e7307679846e9e9d7fbef5f8107d86d9b2f2ee82f123aca"
+    },
+    {
+      "path": "tools/tests/test_v7_validators.py",
+      "bytes": 17921,
+      "sha256": "c94112725403cdea5b080005acd2de33226d32625902c90ad8795044c6f5e8bb"
+    },
+    {
+      "path": "tools/tests/test_v8_validators.py",
+      "bytes": 8985,
+      "sha256": "943d5ab15c09361cd7859bdaecd2bcc4ed04e3dbf002c51858c17f25350bd62a"
+    },
+    {
+      "path": "tools/tests/test_validators.py",
+      "bytes": 5146,
+      "sha256": "1db885bf3b9bdbdeffc778b97aba71267008efd5cee32b4c463bc1cf90b618a9"
+    },
+    {
+      "path": "tools/v8_validation_common.py",
+      "bytes": 609,
+      "sha256": "23bc7152875fcbb8737f87fbc43b70223e864ef23214a93a25e3a76028f28f1c"
+    },
+    {
+      "path": "tools/validate_asset_manifest.py",
+      "bytes": 2355,
+      "sha256": "492cce41c31f50dfab9672b777ee4b6420b60b896ea07fbd433e6d07cc21303f"
+    },
+    {
+      "path": "tools/validate_audio_delivery.py",
+      "bytes": 1873,
+      "sha256": "afdf425ad5c57797f3e6e46ef226cd6ea825e5a34f7d46276292aaeafcdfd0f5"
+    },
+    {
+      "path": "tools/validate_camera_motion.py",
+      "bytes": 2646,
+      "sha256": "a52f9170d89fffc90271aa750f79e59ffa855d023e7279e9f7326179a0faf314"
+    },
+    {
+      "path": "tools/validate_change_safety.py",
+      "bytes": 1551,
+      "sha256": "e1a73c5ce9b69d5e9fbde3a53819dc36a8af79b446de619d94493cdf16561113"
+    },
+    {
+      "path": "tools/validate_continuity_ledger.py",
+      "bytes": 1649,
+      "sha256": "b5237112fa53b04c41cfcefe0da35300d1a9941552eccc3a1ae4a12b704f2385"
+    },
+    {
+      "path": "tools/validate_dependency_lock.py",
+      "bytes": 1880,
+      "sha256": "feedbcacb833ac815ab438aaef5d208c49404e736adb55b5ed469a9ba8e3ce09"
+    },
+    {
+      "path": "tools/validate_dialogue_ui_geometry.py",
+      "bytes": 2411,
+      "sha256": "03640676ed2969175e12cd5a00d1a0b91d23eceed98126044340e55ec36aea87"
+    },
+    {
+      "path": "tools/validate_expression_visemes.py",
+      "bytes": 1853,
+      "sha256": "a72013fc41819644a973aa554e1d8eb520d27fcf68363b7986de8745394ae9a1"
+    },
+    {
+      "path": "tools/validate_forensic_evidence_manifest.py",
+      "bytes": 6514,
+      "sha256": "2926fe71aeb09fe87b735df5027b99d6f82dcc6f5f448678ddbea2e43e08b20e"
+    },
+    {
+      "path": "tools/validate_hand_anatomy.py",
+      "bytes": 2806,
+      "sha256": "0a6022254aa2e2e0e269c731c03d3d0a2d44a8caec551722021f03de4379f10a"
+    },
+    {
+      "path": "tools/validate_identity_ledger.py",
+      "bytes": 2141,
+      "sha256": "d80c9e8ed4a8fed1d7958073d433b3fe4247fef7061a9f31f924dd12ce0e4fca"
+    },
+    {
+      "path": "tools/validate_lipsync_coverage.py",
+      "bytes": 7284,
+      "sha256": "2f4cca079f79b385fc844aea2487fda4768300c89a1db1da5ad29b474abf4307"
+    },
+    {
+      "path": "tools/validate_narration_visual_matrix.py",
+      "bytes": 3485,
+      "sha256": "96acb62988ce23ff76f4d7d21b9982825655c5cebcdacf1b8a90d7ad4cd69c5e"
+    },
+    {
+      "path": "tools/validate_opening_hook.py",
+      "bytes": 2683,
+      "sha256": "90bb3e3110a1fa775faabfbad9d360c23c313107ae879ae953b8dbec10890e28"
+    },
+    {
+      "path": "tools/validate_package.py",
+      "bytes": 3909,
+      "sha256": "aaf797e47193489e6777acef4e95b33130b2bf6c335c781e809df438470ece40"
+    },
+    {
+      "path": "tools/validate_pose_contacts.py",
+      "bytes": 4568,
+      "sha256": "90722ff2e36924ef4360254c52605f9ace50856c0bd8e0379a390dab5988bb0a"
+    },
+    {
+      "path": "tools/validate_prop_anchors.py",
+      "bytes": 2362,
+      "sha256": "5d48d2d483d7f4c9837c967398777f4ff58b788d044faf006636a1928856432d"
+    },
+    {
+      "path": "tools/validate_prop_scale.py",
+      "bytes": 1574,
+      "sha256": "4afca9da6e984d40329329c33b2cb3a98de712a9eb4a28d6c7a7d06e621852bf"
+    },
+    {
+      "path": "tools/validate_public_repo_policy.py",
+      "bytes": 2507,
+      "sha256": "bd088996d771fd2e7f5946679fa5a2ff168471e22421abfd06643f2f4f820270"
+    },
+    {
+      "path": "tools/validate_release_evidence.py",
+      "bytes": 2411,
+      "sha256": "00ba018ca2b397daa91c4431948d105e494320219884d68a6a04f2009f4e3f04"
+    },
+    {
+      "path": "tools/validate_remotion_source_policy.py",
+      "bytes": 2853,
+      "sha256": "d2ebd5389794a5daf64645d07b69b6515a757c0e9521360079301d2408e76ff3"
+    },
+    {
+      "path": "tools/validate_render_chunks.py",
+      "bytes": 2851,
+      "sha256": "c8a1580ce8469eae0df3a27e5f93c339d7829292802aac60d1c57b6146f99108"
+    },
+    {
+      "path": "tools/validate_rendered_audio_analysis.py",
+      "bytes": 5289,
+      "sha256": "a9d453db0c7ae77c5f726fc094443eb65615325d7d5ba72c019420abbf3ef0c4"
+    },
+    {
+      "path": "tools/validate_rendered_film_analysis.py",
+      "bytes": 5410,
+      "sha256": "1a7734943cb59aa33fbcdc0661f17e5b518abf0d640877043aae035378396722"
+    },
+    {
+      "path": "tools/validate_schema_templates.py",
+      "bytes": 2540,
+      "sha256": "ed06ca2f42499e66a17df4aea72b119d72771851e872345bc092e1fa09fcc762"
+    },
+    {
+      "path": "tools/validate_set_inventory.py",
+      "bytes": 2643,
+      "sha256": "33a142e0fdda38aa196d8cd1834948115a60eeb1b415cd0f41d4f7031c5e98d1"
+    },
+    {
+      "path": "tools/validate_shot_rhythm.py",
+      "bytes": 3111,
+      "sha256": "8411e686b8dd8aa06d05c6d04c77db094d8db92fcb08907abbda98c18d77e658"
+    },
+    {
+      "path": "tools/validate_soundscape_coverage.py",
+      "bytes": 4599,
+      "sha256": "0ce13fde28b3bf7ac022cb64f0144e16db6c3f77589911ea4aa828388406360b"
+    },
+    {
+      "path": "tools/validate_speaker_rig_bindings.py",
+      "bytes": 2242,
+      "sha256": "b6cb30d0629b701ad047ca53150f6229e97f299821f9df228aea142121006df3"
+    },
+    {
+      "path": "tools/validate_text_layout.py",
+      "bytes": 1832,
+      "sha256": "c4be8177131a075d9391afc0cd4967e3f00fbee25f57d99179cffec33a99c755"
+    },
+    {
+      "path": "tools/validate_timeline_contract.py",
+      "bytes": 2484,
+      "sha256": "0c95345de49bf862e97f6b2a3ed9e5acf3597c30b95bd1b6cbc1a147a468ebf1"
+    },
+    {
+      "path": "tools/validate_timeline_strobe.py",
+      "bytes": 3036,
+      "sha256": "cd08d98d238c71c98596c71c8d959b1654742042ef0a2fbd58d5470f4a5f4f94"
+    },
+    {
+      "path": "tools/validate_visual_action_proof.py",
+      "bytes": 1940,
+      "sha256": "95b37c5c03bc9f23a853d8e2320e76798c645d5b4d5d123aa395d3cff790a70b"
+    },
+    {
+      "path": "tools/validate_visual_proof_pack.py",
+      "bytes": 2419,
+      "sha256": "ee4afd0c695e4dc6ad9a6992fb83ba0edbaf465bb59018998bd5a33931d51e69"
+    }
+  ],
+  "older_version_changelogs_included": false,
+  "current_changelog": "V8.0.0_CHANGELOG.md",
+  "active_package_scope": "V8 active install files only; prior changelogs and duplicate/legacy templates excluded",
+  "active_file_count_excluding_manifest": 232
+}

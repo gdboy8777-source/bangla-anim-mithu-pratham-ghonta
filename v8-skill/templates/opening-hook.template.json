@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "fps": 24,
+  "hookDurationFrames": 1440,
+  "targetAverageShotSeconds": [3.0, 4.5],
+  "requiredEventIds": ["calendar-question", "two-house-contrast", "day-31-reveal", "character-confession"],
+  "reviewEvidence": "qa/opening/replace-opening-60s-review.mp4",
+  "shots": [
+    {"id": "hook-01", "startFrame": 0, "endFrame": 72, "eventIds": ["calendar-question"], "visualAction": "Camera pushes across the marked calendar toward the unresolved final date.", "hookFunction": "mystery", "cameraPlan": "macro-dolly-push", "motionMode": "ACTIVE", "compositionFingerprint": "calendar-macro-cold-blue", "flipXSnapTurn": false, "evidencePath": "qa/opening/replace-hook-01.png"},
+    {"id": "hook-02", "startFrame": 72, "endFrame": 144, "eventIds": ["two-house-contrast"], "visualAction": "Left house illuminates as Ma approaches its threshold.", "hookFunction": "contrast", "cameraPlan": "low-tracking-left", "motionMode": "ACTIVE", "compositionFingerprint": "left-house-warm-window", "flipXSnapTurn": false, "evidencePath": "qa/opening/replace-hook-02.png"}
+  ]
+}

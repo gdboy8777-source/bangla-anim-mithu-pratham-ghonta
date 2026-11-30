@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/storyboard-animatic.schema.json",
+  "title": "Storyboard Animatic",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "project_id",
+    "fps",
+    "audio_master_id",
+    "panels"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "fps": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "audio_master_id": {
+      "type": "string"
+    },
+    "animatic_version": {
+      "type": "string"
+    },
+    "panels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "panel_id",
+          "scene_id",
+          "shot_id",
+          "start_frame",
+          "end_frame_exclusive",
+          "framing"
+        ],
+        "properties": {
+          "panel_id": {
+            "type": "string"
+          },
+          "scene_id": {
+            "type": "string"
+          },
+          "shot_id": {
+            "type": "string"
+          },
+          "start_frame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_frame_exclusive": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "framing": {
+            "type": "string"
+          },
+          "angle": {
+            "type": "string"
+          },
+          "camera_move": {
+            "type": "string"
+          },
+          "location_id": {
+            "type": "string"
+          },
+          "transition": {
+            "type": "string"
+          },
+          "review_status": {
+            "enum": [
+              "draft",
+              "review",
+              "approved",
+              "rejected"
+            ]
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "story_lock_hash": {
+      "type": "string"
+    },
+    "approval_status": {
+      "enum": [
+        "pending",
+        "approved",
+        "rejected"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

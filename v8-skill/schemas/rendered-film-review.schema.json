@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Rendered Film Findings Review Dispositions",
+  "type": "object",
+  "required": ["reviewer", "reviewedAt", "sourceVideoSha256", "approvedShortSegments", "approvedExposureJumps", "approvedStaticShots", "motionContracts"],
+  "properties": {
+    "reviewer": {"type": "string", "minLength": 1}, "reviewedAt": {"type": "string", "minLength": 1}, "sourceVideoSha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "approvedShortSegments": {"type": "array"}, "approvedExposureJumps": {"type": "array"}, "approvedStaticShots": {"type": "array"}, "motionContracts": {"type": "array"}
+  }, "additionalProperties": true
+}

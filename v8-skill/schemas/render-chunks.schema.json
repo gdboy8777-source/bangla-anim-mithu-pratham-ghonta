@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/bangla-remotion-v6/render-chunks.schema.json",
+  "title": "Render Chunk Manifest",
+  "type": "object",
+  "required": [
+    "fps",
+    "totalFrames",
+    "chunks"
+  ],
+  "properties": {
+    "fps": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "totalFrames": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "chunks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "startFrame",
+          "endFrame",
+          "status",
+          "outputPath"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "startFrame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "endFrame": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "status": {
+            "type": "string"
+          },
+          "exitCode": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "outputPath": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string"
+          },
+          "durationSeconds": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  }
+}

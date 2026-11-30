@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "project-id",
+  "fps": 24,
+  "master_audio_asset_id": "master-audio-id",
+  "master_unchanged": true,
+  "cues": [
+    {
+      "cue_id": "amb-001",
+      "type": "ambience",
+      "asset_id": "licensed-or-original-asset-id",
+      "start_frame": 0,
+      "end_frame_exclusive": 720,
+      "gain_db": -24,
+      "pan": 0,
+      "fade_in_frames": 24,
+      "fade_out_frames": 24,
+      "source_ref": "licence-record-id",
+      "dialogue_priority": "must_not_mask"
+    }
+  ],
+  "mix_report_id": "report-id"
+}

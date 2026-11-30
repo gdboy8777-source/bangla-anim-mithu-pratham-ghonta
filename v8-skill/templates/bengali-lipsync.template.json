@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "project-id",
+  "fps": 24,
+  "audio_asset_id": "master-audio-id",
+  "speaker_profiles": [
+    {
+      "speaker_id": "speaker-01",
+      "character_id": "character-01",
+      "viseme_profile": "bn-default"
+    }
+  ],
+  "cues": [
+    {
+      "cue_id": "cue-0001",
+      "speaker_id": "speaker-01",
+      "start_frame": 10,
+      "end_frame_exclusive": 18,
+      "text_ref": "restricted-script-cue-id",
+      "phoneme_sequence": [
+        "p",
+        "a"
+      ],
+      "visemes": [
+        {
+          "viseme": "bilabial_closed",
+          "start_frame": 10,
+          "end_frame_exclusive": 12
+        },
+        {
+          "viseme": "open_mid",
+          "start_frame": 12,
+          "end_frame_exclusive": 18
+        }
+      ],
+      "confidence": 0.82,
+      "manual_review": "required"
+    }
+  ],
+  "alignment_tool": {
+    "name": "tool-name",
+    "version": "pinned-version"
+  },
+  "master_audio_unchanged": true
+}

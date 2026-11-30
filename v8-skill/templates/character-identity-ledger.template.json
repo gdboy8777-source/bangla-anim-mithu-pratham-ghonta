@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "REPLACE_ME",
+  "characters": [
+    {
+      "characterId": "CHARACTER_ID",
+      "ageYears": 7,
+      "modelSheetId": "MODEL_SHEET_ID",
+      "canonicalFeatureSetId": "FEATURE_SET_ID",
+      "wardrobeStates": [
+        {
+          "stateId": "COSTUME_01",
+          "validFromFrame": 0,
+          "validToFrame": 1000,
+          "assetIds": [
+            "COSTUME_ASSET"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "variantId": "CHILD_WIDE",
+          "shotScale": "WIDE",
+          "rigComponent": "ChildRig",
+          "modelSheetId": "MODEL_SHEET_ID",
+          "canonicalFeatureSetId": "FEATURE_SET_ID",
+          "wardrobeStateId": "COSTUME_01",
+          "evidenceIds": []
+        }
+      ],
+      "requiredViews": [
+        "FRONT",
+        "THREE_QUARTER",
+        "PROFILE",
+        "BACK"
+      ],
+      "availableViews": [
+        "FRONT",
+        "THREE_QUARTER",
+        "PROFILE",
+        "BACK"
+      ]
+    }
+  ]
+}

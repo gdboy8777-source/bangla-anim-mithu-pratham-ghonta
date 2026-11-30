@@ -1,0 +1,17 @@
+{
+  "fps": 24,
+  "durationFrames": 240,
+  "segments": [
+    {
+      "id": "S001",
+      "startFrame": 0,
+      "endFrame": 120
+    },
+    {
+      "id": "S002",
+      "startFrame": 120,
+      "endFrame": 240
+    }
+  ],
+  "intentionalGaps": []
+}

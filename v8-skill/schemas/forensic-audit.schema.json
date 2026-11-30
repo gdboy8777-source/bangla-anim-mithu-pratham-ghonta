@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/bangla-remotion-v5/forensic-audit.schema.json",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "projectId",
+    "sourceCommit",
+    "renderPlanHash",
+    "durationFrames",
+    "passes",
+    "unresolvedP0",
+    "unresolvedP1"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "projectId": {
+      "type": "string"
+    },
+    "sourceCommit": {
+      "type": "string"
+    },
+    "renderPlanHash": {
+      "type": "string"
+    },
+    "durationFrames": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "unresolvedP0": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "unresolvedP1": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "reviewedDurationSeconds": {
+      "type": "number",
+      "minimum": 0
+    },
+    "fullPlaybackCompleted": {
+      "type": "boolean"
+    },
+    "passes": {
+      "type": "array",
+      "minItems": 7,
+      "items": {
+        "type": "object",
+        "required": [
+          "passId",
+          "status",
+          "coveragePercent",
+          "evidenceIds"
+        ],
+        "properties": {
+          "passId": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "NOT_TESTED",
+              "IN_PROGRESS",
+              "PASS",
+              "FAIL",
+              "N_A"
+            ]
+          },
+          "coveragePercent": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "evidenceIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "defectIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0.0",
+  "events": [
+    {
+      "id": "replace-ma-grips-verandah-pillar",
+      "sourceLineIds": ["L042"],
+      "priority": "MUST_SHOW",
+      "actor": "ma-elderly",
+      "verb": "grips",
+      "target": "verandah-pillar",
+      "visibleResult": "Ma's fingers close around the pillar; her weight leans toward it and tears fall.",
+      "shotIds": ["S04_02"],
+      "requiresMotion": true,
+      "renderedActionVerified": false,
+      "frameEvidence": ["qa/actions/replace-pre-contact.png", "qa/actions/replace-contact.png"],
+      "motionEvidence": "qa/actions/replace-pillar-grip.mp4",
+      "reviewer": "replace-independent-reviewer",
+      "reviewStatus": "NOT_REVIEWED"
+    }
+  ]
+}

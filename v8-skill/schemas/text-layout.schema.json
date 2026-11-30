@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/bangla-remotion-v6/text-layout.schema.json",
+  "title": "Text Layout Report",
+  "type": "object",
+  "required": [
+    "textBlocks"
+  ],
+  "properties": {
+    "textBlocks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "fontFamily",
+          "fontFile",
+          "renderedEvidence",
+          "fontResolved",
+          "glyphCoverageChecked",
+          "insideSafeArea",
+          "overflowX",
+          "overflowY",
+          "clipped",
+          "measuredWidth",
+          "maxWidth",
+          "measuredHeight",
+          "maxHeight",
+          "sourceTextSha256",
+          "renderedTextSha256"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "fontFamily": {
+            "type": "string"
+          },
+          "fontFile": {
+            "type": "string"
+          },
+          "renderedEvidence": {
+            "type": "string"
+          },
+          "fontResolved": {
+            "type": "boolean"
+          },
+          "glyphCoverageChecked": {
+            "type": "boolean"
+          },
+          "insideSafeArea": {
+            "type": "boolean"
+          },
+          "overflowX": {
+            "type": "boolean"
+          },
+          "overflowY": {
+            "type": "boolean"
+          },
+          "clipped": {
+            "type": "boolean"
+          },
+          "measuredWidth": {
+            "type": "number"
+          },
+          "maxWidth": {
+            "type": "number"
+          },
+          "measuredHeight": {
+            "type": "number"
+          },
+          "maxHeight": {
+            "type": "number"
+          },
+          "sourceTextSha256": {
+            "type": "string",
+            "pattern": "^[a-fA-F0-9]{64}$"
+          },
+          "renderedTextSha256": {
+            "type": "string",
+            "pattern": "^[a-fA-F0-9]{64}$"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/delivery-verification.schema.json",
+  "title": "Delivery Verification",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "project_id",
+    "source_commit",
+    "render_plan_hash",
+    "output",
+    "chunk_integrity",
+    "qa",
+    "github",
+    "published"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "source_commit": {
+      "type": "string"
+    },
+    "render_plan_hash": {
+      "type": "string"
+    },
+    "output": {
+      "type": "object",
+      "required": [
+        "width",
+        "height",
+        "fps",
+        "frame_count",
+        "duration_seconds",
+        "video_codec",
+        "audio_tracks",
+        "master_audio_mux_count"
+      ],
+      "properties": {
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "fps": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "frame_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "duration_seconds": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "video_codec": {
+          "type": "string"
+        },
+        "audio_tracks": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "master_audio_mux_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": true
+    },
+    "chunk_integrity": {
+      "type": "object",
+      "required": [
+        "expected",
+        "received",
+        "gaps",
+        "overlaps"
+      ],
+      "properties": {
+        "expected": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "received": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "gaps": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "overlaps": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": true
+    },
+    "qa": {
+      "type": "object"
+    },
+    "github": {
+      "type": "object"
+    },
+    "published": {
+      "type": "boolean"
+    },
+    "output_asset_id": {
+      "type": "string"
+    },
+    "reviewer": {
+      "type": "string"
+    },
+    "completed_at": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

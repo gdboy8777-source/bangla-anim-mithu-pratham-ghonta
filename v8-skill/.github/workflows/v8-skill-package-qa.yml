@@ -1,0 +1,76 @@
+name: V8 Skill Package QA
+
+on:
+  push:
+    paths:
+      - 'SKILL.md'
+      - 'playbooks/**'
+      - 'qa/**'
+      - 'schemas/**'
+      - 'templates/**'
+      - 'tools/**'
+      - 'PACKAGE_MANIFEST.json'
+      - '.github/workflows/v8-skill-package-qa.yml'
+  pull_request:
+    paths:
+      - 'SKILL.md'
+      - 'playbooks/**'
+      - 'qa/**'
+      - 'schemas/**'
+      - 'templates/**'
+      - 'tools/**'
+      - 'PACKAGE_MANIFEST.json'
+      - '.github/workflows/v8-skill-package-qa.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: v8-skill-package-qa-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  package-and-regression-qa:
+    name: Package integrity and cumulative regression suite
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout exact triggering revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # actions/checkout v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+
+      - name: Install FFmpeg for media regression fixtures
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes ffmpeg
+          ffmpeg -version | head -n 1
+          ffprobe -version | head -n 1
+
+      - name: Create isolated QA environment
+        run: |
+          python3 -m venv /tmp/v8-qa-venv
+          /tmp/v8-qa-venv/bin/python -m pip install --upgrade pip
+          /tmp/v8-qa-venv/bin/pip install -r tools/requirements-video-audit.txt
+
+      - name: Run cumulative V5 regressions
+        run: python tools/tests/test_validators.py
+
+      - name: Run cumulative V6 regressions
+        run: python tools/tests/test_v6_validators.py
+
+      - name: Run V7 forensic/media regressions
+        run: /tmp/v8-qa-venv/bin/python tools/tests/test_v7_validators.py
+
+      - name: Run V8 pose/hand/anchor/set/hook regressions
+        run: python tools/tests/test_v8_validators.py
+
+      - name: Validate all JSON Schemas and mapped starter templates
+        run: /tmp/v8-qa-venv/bin/python tools/validate_schema_templates.py --root .
+
+      - name: Verify package manifest, exact hashes and playbook coverage
+        run: python tools/validate_package.py --root .

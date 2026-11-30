@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "captured_at_utc": "ISO-8601-UTC",
+  "repository_visibility": "public",
+  "runner_label": "ubuntu-latest",
+  "runner_image_os": "REQUIRED_FROM_GITHUB_ENV",
+  "runner_image_version": "REQUIRED_FROM_GITHUB_ENV",
+  "architecture": "x64",
+  "cpu_vcpu_observed": 0,
+  "memory_bytes_total": 0,
+  "disk_bytes_total": 0,
+  "disk_bytes_available_at_start": 0,
+  "account_concurrency_target": 20,
+  "configured_max_parallel": 20,
+  "peak_parallel_jobs_observed": 0,
+  "cache_status": {
+    "npm": "unknown",
+    "remotion_browser": "unknown"
+  },
+  "warnings": []
+}

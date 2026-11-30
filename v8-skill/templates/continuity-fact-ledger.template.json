@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "REPLACE_ME",
+  "fps": 24,
+  "facts": [
+    {
+      "factId": "FACT_001",
+      "type": "CALENDAR_MONTH",
+      "authoritativeValue": "REPLACE_ME",
+      "unitOrLocale": "bn-BD",
+      "sourceUtteranceIds": [
+        "U001"
+      ],
+      "validFromFrame": 0,
+      "validToFrame": 100,
+      "required": true,
+      "shotIds": [
+        "SHOT001"
+      ],
+      "evidenceIds": []
+    }
+  ],
+  "shots": [
+    {
+      "shotId": "SHOT001",
+      "locationId": "LOCATION_ID",
+      "timeOfDayId": "TIME_ID",
+      "weatherStateId": "WEATHER_ID",
+      "seasonStateId": "SEASON_ID",
+      "calendarStateId": "CALENDAR_ID",
+      "clockStateId": null,
+      "factIds": [
+        "FACT_001"
+      ],
+      "propStateIds": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.0.0",
+  "anchors": [
+    {
+      "id": "replace-ma-inhaler-mouth-anchor",
+      "actorId": "replace-ma",
+      "propId": "inhaler-01",
+      "anchorType": "mouth",
+      "actorAnchor": {"name": "mouth_center", "x": 14, "y": -170, "coordinateSpace": "ma-local-to-world"},
+      "propAnchor": {"name": "mouthpiece_tip", "x": 16, "y": -170, "coordinateSpace": "ma-local-to-world"},
+      "frameRange": [400, 460],
+      "measuredGapPx": 2,
+      "maxGapPx": 4,
+      "relativeDriftPx": 1,
+      "maxRelativeDriftPx": 3,
+      "interpenetration": false,
+      "nativeEvidence": "qa/anchors/replace-inhaler-native.png",
+      "motionEvidence": "qa/anchors/replace-inhaler-action.mp4",
+      "reviewStatus": "NOT_REVIEWED"
+    }
+  ]
+}

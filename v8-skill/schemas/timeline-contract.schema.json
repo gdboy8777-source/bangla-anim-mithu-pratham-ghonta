@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/bangla-remotion-v6/timeline-contract.schema.json",
+  "title": "Timeline Contract",
+  "type": "object",
+  "required": [
+    "fps",
+    "durationFrames",
+    "segments"
+  ],
+  "properties": {
+    "fps": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "durationFrames": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "segments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "startFrame",
+          "endFrame"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "startFrame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "endFrame": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "transitionId": {
+            "type": "string"
+          },
+          "transitionKind": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "intentionalGaps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "startFrame",
+          "endFrame",
+          "reason"
+        ],
+        "properties": {
+          "startFrame": {
+            "type": "integer"
+          },
+          "endFrame": {
+            "type": "integer"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

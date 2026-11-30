@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Rendered Audio Analysis",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "input",
+    "audioStream",
+    "loudness",
+    "silenceDetection"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "input": {
+      "type": "object",
+      "required": [
+        "containerSha256",
+        "durationSeconds"
+      ]
+    },
+    "audioStream": {
+      "type": "object",
+      "required": [
+        "codecName",
+        "sampleRate",
+        "channels"
+      ]
+    },
+    "loudness": {
+      "type": "object",
+      "required": [
+        "integratedLufs",
+        "truePeakDbfs",
+        "ebur128SummaryParsed"
+      ]
+    },
+    "silenceDetection": {
+      "type": "object",
+      "required": [
+        "ranges",
+        "analysisSucceeded"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

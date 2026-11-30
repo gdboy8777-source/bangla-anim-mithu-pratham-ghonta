@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "REPLACE_ME",
+  "fps": 24,
+  "audioDurationSeconds": 2.0,
+  "durationFrames": 48,
+  "audioSha256": "REPLACE_ME",
+  "dialogueSpans": [
+    {
+      "id": "D001",
+      "speakerId": "CHARACTER_ID",
+      "startFrame": 0,
+      "endFrame": 48,
+      "requiresLipSync": true,
+      "voicedIntervals": [
+        {
+          "startFrame": 0,
+          "endFrame": 48
+        }
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "C001",
+      "speakerId": "CHARACTER_ID",
+      "startFrame": 0,
+      "endFrame": 48,
+      "shape": "OPEN_A"
+    }
+  ],
+  "chunks": [
+    {
+      "id": "CHUNK001",
+      "startFrame": 0,
+      "endFrame": 48,
+      "containsSpeech": true,
+      "status": "SUCCEEDED",
+      "cueCount": 1,
+      "inputSha256": "REPLACE_ME",
+      "outputSha256": "REPLACE_ME"
+    }
+  ]
+}

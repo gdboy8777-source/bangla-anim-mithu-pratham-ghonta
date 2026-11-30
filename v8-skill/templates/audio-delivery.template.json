@@ -1,0 +1,25 @@
+{
+  "expected": {
+    "durationSeconds": 10.0,
+    "fps": 24,
+    "toleranceSeconds": 0.0417,
+    "sampleRate": 48000,
+    "channels": 2,
+    "channelLayout": "stereo",
+    "codecName": "aac",
+    "startTimeSeconds": 0.0
+  },
+  "probe": {
+    "streams": [
+      {
+        "codec_type": "audio",
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "duration": "10.0",
+        "start_time": "0.0"
+      }
+    ]
+  }
+}

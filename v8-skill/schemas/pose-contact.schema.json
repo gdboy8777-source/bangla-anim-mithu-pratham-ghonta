@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Character Pose Topology and Support Contact Contract",
+  "type": "object",
+  "required": ["schemaVersion", "coordinateSpace", "poses"],
+  "properties": {
+    "schemaVersion": {"type": "string"},
+    "coordinateSpace": {"enum": ["world-pixels", "stage-pixels", "normalized-stage"]},
+    "poses": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "characterId", "poseType", "frameRange", "requiredParts", "presentParts", "seams", "contacts", "nativeFrameEvidence", "motionEvidence"],
+        "properties": {
+          "id": {"type": "string"}, "characterId": {"type": "string"},
+          "poseType": {"enum": ["standing", "seated_floor", "seated_chair", "seated_bench", "kneeling", "crouching", "lying", "curled", "leaning", "supported"]},
+          "frameRange": {"type": "array", "prefixItems": [{"type": "integer", "minimum": 0}, {"type": "integer", "minimum": 1}], "minItems": 2, "maxItems": 2},
+          "requiredParts": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+          "presentParts": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+          "seams": {"type": "array", "items": {"type": "object", "required": ["id", "gapPx", "maxGapPx", "overlapPx", "minOverlapPx"], "properties": {"id": {"type": "string"}, "gapPx": {"type": "number", "minimum": 0}, "maxGapPx": {"type": "number", "minimum": 0}, "overlapPx": {"type": "number", "minimum": 0}, "minOverlapPx": {"type": "number", "minimum": 0}}}},
+          "contacts": {"type": "array", "items": {"type": "object", "required": ["id", "bodyPart", "targetType", "targetId", "gapPx", "maxGapPx", "contactCue"], "properties": {"id": {"type": "string"}, "bodyPart": {"type": "string"}, "targetType": {"enum": ["ground", "floor", "bench", "chair_seat", "chair_back", "mat", "prop", "character"]}, "targetId": {"type": "string"}, "gapPx": {"type": "number", "minimum": 0}, "maxGapPx": {"type": "number", "minimum": 0}, "contactCue": {"enum": ["contact-shadow", "compression", "cloth-fold", "occlusion", "weight-response", "stylized-approved"]}, "weightBearing": {"type": "boolean"}}}},
+          "nativeFrameEvidence": {"type": "string"}, "motionEvidence": {"type": "string"},
+          "approvedOcclusions": {"type": "array", "items": {"type": "object", "required": ["part", "occluder", "reason"], "properties": {"part": {"type": "string"}, "occluder": {"type": "string"}, "reason": {"type": "string"}}}},
+          "reviewStatus": {"enum": ["NOT_REVIEWED", "REVIEWED_PASS", "REVIEWED_FAIL"]}
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

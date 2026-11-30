@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "REPLACE_ME",
+  "defects": [
+    {
+      "defectId": "DEF-0001",
+      "title": "REPLACE_ME",
+      "category": "LIPSYNC",
+      "severity": "P1",
+      "status": "NEW",
+      "affectedIds": [
+        "SHOT001",
+        "U001"
+      ],
+      "frameRange": {
+        "start": 0,
+        "end": 10
+      },
+      "reproduction": "REPLACE_ME",
+      "expected": "REPLACE_ME",
+      "actual": "REPLACE_ME",
+      "sourceLocations": [],
+      "rootCause": null,
+      "fixCommit": null,
+      "regressionTestIds": [],
+      "evidenceBefore": [],
+      "evidenceAfter": [],
+      "waiver": null
+    }
+  ]
+}

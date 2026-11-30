@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0.0",
+  "hands": [
+    {
+      "id": "replace-ma-right-hand-bundle-grip",
+      "characterId": "replace-ma",
+      "side": "right",
+      "forearmConnected": true,
+      "forearmWristOverlapPx": 7,
+      "palmDefined": true,
+      "digits": [
+        {"id": "thumb", "visibility": "visible", "jointCount": 3, "nailDefined": true, "contactObjectId": "bundle-01"},
+        {"id": "index", "visibility": "visible", "jointCount": 3, "nailDefined": true, "contactObjectId": "bundle-01"},
+        {"id": "middle", "visibility": "visible", "jointCount": 3, "nailDefined": true, "contactObjectId": "bundle-01"},
+        {"id": "ring", "visibility": "partly_occluded", "jointCount": 3, "occludedBy": "bundle-fold", "nailDefined": true},
+        {"id": "little", "visibility": "occluded", "jointCount": 3, "occludedBy": "palm-curvature", "nailDefined": true}
+      ],
+      "grip": {"objectId": "bundle-01", "graspType": "wrap", "thumbOpposition": true, "contactDigitIds": ["thumb", "index", "middle", "ring"], "gripResponseVerified": true},
+      "nativeEvidence": "qa/hands/replace-hand-native.png",
+      "motionEvidence": "qa/hands/replace-grip-motion.mp4",
+      "reviewStatus": "NOT_REVIEWED"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Expression Conditioned Viseme Samples",
+  "type": "object", "required": ["compatibilityMatrix", "samples"],
+  "properties": {"compatibilityMatrix": {"type": "object"}, "samples": {"type": "array", "items": {"type": "object", "required": ["id", "emotion", "viseme", "mouthShape", "nativeScaleEvidence"], "properties": {"id": {"type": "string"}, "emotion": {"type": "string"}, "viseme": {"type": "string"}, "mouthShape": {"type": "string"}, "toothless": {"type": "boolean"}}}}}, "additionalProperties": true
+}

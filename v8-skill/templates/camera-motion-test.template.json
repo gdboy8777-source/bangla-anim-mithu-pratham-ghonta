@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "REPLACE_ME",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "zoomTests": [
+    {
+      "zoom": 1.0,
+      "overscanEnabled": true,
+      "requestedPanX": 20,
+      "requestedPanY": -12,
+      "actualPanX": 20,
+      "actualPanY": -12,
+      "blankEdgePixels": 0,
+      "status": "PASS"
+    }
+  ],
+  "parallaxTests": [
+    {
+      "layer": "foreground",
+      "requestedDisplacement": 40,
+      "actualDisplacement": 40
+    },
+    {
+      "layer": "midground",
+      "requestedDisplacement": 20,
+      "actualDisplacement": 20
+    },
+    {
+      "layer": "background",
+      "requestedDisplacement": 8,
+      "actualDisplacement": 8
+    }
+  ]
+}

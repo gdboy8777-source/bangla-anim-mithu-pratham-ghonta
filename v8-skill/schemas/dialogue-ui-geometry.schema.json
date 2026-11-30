@@ -1,0 +1,6 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Dialogue UI Geometry",
+  "type": "object", "required": ["frameWidth", "frameHeight", "safeMargin", "blocks"],
+  "properties": {"frameWidth": {"type": "integer", "minimum": 1}, "frameHeight": {"type": "integer", "minimum": 1}, "safeMargin": {"type": "integer", "minimum": 0}, "blocks": {"type": "array", "items": {"type": "object", "required": ["id", "mode", "x", "y", "width", "height", "textMeasuredWithFinalFont", "native1080pEvidence"], "properties": {"id": {"type": "string"}, "mode": {"enum": ["BUBBLE", "SUBTITLE"]}, "x": {"type": "number"}, "y": {"type": "number"}, "width": {"type": "number", "exclusiveMinimum": 0}, "height": {"type": "number", "exclusiveMinimum": 0}}}}}, "additionalProperties": true
+}

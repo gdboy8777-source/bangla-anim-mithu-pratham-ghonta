@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "asset_id": "ASSET_ID",
+  "name": "",
+  "tier": "A",
+  "story_role": "",
+  "design_views": [],
+  "components": [],
+  "materials": [],
+  "dimensions_or_scale_reference": "",
+  "contact_points": [],
+  "state_variants": [],
+  "shot_usage": [],
+  "source_reference_ids": [],
+  "license_status": "original|licensed|unknown|not_applicable",
+  "qa_status": "not reviewed",
+  "evidence": [],
+  "tier_options": [
+    "A",
+    "B",
+    "C"
+  ]
+}

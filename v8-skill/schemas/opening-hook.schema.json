@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Opening Hook and First-Minute Shot Cadence Contract",
+  "type": "object", "required": ["schemaVersion", "fps", "hookDurationFrames", "shots", "requiredEventIds", "reviewEvidence"],
+  "properties": {"schemaVersion": {"type": "string"}, "fps": {"type": "number", "exclusiveMinimum": 0}, "hookDurationFrames": {"type": "integer", "minimum": 1}, "targetAverageShotSeconds": {"type": "array", "prefixItems": [{"type": "number", "exclusiveMinimum": 0}, {"type": "number", "exclusiveMinimum": 0}], "minItems": 2, "maxItems": 2}, "requiredEventIds": {"type": "array", "items": {"type": "string"}}, "reviewEvidence": {"type": "string"}, "shots": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["id", "startFrame", "endFrame", "eventIds", "visualAction", "hookFunction", "cameraPlan", "motionMode", "compositionFingerprint", "flipXSnapTurn"], "properties": {
+    "id": {"type": "string"}, "startFrame": {"type": "integer", "minimum": 0}, "endFrame": {"type": "integer", "minimum": 1}, "eventIds": {"type": "array", "items": {"type": "string"}}, "visualAction": {"type": "string"}, "hookFunction": {"type": "string"}, "cameraPlan": {"type": "string"}, "motionMode": {"enum": ["ACTIVE", "SUBTLE", "INTENTIONAL_STILLNESS", "STATIC_INSERT"]}, "compositionFingerprint": {"type": "string"}, "flipXSnapTurn": {"type": "boolean"}, "approvedHoldReason": {"type": "string"}, "evidencePath": {"type": "string"}
+  }, "additionalProperties": true}}}, "additionalProperties": true
+}

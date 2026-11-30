@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0.0",
+  "coordinateSpace": "world-pixels",
+  "poses": [
+    {
+      "id": "replace-rasel-floor-seated",
+      "characterId": "replace-character-id",
+      "poseType": "seated_floor",
+      "frameRange": [100, 160],
+      "requiredParts": ["torso", "pelvis", "leftThigh", "rightThigh", "leftKnee", "rightKnee", "leftShin", "rightShin", "leftFoot", "rightFoot"],
+      "presentParts": ["torso", "pelvis", "leftThigh", "rightThigh", "leftKnee", "rightKnee", "leftShin", "rightShin", "leftFoot", "rightFoot"],
+      "seams": [
+        {"id": "torso-pelvis", "gapPx": 0, "maxGapPx": 2, "overlapPx": 10, "minOverlapPx": 8},
+        {"id": "pelvis-thighs", "gapPx": 0, "maxGapPx": 2, "overlapPx": 8, "minOverlapPx": 5}
+      ],
+      "contacts": [
+        {"id": "pelvis-mat", "bodyPart": "pelvis", "targetType": "mat", "targetId": "floor-mat-01", "gapPx": 0, "maxGapPx": 3, "contactCue": "compression", "weightBearing": true},
+        {"id": "knees-ground", "bodyPart": "knees", "targetType": "floor", "targetId": "mud-floor-01", "gapPx": 1, "maxGapPx": 3, "contactCue": "contact-shadow", "weightBearing": true}
+      ],
+      "nativeFrameEvidence": "qa/poses/replace-native-frame.png",
+      "motionEvidence": "qa/poses/replace-transition.mp4",
+      "approvedOcclusions": [],
+      "reviewStatus": "NOT_REVIEWED"
+    }
+  ]
+}

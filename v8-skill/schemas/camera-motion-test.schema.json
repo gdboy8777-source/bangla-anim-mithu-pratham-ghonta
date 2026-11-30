@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/bangla-remotion-v5/camera-motion-test.schema.json",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "projectId",
+    "viewport",
+    "zoomTests",
+    "parallaxTests"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "projectId": {
+      "type": "string"
+    },
+    "viewport": {
+      "type": "object",
+      "required": [
+        "width",
+        "height"
+      ],
+      "properties": {
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "zoomTests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "zoom",
+          "overscanEnabled",
+          "requestedPanX",
+          "requestedPanY",
+          "actualPanX",
+          "actualPanY",
+          "blankEdgePixels"
+        ],
+        "properties": {
+          "zoom": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "overscanEnabled": {
+            "type": "boolean"
+          },
+          "requestedPanX": {
+            "type": "number"
+          },
+          "requestedPanY": {
+            "type": "number"
+          },
+          "actualPanX": {
+            "type": "number"
+          },
+          "actualPanY": {
+            "type": "number"
+          },
+          "blankEdgePixels": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "parallaxTests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "layer",
+          "actualDisplacement"
+        ],
+        "properties": {
+          "layer": {
+            "type": "string"
+          },
+          "actualDisplacement": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "parallaxExpected": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": true
+}

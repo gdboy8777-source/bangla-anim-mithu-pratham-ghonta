@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "project-id",
+  "fps": 24,
+  "audio_master_id": "audio-id",
+  "animatic_version": "v001",
+  "panels": [
+    {
+      "panel_id": "panel-001",
+      "scene_id": "scene-001",
+      "shot_id": "shot-001",
+      "start_frame": 0,
+      "end_frame_exclusive": 48,
+      "framing": "medium",
+      "angle": "three-quarter",
+      "camera_move": "push-in",
+      "character_marks": [
+        {
+          "character_id": "character-01",
+          "position": [
+            0.5,
+            0.6
+          ],
+          "facing": "left",
+          "attention_target": "prop-01"
+        }
+      ],
+      "action_beat": "approved-action-reference",
+      "prop_ids": [
+        "prop-01"
+      ],
+      "location_id": "location-01",
+      "transition": "cut",
+      "review_status": "draft"
+    }
+  ],
+  "story_lock_hash": "hash",
+  "approval_status": "pending"
+}

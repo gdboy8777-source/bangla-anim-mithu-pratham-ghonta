@@ -1,0 +1,6 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Shot Rhythm and Motion Contract",
+  "type": "object", "required": ["shots"],
+  "properties": {"nearStillThreshold": {"type": "number"}, "coverageReviewThresholds": {"type": "object"}, "shots": {"type": "array", "items": {"type": "object", "required": ["id", "startFrame", "endFrame", "motionMode"], "properties": {"id": {"type": "string"}, "startFrame": {"type": "integer"}, "endFrame": {"type": "integer"}, "scale": {"type": "string"}, "dialogue": {"type": "boolean"}, "motionMode": {"enum": ["ACTIVE", "SUBTLE", "INTENTIONAL_STILLNESS", "STATIC_INSERT"]}, "visualBeatIds": {"type": "array", "items": {"type": "string"}}}}}}, "additionalProperties": true
+}

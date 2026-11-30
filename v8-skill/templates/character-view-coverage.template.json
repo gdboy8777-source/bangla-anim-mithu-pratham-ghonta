@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "character_id": "CHARACTER_ID",
+  "views": {
+    "front": {
+      "asset_id": "",
+      "status": "not implemented"
+    },
+    "three_quarter_left": {
+      "asset_id": "",
+      "status": "not implemented"
+    },
+    "three_quarter_right": {
+      "asset_id": "",
+      "status": "not implemented"
+    },
+    "profile_left": {
+      "asset_id": "",
+      "status": "not implemented"
+    },
+    "profile_right": {
+      "asset_id": "",
+      "status": "not implemented"
+    },
+    "back_three_quarter": {
+      "asset_id": "",
+      "status": "not implemented"
+    },
+    "back": {
+      "asset_id": "",
+      "status": "not implemented"
+    }
+  },
+  "turn_transitions": [],
+  "pose_tests": [
+    "neutral",
+    "walk",
+    "sit_stand",
+    "reach",
+    "prop_grip",
+    "emotion_closeup"
+  ],
+  "identity_checks": [
+    "face",
+    "hair",
+    "proportions",
+    "costume",
+    "accessories",
+    "handedness",
+    "palette"
+  ],
+  "limitations": [],
+  "evidence": []
+}

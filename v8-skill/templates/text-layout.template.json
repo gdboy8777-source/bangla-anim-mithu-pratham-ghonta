@@ -1,0 +1,22 @@
+{
+  "textBlocks": [
+    {
+      "id": "TXT_001",
+      "fontFamily": "Project Bengali Font",
+      "fontFile": "public/fonts/font.woff2",
+      "renderedEvidence": "qa/text/TXT_001.png",
+      "fontResolved": true,
+      "glyphCoverageChecked": true,
+      "insideSafeArea": true,
+      "overflowX": false,
+      "overflowY": false,
+      "clipped": false,
+      "measuredWidth": 600,
+      "maxWidth": 700,
+      "measuredHeight": 80,
+      "maxHeight": 100,
+      "sourceTextSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "renderedTextSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ]
+}

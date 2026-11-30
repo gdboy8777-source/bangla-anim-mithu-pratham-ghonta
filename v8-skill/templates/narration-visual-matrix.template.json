@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "REPLACE_ME",
+  "fps": 24,
+  "durationFrames": 48,
+  "utterances": [
+    {
+      "id": "U001",
+      "startFrame": 0,
+      "endFrame": 48,
+      "sourceRef": "script-line-or-audio-time",
+      "requiredEvents": [
+        {
+          "id": "EV001",
+          "priority": "MUST_SHOW",
+          "action": "REPLACE_ME",
+          "subjectId": "CHARACTER_ID",
+          "objectIds": [
+            "PROP_ID"
+          ],
+          "locationId": "LOCATION_ID",
+          "shotIds": [
+            "SHOT001"
+          ],
+          "allowAnticipation": false,
+          "evidenceRequired": true,
+          "evidenceIds": [
+            "EV_FRAME_001"
+          ],
+          "plannedStartFrame": 0,
+          "plannedEndFrame": 48
+        }
+      ],
+      "intentionalHold": null
+    }
+  ],
+  "shots": [
+    {
+      "id": "SHOT001",
+      "startFrame": 0,
+      "endFrame": 48,
+      "locationId": "LOCATION_ID",
+      "shotType": "MEDIUM",
+      "castIds": [
+        "CHARACTER_ID"
+      ],
+      "propIds": [
+        "PROP_ID"
+      ],
+      "implementedEventIds": [
+        "EV001"
+      ],
+      "evidence": {
+        "frameFiles": [],
+        "motionProxy": null,
+        "reviewStatus": "NOT_REVIEWED"
+      }
+    }
+  ]
+}

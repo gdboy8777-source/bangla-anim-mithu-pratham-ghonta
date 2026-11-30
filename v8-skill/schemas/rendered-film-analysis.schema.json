@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Rendered Film Analysis Report",
+  "type": "object",
+  "required": ["schemaVersion", "video", "scan", "settings", "cutCandidates", "shortSegments", "exposureJumps", "freezeWindows", "shotMetrics", "contactSheets", "nativeFrames"],
+  "properties": {
+    "schemaVersion": {"type": "string"},
+    "video": {"type": "object", "required": ["sha256", "width", "height", "fps", "decodedFrameCount"], "properties": {"path": {"type": "string"}, "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}, "width": {"type": "integer", "minimum": 1}, "height": {"type": "integer", "minimum": 1}, "fps": {"type": "number", "exclusiveMinimum": 0}, "reportedFrameCount": {"type": "integer"}, "decodedFrameCount": {"type": "integer", "minimum": 1}, "decodedDurationSeconds": {"type": "number"}}, "additionalProperties": true},
+    "scan": {"type": "object", "required": ["decodeComplete", "decodeErrors"], "properties": {"decodeComplete": {"type": ["boolean", "null"]}, "decodeErrors": {"type": "array"}}, "additionalProperties": true},
+    "settings": {"type": "object"},
+    "cutCandidates": {"type": "array"}, "shortSegments": {"type": "array"}, "exposureJumps": {"type": "array"}, "freezeWindows": {"type": "array"}, "shotMetrics": {"type": "array"}, "contactSheets": {"type": "array", "items": {"type": "string"}}, "nativeFrames": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": true
+}

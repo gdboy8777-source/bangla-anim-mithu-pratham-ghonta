@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "light_source_id": "LIGHT_ID",
+  "source_type": "torch",
+  "asset_id": "",
+  "source_owner": "",
+  "hand_or_mount": "",
+  "active_state": "off",
+  "source_position": "",
+  "beam_or_direction": "",
+  "falloff": "",
+  "affected_surfaces": [],
+  "shadow_direction": "",
+  "movement_relationship": "",
+  "continuity_across_shots": [],
+  "qa_evidence": [],
+  "source_type_options": [
+    "torch",
+    "lamp",
+    "candle",
+    "lantern",
+    "phone",
+    "bulb",
+    "daylight",
+    "moonlight",
+    "other"
+  ],
+  "active_state_options": [
+    "off",
+    "on",
+    "variable"
+  ]
+}

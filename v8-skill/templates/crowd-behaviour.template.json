@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "scene_id": "scene-001",
+  "location_id": "location-01",
+  "extras": [
+    {
+      "extra_id": "extra-001",
+      "depth_plane": "midground",
+      "role": "shopper",
+      "task": "browse merchandise",
+      "start_frame": 0,
+      "end_frame_exclusive": 240,
+      "path_id": "path-01",
+      "loop_variant": "walk-02",
+      "phase_offset_frames": 17,
+      "attention_target": "stall-01",
+      "seed": 42
+    }
+  ],
+  "exclusion_zones": [
+    "hero-stage-area"
+  ],
+  "duplicate_check": "pending"
+}

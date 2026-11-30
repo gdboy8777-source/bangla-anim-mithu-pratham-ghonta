@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "render-YYYYMMDD-NN",
+  "source_commit_sha": "REQUIRED_GIT_COMMIT_SHA",
+  "composition_id": "Film",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "codec_profile": "h264-yuv420p-bt709-crf17-medium",
+  "master_audio_policy": "mux_once_after_chunk_assembly",
+  "input_release_id": 0,
+  "output_work_release_id": 0,
+  "final_release_id": 0,
+  "chunks": [
+    {
+      "chunk_id": "chunk-0001",
+      "scene_ids": [
+        "scene-001"
+      ],
+      "start_frame_inclusive": 0,
+      "end_frame_exclusive": 240,
+      "cli_frame_range_inclusive": "0-239",
+      "expected_frame_count": 240,
+      "expected_duration_seconds": 10.0,
+      "output_asset_name": "chunk-0001.mp4",
+      "status": "planned",
+      "sha256": ""
+    }
+  ],
+  "validation": {
+    "require_all_chunks": true,
+    "require_contiguous_frame_coverage": true,
+    "allow_overlap": false,
+    "allow_gap": false,
+    "require_identical_render_settings": true,
+    "require_ffprobe_frame_count": true,
+    "require_boundary_frame_inspection": true
+  }
+}

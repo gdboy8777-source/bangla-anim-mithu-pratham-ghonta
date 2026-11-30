@@ -1,0 +1,26 @@
+{
+  "fps": 24,
+  "totalFrames": 240,
+  "chunks": [
+    {
+      "id": "CH_000",
+      "startFrame": 0,
+      "endFrame": 120,
+      "status": "SUCCEEDED",
+      "exitCode": 0,
+      "outputPath": "artifacts/chunks/CH_000.mp4",
+      "sha256": "",
+      "durationSeconds": 5.0
+    },
+    {
+      "id": "CH_001",
+      "startFrame": 120,
+      "endFrame": 240,
+      "status": "SUCCEEDED",
+      "exitCode": 0,
+      "outputPath": "artifacts/chunks/CH_001.mp4",
+      "sha256": "",
+      "durationSeconds": 5.0
+    }
+  ]
+}

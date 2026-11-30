@@ -1,0 +1,21 @@
+{
+  "defects": [
+    {
+      "id": "D_001",
+      "severity": "P1",
+      "status": "FIXED",
+      "rootCause": "Replace with verified root cause",
+      "regressionTestId": "TEST_001",
+      "beforeEvidence": "qa/before/D_001.mp4",
+      "afterEvidence": "qa/after/D_001.mp4"
+    }
+  ],
+  "claims": [
+    {
+      "id": "CLAIM_001",
+      "evidenceLevel": "E4",
+      "requiredEvidenceLevel": "E4",
+      "evidencePath": "qa/clips/CLAIM_001.mp4"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "shot_id": "SCENE_SHOT_ID",
+  "scene_id": "SCENE_ID",
+  "beat_id": "BEAT_ID",
+  "coverage_role": "master",
+  "shot_size": "wide",
+  "angle": "eye_level",
+  "camera_move": {
+    "type": "static",
+    "motivation": "",
+    "start_frame": 0,
+    "end_frame": 0,
+    "easing": "",
+    "path": [],
+    "parallax_plan": [],
+    "type_options": [
+      "static",
+      "pan",
+      "tilt",
+      "push_in",
+      "pull_out",
+      "track",
+      "follow",
+      "handheld",
+      "reframe"
+    ]
+  },
+  "subjects": [],
+  "attention_targets": {},
+  "character_action_beats": [],
+  "environment_activity": [],
+  "foreground_elements": [],
+  "midground_elements": [],
+  "background_elements": [],
+  "density_score": 0,
+  "visual_change_from_previous": "",
+  "hold_rationale": "",
+  "reference_ids": [],
+  "qa_status": "not reviewed",
+  "evidence": [],
+  "coverage_role_options": [
+    "master",
+    "single",
+    "ots",
+    "reaction",
+    "insert",
+    "pov",
+    "cutaway",
+    "establishing",
+    "tracking"
+  ],
+  "shot_size_options": [
+    "extreme_wide",
+    "wide",
+    "medium_wide",
+    "medium",
+    "medium_close_up",
+    "close_up",
+    "extreme_close_up"
+  ],
+  "angle_options": [
+    "eye_level",
+    "low",
+    "high",
+    "profile",
+    "overhead",
+    "pov"
+  ]
+}

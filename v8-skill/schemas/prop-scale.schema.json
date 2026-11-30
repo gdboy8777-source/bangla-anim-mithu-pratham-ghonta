@@ -1,0 +1,6 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Prop Scale and Recognition Ledger",
+  "type": "object", "required": ["props"],
+  "properties": {"props": {"type": "array", "items": {"type": "object", "required": ["id", "storyCritical", "renderedRatio", "expectedRatioMin", "expectedRatioMax"], "properties": {"id": {"type": "string"}, "storyCritical": {"type": "boolean"}, "renderedRatio": {"type": "number"}, "expectedRatioMin": {"type": "number"}, "expectedRatioMax": {"type": "number"}}}}}, "additionalProperties": true
+}

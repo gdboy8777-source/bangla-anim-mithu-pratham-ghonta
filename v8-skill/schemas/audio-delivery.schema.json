@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/bangla-remotion-v6/audio-delivery.schema.json",
+  "title": "Audio Delivery Contract",
+  "type": "object",
+  "required": [
+    "expected",
+    "probe"
+  ],
+  "properties": {
+    "expected": {
+      "type": "object",
+      "required": [
+        "durationSeconds",
+        "fps"
+      ],
+      "properties": {
+        "durationSeconds": {
+          "type": "number",
+          "minimum": 0
+        },
+        "fps": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "toleranceSeconds": {
+          "type": "number",
+          "minimum": 0
+        },
+        "sampleRate": {
+          "type": "integer"
+        },
+        "channels": {
+          "type": "integer"
+        },
+        "channelLayout": {
+          "type": "string"
+        },
+        "codecName": {
+          "type": "string"
+        },
+        "startTimeSeconds": {
+          "type": "number"
+        }
+      }
+    },
+    "probe": {
+      "type": "object",
+      "required": [
+        "streams"
+      ],
+      "properties": {
+        "streams": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  }
+}

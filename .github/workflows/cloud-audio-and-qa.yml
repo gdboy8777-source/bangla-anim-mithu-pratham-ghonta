@@ -1,0 +1,195 @@
+name: Cloud Audio ASR Alignment and V8 Skill QA
+
+on:
+  workflow_dispatch:
+    inputs:
+      input_release_id:
+        description: "Numeric ID of unpublished draft release holding protected input assets"
+        required: true
+        type: string
+      work_release_id:
+        description: "Numeric ID of unpublished draft release for aligned work bundle"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cloud-audio-align-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  v8-package-and-audio-probe:
+    name: Runner Probe, V8 Regression Suite & Audio Forensics
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@0b93645e9fea7318ecaed2b359559ac225c90a2b
+        with:
+          python-version: "3.12"
+
+      - name: Live Cloud Runner Hardware & Environment Probe
+        run: |
+          echo "=== LIVE GITHUB ACTIONS RUNNER PROBE ==="
+          uname -a
+          echo "CPU logical cores: $(nproc)"
+          lscpu | grep -E 'Model name|Socket|Thread|CPU\(s\):' || true
+          free -h
+          df -h /
+          ffmpeg -version | head -n 2
+          python3 --version
+
+      - name: Run Full V5-V8 Skill Package & Validator Regression Suites
+        run: |
+          python3 v8-skill/tools/validate_package.py --root v8-skill
+          python3 v8-skill/tools/validate_public_repo_policy.py --root .
+          python3 -m unittest v8-skill/tools/test_validators.py
+          python3 -m unittest v8-skill/tools/test_v6_validators.py
+          python3 -m unittest v8-skill/tools/test_v8_validators.py
+          pip install --quiet jsonschema referencing
+          python3 v8-skill/tools/validate_schema_templates.py --root v8-skill
+          python3 -m unittest v8-skill/tools/test_v7_validators.py
+
+      - name: Download Master Audio from Draft Release & Run Forensic Probe
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INPUT_RELEASE_ID: ${{ inputs.input_release_id }}
+          WORK_RELEASE_ID: ${{ inputs.work_release_id }}
+        run: |
+          mkdir -p /tmp/protected_probe
+          python3 scripts/cloud_release_io.py download \
+            --release-id "${INPUT_RELEASE_ID}" \
+            --asset-name "master-audio.wav" \
+            --output /tmp/protected_probe/master-audio.wav
+          python3 v8-skill/tools/analyze_rendered_audio.py \
+            --media /tmp/protected_probe/master-audio.wav \
+            --expected-duration-seconds 886.99 \
+            --duration-tolerance-seconds 0.05 \
+            --output /tmp/protected_probe/source-audio-forensics.json
+          cat /tmp/protected_probe/source-audio-forensics.json
+          python3 scripts/cloud_release_io.py upload \
+            --release-id "${WORK_RELEASE_ID}" \
+            --asset-name "source-audio-forensics.json" \
+            --file /tmp/protected_probe/source-audio-forensics.json
+          rm -rf /tmp/protected_probe
+
+  parallel-asr-chunks:
+    name: Whisper Bengali ASR Chunk ${{ matrix.chunk }}
+    needs: v8-package-and-audio-probe
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@0b93645e9fea7318ecaed2b359559ac225c90a2b
+        with:
+          python-version: "3.12"
+
+      - name: Cache Whisper Medium Model & Python Wheels
+        uses: actions/cache@1bd1e32a3bdc45362d1e726936510720a7c30a57
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.cache/huggingface
+          key: faster-whisper-medium-v1-${{ runner.os }}
+          restore-keys: |
+            faster-whisper-medium-v1-
+
+      - name: Install faster-whisper
+        run: |
+          pip install --quiet faster-whisper==1.1.1
+
+      - name: Run Bengali Word-Timestamp Extraction for Chunk ${{ matrix.chunk }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INPUT_RELEASE_ID: ${{ inputs.input_release_id }}
+          WORK_RELEASE_ID: ${{ inputs.work_release_id }}
+        run: |
+          mkdir -p /tmp/asr_work
+          python3 scripts/cloud_release_io.py download \
+            --release-id "${INPUT_RELEASE_ID}" \
+            --asset-name "master-audio.wav" \
+            --output /tmp/asr_work/master-audio.wav
+          python3 scripts/asr_worker.py \
+            --audio /tmp/asr_work/master-audio.wav \
+            --chunk-index ${{ matrix.chunk }} \
+            --num-chunks 10 \
+            --overlap-sec 2.5 \
+            --model medium \
+            --threads 4 \
+            --output /tmp/asr_work/asr-chunk-${{ matrix.chunk }}.json
+          python3 scripts/cloud_release_io.py upload \
+            --release-id "${WORK_RELEASE_ID}" \
+            --asset-name "asr-chunk-${{ matrix.chunk }}.json" \
+            --file /tmp/asr_work/asr-chunk-${{ matrix.chunk }}.json
+          rm -rf /tmp/asr_work
+
+  merge-and-align:
+    name: Global Sequence Alignment, 24fps Shot Locking & Viseme Synthesis
+    needs: parallel-asr-chunks
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@0b93645e9fea7318ecaed2b359559ac225c90a2b
+        with:
+          python-version: "3.12"
+
+      - name: Install NumPy
+        run: pip install --quiet numpy
+
+      - name: Merge 10 ASR Chunks, Align to Script, Build 105-Shot Timeline & Visemes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INPUT_RELEASE_ID: ${{ inputs.input_release_id }}
+          WORK_RELEASE_ID: ${{ inputs.work_release_id }}
+        run: |
+          mkdir -p /tmp/align_in/asr /tmp/align_out
+          python3 scripts/cloud_release_io.py download \
+            --release-id "${INPUT_RELEASE_ID}" \
+            --asset-name "master-audio.wav" \
+            --output /tmp/align_in/master-audio.wav
+          python3 scripts/cloud_release_io.py download \
+            --release-id "${INPUT_RELEASE_ID}" \
+            --asset-name "protected-script-lines.json" \
+            --output /tmp/align_in/protected-script-lines.json
+          for idx in 0 1 2 3 4 5 6 7 8 9; do
+            python3 scripts/cloud_release_io.py download \
+              --release-id "${WORK_RELEASE_ID}" \
+              --asset-name "asr-chunk-${idx}.json" \
+              --output "/tmp/align_in/asr/asr-chunk-${idx}.json"
+          done
+          python3 scripts/align_audio_to_script.py \
+            --audio /tmp/align_in/master-audio.wav \
+            --script-pack /tmp/align_in/protected-script-lines.json \
+            --asr-dir /tmp/align_in/asr \
+            --validator-dir v8-skill/tools \
+            --out-dir /tmp/align_out \
+            --render-chunks 20
+          tar -C /tmp/align_out -czf /tmp/aligned-production-bundle.tar.gz .
+          python3 scripts/cloud_release_io.py upload \
+            --release-id "${WORK_RELEASE_ID}" \
+            --asset-name "aligned-production-bundle.tar.gz" \
+            --file /tmp/aligned-production-bundle.tar.gz
+          rm -rf /tmp/align_in /tmp/align_out /tmp/aligned-production-bundle.tar.gz

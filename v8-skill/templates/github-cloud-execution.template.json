@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0.0",
+  "profile_name": "github-public-standard-cloud-first",
+  "execution_policy": {
+    "mode": "cloud_first",
+    "local_heavy_compute": "forbidden_without_explicit_user_approval",
+    "runner_label": "ubuntu-latest",
+    "repository_visibility_required_for_profile": "public",
+    "expected_runner": {
+      "cpu_vcpu": 4,
+      "memory_gib": 16,
+      "ssd_gib_approx": 14,
+      "architecture": "x64"
+    },
+    "live_probe_required_each_run": true,
+    "target_max_parallel_jobs": 20,
+    "max_parallel_may_not_exceed_target": true,
+    "actual_account_concurrency_is_outer_limit": true,
+    "matrix_jobs_per_workflow_max": 256,
+    "hosted_job_timeout_hours_max": 6,
+    "paid_larger_or_gpu_runners_require_user_approval": true
+  },
+  "orchestration": {
+    "preferred_workflow": "render.yml",
+    "stages": [
+      "check",
+      "prepare",
+      "benchmark",
+      "plan",
+      "render_matrix",
+      "validate_chunks",
+      "assemble_mux",
+      "final_qa",
+      "upload"
+    ],
+    "matrix_fail_fast": false,
+    "poll_interval_seconds": {
+      "min": 60,
+      "max": 120
+    },
+    "retry_only_failed_chunks": true,
+    "max_api_retry_backoff_seconds": 300
+  },
+  "chunking": {
+    "strategy": "benchmark_cost_balanced_scene_or_frame_chunks",
+    "target_worker_minutes": {
+      "minimum_starting_point": 10,
+      "preferred_starting_point": 20,
+      "maximum_starting_point": 30
+    },
+    "audio_per_chunk": false,
+    "mux_master_audio_once_at_final_assembly": true,
+    "validate_gapless_non_overlapping_frame_coverage": true
+  },
+  "cache": {
+    "npm": {
+      "enabled": true,
+      "key_inputs": [
+        "os",
+        "package-lock.json hash",
+        "node version"
+      ]
+    },
+    "remotion_browser": {
+      "enabled": true,
+      "key_inputs": [
+        "remotion version",
+        "browser version",
+        "os"
+      ]
+    },
+    "python_or_model_weights": {
+      "enabled_only_when_used_and_licensed": true
+    },
+    "private_project_inputs_or_outputs": false,
+    "render_outputs": false,
+    "secrets": false,
+    "cache_warm_job_requires_benchmark_proof": true
+  },
+  "privacy": {
+    "user_pat_passed_to_runner": false,
+    "private_story_media_in_actions_artifacts": false,
+    "private_story_media_in_cache": false,
+    "private_story_media_destination": "protected draft releases",
+    "logs_may_contain_story_text_or_signed_urls": false
+  },
+  "metrics_required": [
+    "verified_cpu",
+    "verified_ram",
+    "free_disk",
+    "runner_label",
+    "peak_parallel_jobs",
+    "queued_jobs",
+    "cache_hit_miss",
+    "chunk_duration",
+    "retry_count",
+    "local_heavy_compute_count"
+  ]
+}

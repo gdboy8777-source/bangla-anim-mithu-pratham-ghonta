@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "scene_id": "scene-001",
+  "location_id": "location-01",
+  "axis_id": "axis-01",
+  "coordinate_system": "2d-ground-plane",
+  "marks": [
+    {
+      "character_id": "character-01",
+      "frame": 0,
+      "position": [
+        0.25,
+        0.7
+      ],
+      "facing": "right",
+      "gaze_target": "character-02",
+      "stage_role": "speaker"
+    }
+  ],
+  "paths": [
+    {
+      "character_id": "character-01",
+      "start_frame": 0,
+      "end_frame_exclusive": 48,
+      "points": [
+        [
+          0.25,
+          0.7
+        ],
+        [
+          0.55,
+          0.7
+        ]
+      ],
+      "contact_events": []
+    }
+  ],
+  "continuity_checks": {
+    "screen_direction": "pass",
+    "eyeline": "pass",
+    "180_degree_axis": "pass",
+    "prop_ownership": "pass"
+  }
+}

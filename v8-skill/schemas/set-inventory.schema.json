@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Production Design Set Inventory and Visual Hierarchy Contract",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "sets"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "sets": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "locationId",
+          "shotScale",
+          "depthLayers",
+          "items",
+          "visualHierarchyReviewed",
+          "nativeEvidence",
+          "cameraView"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "locationId": {
+            "type": "string"
+          },
+          "shotScale": {
+            "enum": [
+              "ESTABLISHING",
+              "WIDE",
+              "MEDIUM",
+              "CLOSE",
+              "INSERT"
+            ]
+          },
+          "referenceIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "depthLayers": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "foreground",
+                "midground",
+                "background"
+              ]
+            }
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "category",
+                "storyRole",
+                "count",
+                "exactDuplicateCount",
+                "uniqueVariants",
+                "storyCritical",
+                "recognitionPassed"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "category": {
+                  "type": "string"
+                },
+                "storyRole": {
+                  "type": "string"
+                },
+                "count": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "exactDuplicateCount": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "uniqueVariants": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "storyCritical": {
+                  "type": "boolean"
+                },
+                "recognitionPassed": {
+                  "type": "boolean"
+                },
+                "physicalScaleReviewed": {
+                  "type": "boolean"
+                },
+                "approvedRepeatReason": {
+                  "type": "string"
+                },
+                "nativeEvidence": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "negativeSpaceIntentional": {
+            "type": "boolean"
+          },
+          "negativeSpaceReason": {
+            "type": "string"
+          },
+          "visualHierarchyReviewed": {
+            "type": "boolean"
+          },
+          "nativeEvidence": {
+            "type": "string"
+          },
+          "referenceResearchStatus": {
+            "enum": [
+              "VERIFIED",
+              "PARTIAL",
+              "UNVERIFIED",
+              "NOT_APPLICABLE"
+            ]
+          },
+          "cameraView": {
+            "enum": [
+              "front",
+              "three-quarter",
+              "reverse",
+              "overhead",
+              "low-angle",
+              "high-angle",
+              "profile",
+              "custom"
+            ]
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

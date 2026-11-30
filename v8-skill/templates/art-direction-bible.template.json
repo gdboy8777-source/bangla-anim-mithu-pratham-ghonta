@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "project-id",
+  "style_id": "style-01",
+  "style_name": "approved-style",
+  "shape_language": {
+    "characters": "description",
+    "environments": "description",
+    "props": "description"
+  },
+  "line_weight": {
+    "hero": "value",
+    "midground": "value",
+    "background": "value"
+  },
+  "palette": {
+    "primary": [
+      "#000000"
+    ],
+    "secondary": [
+      "#888888"
+    ],
+    "accent": [
+      "#ffffff"
+    ]
+  },
+  "material_rules": {
+    "wood": "rule",
+    "cloth": "rule",
+    "water": "rule",
+    "foliage": "rule"
+  },
+  "lighting_rules": {
+    "key_direction": "direction",
+    "shadow_style": "style",
+    "highlight_style": "style"
+  },
+  "approved_reference_ids": [
+    "reference-id"
+  ],
+  "revision": "1.0.0"
+}

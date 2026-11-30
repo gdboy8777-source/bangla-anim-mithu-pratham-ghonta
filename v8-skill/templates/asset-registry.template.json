@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "assets": [
+    {
+      "asset_id": "prop-001",
+      "category": "prop",
+      "version": "1.0.0",
+      "component_path": "src/assets/prop001.tsx",
+      "content_hash": "sha256",
+      "license_status": "original",
+      "source_ref": "reference-or-author-record",
+      "materials": [
+        "wood"
+      ],
+      "scale": "real-world-scale",
+      "lod": {
+        "hero": "asset-hero",
+        "medium": "asset-mid",
+        "distant": "asset-far"
+      },
+      "variants": [
+        "variant-a",
+        "variant-b"
+      ],
+      "dependencies": [
+        "material-wood"
+      ],
+      "contact_anchors": [
+        "grip-left",
+        "grip-right"
+      ],
+      "qa_status": "not_tested"
+    }
+  ]
+}

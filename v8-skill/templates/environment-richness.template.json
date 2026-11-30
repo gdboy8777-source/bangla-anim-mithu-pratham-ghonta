@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "location_id": "LOCATION_ID",
+  "setting": {
+    "country": "",
+    "region_district": "",
+    "settlement_type": "",
+    "period": "",
+    "season": "",
+    "time_of_day": "",
+    "weather": ""
+  },
+  "depth_planes": {
+    "foreground": [],
+    "midground": [],
+    "background": []
+  },
+  "inventory": [],
+  "flora_fauna": [],
+  "practical_lights": [],
+  "density_score": 0,
+  "density_rationale": "",
+  "reference_ids": [],
+  "continuity_notes": [],
+  "qa_evidence": []
+}

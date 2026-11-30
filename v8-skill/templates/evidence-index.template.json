@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "REPLACE_ME",
+  "sourceCommit": "REPLACE_ME",
+  "renderPlanHash": "REPLACE_ME",
+  "evidence": [
+    {
+      "evidenceId": "EV-0001",
+      "level": "E1",
+      "shotId": "SHOT001",
+      "startFrame": 0,
+      "endFrame": 1,
+      "mediaPath": "qa/evidence/frame.png",
+      "toolVersion": "REPLACE_ME",
+      "reviewStatus": "NOT_REVIEWED",
+      "reviewer": "REPLACE_ME"
+    }
+  ]
+}

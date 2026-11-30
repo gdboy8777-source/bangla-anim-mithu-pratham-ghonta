@@ -1,0 +1,58 @@
+{
+  "fps": 24,
+  "durationFrames": 240,
+  "requiredEvents": [
+    {
+      "id": "event_door_bolt",
+      "startFrame": 48,
+      "endFrame": 60,
+      "mustHear": true,
+      "cueIds": [
+        "foley_door_bolt"
+      ],
+      "audibleReviewPassed": true,
+      "audibleReviewEvidence": "qa/audio.md"
+    },
+    {
+      "id": "event_grief_silence",
+      "startFrame": 120,
+      "endFrame": 168,
+      "mustHear": true,
+      "cueIds": [],
+      "intentionalSilenceApproved": true,
+      "intentionalSilenceReason": "Narrative shock; remove ambience/music",
+      "reviewEvidence": "qa/audio/grief-silence.wav"
+    }
+  ],
+  "cues": [
+    {
+      "id": "foley_door_bolt",
+      "kind": "FOLEY",
+      "startFrame": 48,
+      "endFrame": 60,
+      "assetPath": "public/audio/foley/door-bolt.wav",
+      "status": "APPROVED"
+    },
+    {
+      "id": "score_bed",
+      "kind": "SCORE",
+      "startFrame": 120,
+      "endFrame": 220,
+      "assetPath": "public/audio/score/restrained-esraj-bed.wav",
+      "status": "APPROVED"
+    }
+  ],
+  "mix": {
+    "truePeakDbtp": -2.0,
+    "maxTruePeakDbtp": -1.0,
+    "listeningReview": true,
+    "reviewEvidence": "qa/audio/listening-review.md"
+  },
+  "scorePlan": {
+    "planned": true,
+    "cueIds": [
+      "score_bed"
+    ],
+    "arc": "Restrained underscore; intentionally drops to silence at the dramatic reveal"
+  }
+}

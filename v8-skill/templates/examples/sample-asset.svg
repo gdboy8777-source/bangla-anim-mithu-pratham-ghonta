@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Original sample asset for schema and manifest tests</title>
+  <circle cx="32" cy="32" r="24" fill="#8b6b4a"/>
+</svg>

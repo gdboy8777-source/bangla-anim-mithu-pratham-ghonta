@@ -1,0 +1,15 @@
+{
+  "assets": [
+    {
+      "id": "ASSET_001",
+      "path": "templates/examples/sample-asset.svg",
+      "used": true,
+      "licenseStatus": "ORIGINAL",
+      "source": "created in project",
+      "attribution": "",
+      "repoIncluded": true,
+      "publicApproved": true,
+      "sha256": "e0477697596ee0a1aa02dd75f4571deb7db46479372045d3017b868165998b59"
+    }
+  ]
+}

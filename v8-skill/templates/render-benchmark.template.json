@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "runner": {
+    "label": "ubuntu-latest",
+    "cpu_cores": 4,
+    "ram_gb": 16,
+    "disk_gb": 14
+  },
+  "source_commit": "sha",
+  "renderer_version": "pinned-version",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "benchmarks": [
+    {
+      "shot_id": "shot-heavy-01",
+      "frames": 240,
+      "elapsed_seconds": 120,
+      "fps_rendered": 2,
+      "peak_rss_mb": 5000,
+      "disk_growth_mb": 1000,
+      "output_mb": 150,
+      "quality": "final",
+      "cache_status": "hit"
+    }
+  ],
+  "recommendation": {
+    "chunk_target_minutes": 20,
+    "max_parallel": 20
+  }
+}

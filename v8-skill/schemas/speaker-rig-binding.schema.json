@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/bangla-remotion-v5/speaker-rig-binding.schema.json",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "projectId",
+    "dialogueSpans",
+    "shots"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "projectId": {
+      "type": "string"
+    },
+    "dialogueSpans": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "speakerId",
+          "startFrame",
+          "endFrame",
+          "requiresLipSync",
+          "visibleShotIds"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "speakerId": {
+            "type": "string"
+          },
+          "startFrame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "endFrame": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "requiresLipSync": {
+            "type": "boolean"
+          },
+          "visibleShotIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "startFrame",
+          "endFrame",
+          "visibleSpeakers",
+          "rigBindings"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "startFrame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "endFrame": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "visibleSpeakers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "rigBindings": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "speakerId",
+                "rigComponent",
+                "hasMouthShapeProp",
+                "mouthCueSource",
+                "enabled"
+              ],
+              "properties": {
+                "speakerId": {
+                  "type": "string"
+                },
+                "rigComponent": {
+                  "type": "string"
+                },
+                "hasMouthShapeProp": {
+                  "type": "boolean"
+                },
+                "mouthCueSource": {
+                  "enum": [
+                    "canonical",
+                    "local_override",
+                    "missing"
+                  ]
+                },
+                "enabled": {
+                  "type": "boolean"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

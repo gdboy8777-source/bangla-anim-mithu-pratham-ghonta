@@ -1,0 +1,4 @@
+{
+  "exceptions": [],
+  "note": "Keep exceptions narrow, path-specific, reviewed and justified. Empty by default."
+}

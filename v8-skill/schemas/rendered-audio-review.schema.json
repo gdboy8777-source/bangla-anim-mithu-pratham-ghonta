@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Rendered Audio Review Contract",
+  "type": "object",
+  "required": [
+    "reviewer",
+    "reviewedAt",
+    "containerSha256",
+    "fps",
+    "expected",
+    "intentionalSilenceRanges",
+    "mustHearEvents",
+    "actualListeningReview",
+    "listeningEvidencePath"
+  ],
+  "properties": {
+    "reviewer": {
+      "type": "string"
+    },
+    "reviewedAt": {
+      "type": "string"
+    },
+    "containerSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "fps": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "expected": {
+      "type": "object",
+      "required": [
+        "durationSeconds"
+      ]
+    },
+    "intentionalSilenceRanges": {
+      "type": "array"
+    },
+    "mustHearEvents": {
+      "type": "array"
+    },
+    "actualListeningReview": {
+      "type": "boolean"
+    },
+    "listeningEvidencePath": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

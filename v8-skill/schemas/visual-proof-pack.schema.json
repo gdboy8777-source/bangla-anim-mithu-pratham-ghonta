@@ -1,0 +1,6 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Two-Wave Visual and Audio Proof Pack",
+  "type": "object", "required": ["sourceCommit", "sourceVideoSha256", "renderRunId", "evidence", "independentReviewer", "defectClosures"],
+  "properties": {"sourceCommit": {"type": "string"}, "sourceVideoSha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}, "renderRunId": {"type": "string"}, "evidence": {"type": "array"}, "independentReviewer": {"type": "string"}, "defectClosures": {"type": "array"}}, "additionalProperties": true
+}

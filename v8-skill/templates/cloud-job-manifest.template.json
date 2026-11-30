@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "render-job-id",
+  "source_commit": "0123456789abcdef0123456789abcdef01234567",
+  "composition_id": "Film",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "max_parallel": 20,
+  "privacy_class": "restricted-media",
+  "draft_release_id": 123,
+  "chunks": [
+    {
+      "chunk_id": "chunk-001",
+      "start_frame": 0,
+      "end_frame_exclusive": 240,
+      "expected_frames": 240,
+      "input_hashes": {
+        "assets": "sha256",
+        "timeline": "sha256"
+      }
+    }
+  ]
+}

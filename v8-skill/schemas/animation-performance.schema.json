@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/animation-performance.schema.json",
+  "title": "Animation Performance Record",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "project_id",
+    "character_id",
+    "clip_id",
+    "fps",
+    "start_frame",
+    "end_frame_exclusive",
+    "phases",
+    "key_poses",
+    "qa_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "character_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "clip_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fps": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "start_frame": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "end_frame_exclusive": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "intent": {
+      "type": "string"
+    },
+    "attention_target": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "phases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "start_frame",
+          "end_frame_exclusive"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "start_frame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_frame_exclusive": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "key_poses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "frame",
+          "pose_id"
+        ],
+        "properties": {
+          "frame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "pose_id": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "motion_tracks": {
+      "type": "object"
+    },
+    "deterministic_seed": {
+      "type": "integer"
+    },
+    "render_test_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "qa_status": {
+      "enum": [
+        "not_tested",
+        "pass",
+        "fail",
+        "blocked"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

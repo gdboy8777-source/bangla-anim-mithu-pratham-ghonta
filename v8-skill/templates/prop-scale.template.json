@@ -1,0 +1,5 @@
+{
+  "props": [
+    {"id": "prop_fish", "storyCritical": true, "renderedRatio": 0.48, "expectedRatioMin": 0.30, "expectedRatioMax": 0.65, "recognitionTestPassed": true, "native1080pReadable": true, "materialReviewPassed": true, "nativeEvidencePath": "qa/props/fish-1080p.png", "scaleEvidencePath": "qa/props/fish-scale.png", "handInteractionRequired": true, "contactGeometryPassed": true}
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "expectedVideoSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "requiredCategories": [
+    "viseme_motion_samples",
+    "character_identity_sheets",
+    "story_critical_prop_sheets",
+    "dialogue_ui_sheets"
+  ],
+  "items": [
+    {
+      "id": "replace-rasel-angry-viseme-d",
+      "category": "viseme_motion_samples",
+      "description": "Native-size angry dialogue mouth crop and short motion clip",
+      "startFrame": 100,
+      "endFrame": 124,
+      "roi": {"coordinateSpace": "normalized", "x": 0.68, "y": 0.08, "width": 0.22, "height": 0.38},
+      "motionClip": true,
+      "saveFullFrame": true
+    },
+    {
+      "id": "replace-nati-character-identity",
+      "category": "character_identity_sheets",
+      "description": "Child-age head, neck, costume and silhouette sample",
+      "frames": [500],
+      "roi": {"coordinateSpace": "normalized", "x": 0.32, "y": 0.08, "width": 0.34, "height": 0.72}
+    },
+    {
+      "id": "replace-story-critical-prop",
+      "category": "story_critical_prop_sheets",
+      "description": "Native-resolution sweater/food/fish/hand interaction sample",
+      "frames": [1200],
+      "roi": {"coordinateSpace": "normalized", "x": 0.18, "y": 0.18, "width": 0.64, "height": 0.64}
+    },
+    {
+      "id": "replace-dialogue-ui-safe-area",
+      "category": "dialogue_ui_sheets",
+      "description": "Full dialogue bubble including tail and safe-area edges",
+      "frames": [1800],
+      "roi": {"coordinateSpace": "normalized", "x": 0.0, "y": 0.0, "width": 1.0, "height": 0.45}
+    }
+  ]
+}

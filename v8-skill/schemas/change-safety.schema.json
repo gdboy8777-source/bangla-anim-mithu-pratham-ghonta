@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/bangla-remotion-v6/change-safety.schema.json",
+  "title": "Change Safety Report",
+  "type": "object",
+  "required": [
+    "repositoryUrl",
+    "baseCommit",
+    "preexistingChangesPreserved",
+    "dedicatedBranch",
+    "diffReviewed",
+    "testsPassed",
+    "protectedFileChanges",
+    "destructiveOperations"
+  ],
+  "properties": {
+    "repositoryUrl": {
+      "type": "string"
+    },
+    "baseCommit": {
+      "type": "string"
+    },
+    "preexistingChangesPreserved": {
+      "type": "boolean"
+    },
+    "dedicatedBranch": {
+      "type": "boolean"
+    },
+    "diffReviewed": {
+      "type": "boolean"
+    },
+    "testsPassed": {
+      "type": "boolean"
+    },
+    "protectedFileChanges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "changed",
+          "approved"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "changed": {
+            "type": "boolean"
+          },
+          "approved": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "destructiveOperations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "operation",
+          "performed",
+          "approved"
+        ],
+        "properties": {
+          "operation": {
+            "type": "string"
+          },
+          "performed": {
+            "type": "boolean"
+          },
+          "approved": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

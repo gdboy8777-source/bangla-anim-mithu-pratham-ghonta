@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/bangla-remotion-v6/release-evidence.schema.json",
+  "title": "Release Evidence Report",
+  "type": "object",
+  "required": [
+    "defects",
+    "claims"
+  ],
+  "properties": {
+    "defects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "severity",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "severity": {
+            "enum": [
+              "P0",
+              "P1",
+              "P2",
+              "P3"
+            ]
+          },
+          "status": {
+            "type": "string"
+          },
+          "rootCause": {
+            "type": "string"
+          },
+          "regressionTestId": {
+            "type": "string"
+          },
+          "beforeEvidence": {
+            "type": "string"
+          },
+          "afterEvidence": {
+            "type": "string"
+          },
+          "waiverApprovedBy": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "evidenceLevel",
+          "requiredEvidenceLevel"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "evidenceLevel": {
+            "enum": [
+              "E0",
+              "E1",
+              "E2",
+              "E3",
+              "E4",
+              "E5"
+            ]
+          },
+          "requiredEvidenceLevel": {
+            "enum": [
+              "E0",
+              "E1",
+              "E2",
+              "E3",
+              "E4",
+              "E5"
+            ]
+          },
+          "evidencePath": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

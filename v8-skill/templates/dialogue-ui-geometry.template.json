@@ -1,0 +1,8 @@
+{
+  "frameWidth": 1920,
+  "frameHeight": 1080,
+  "safeMargin": 28,
+  "blocks": [
+    {"id": "D001", "mode": "BUBBLE", "x": 1250, "y": 90, "width": 500, "height": 180, "textMeasuredWithFinalFont": true, "clipped": false, "overflow": false, "visibleSpeakerId": "char_rasel", "tailTip": {"x": 1310, "y": 245}, "speakerMouth": {"x": 1275, "y": 260}, "tailRecomputedAfterPlacement": true, "maxTailDistance": 180, "native1080pEvidence": "qa/ui/D001.png"}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "sourceCommit": "REPLACE_WITH_COMMIT",
+  "sourceVideoSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "renderRunId": "REPLACE_WITH_GITHUB_ACTIONS_RUN_ID",
+  "evidence": [
+    {"category": "all_shot_contact_sheets", "path": "qa/proof/all-shots.jpg", "reviewStatus": "REVIEWED"},
+    {"category": "pixel_anomaly_sheets", "path": "qa/proof/pixel-anomalies.jpg", "reviewStatus": "REVIEWED"},
+    {"category": "viseme_motion_samples", "path": "qa/proof/visemes.mp4", "reviewStatus": "REVIEWED"},
+    {"category": "character_identity_sheets", "path": "qa/proof/characters.jpg", "reviewStatus": "REVIEWED"},
+    {"category": "story_critical_prop_sheets", "path": "qa/proof/props.jpg", "reviewStatus": "REVIEWED"},
+    {"category": "dialogue_ui_sheets", "path": "qa/proof/dialogue-ui.jpg", "reviewStatus": "REVIEWED"},
+    {"category": "must_show_event_reel", "path": "qa/proof/must-show.mp4", "reviewStatus": "REVIEWED"},
+    {"category": "soundscape_review", "path": "qa/proof/audio-review.md", "reviewStatus": "REVIEWED"},
+    {"category": "opening_climax_ending_clips", "path": "qa/proof/bookends-climax.mp4", "reviewStatus": "REVIEWED"},
+    {"category": "chunk_seam_clips", "path": "qa/proof/chunk-seams.mp4", "reviewStatus": "REVIEWED"}
+  ],
+  "independentReviewer": "REPLACE_WITH_REVIEWER",
+  "implementationAgentApprovedAlone": false,
+  "defectClosures": []
+}

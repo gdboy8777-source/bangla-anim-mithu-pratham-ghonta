@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Narration and Action Soundscape Coverage",
+  "type": "object",
+  "required": [
+    "fps",
+    "durationFrames",
+    "requiredEvents",
+    "cues",
+    "mix",
+    "scorePlan"
+  ],
+  "properties": {
+    "fps": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "durationFrames": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "requiredEvents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "startFrame",
+          "endFrame",
+          "mustHear",
+          "cueIds"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "startFrame": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "endFrame": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "mustHear": {
+            "type": "boolean"
+          },
+          "cueIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "audibleReviewPassed": {
+            "type": "boolean"
+          },
+          "audibleReviewEvidence": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "cues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "kind",
+          "startFrame",
+          "endFrame",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "FOLEY",
+              "AMBIENCE",
+              "SCORE",
+              "DIALOGUE",
+              "SILENCE"
+            ]
+          },
+          "startFrame": {
+            "type": "integer"
+          },
+          "endFrame": {
+            "type": "integer"
+          },
+          "assetPath": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "mix": {
+      "type": "object"
+    },
+    "scorePlan": {
+      "type": "object",
+      "required": [
+        "planned"
+      ],
+      "properties": {
+        "planned": {
+          "type": "boolean"
+        },
+        "cueIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "intentionalNoScoreReason": {
+          "type": "string"
+        },
+        "reviewEvidence": {
+          "type": "string"
+        },
+        "arc": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

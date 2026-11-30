@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hand, Forearm, Finger and Grip Anatomy Contract",
+  "type": "object", "required": ["schemaVersion", "hands"],
+  "properties": {
+    "schemaVersion": {"type": "string"},
+    "hands": {"type": "array", "minItems": 1, "items": {
+      "type": "object", "required": ["id", "characterId", "side", "forearmConnected", "forearmWristOverlapPx", "palmDefined", "digits", "nativeEvidence", "motionEvidence"],
+      "properties": {
+        "id": {"type": "string"}, "characterId": {"type": "string"}, "side": {"enum": ["left", "right"]},
+        "forearmConnected": {"type": "boolean"}, "forearmWristOverlapPx": {"type": "number", "minimum": 0}, "palmDefined": {"type": "boolean"},
+        "digits": {"type": "array", "items": {"type": "object", "required": ["id", "visibility", "jointCount"], "properties": {"id": {"enum": ["thumb", "index", "middle", "ring", "little"]}, "visibility": {"enum": ["visible", "partly_occluded", "occluded"]}, "jointCount": {"type": "integer", "minimum": 0}, "occludedBy": {"type": "string"}, "nailDefined": {"type": "boolean"}, "contactObjectId": {"type": "string"}}}},
+        "grip": {"type": "object", "properties": {"objectId": {"type": "string"}, "graspType": {"type": "string"}, "thumbOpposition": {"type": "boolean"}, "contactDigitIds": {"type": "array", "items": {"type": "string"}}, "gripResponseVerified": {"type": "boolean"}}},
+        "nativeEvidence": {"type": "string"}, "motionEvidence": {"type": "string"}, "reviewStatus": {"enum": ["NOT_REVIEWED", "REVIEWED_PASS", "REVIEWED_FAIL"]}
+      }, "additionalProperties": true
+    }}
+  }, "additionalProperties": true
+}

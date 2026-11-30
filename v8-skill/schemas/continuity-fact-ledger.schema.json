@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/bangla-remotion-v5/continuity-fact-ledger.schema.json",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "projectId",
+    "facts",
+    "shots"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "projectId": {
+      "type": "string"
+    },
+    "fps": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "facts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "factId",
+          "type",
+          "authoritativeValue",
+          "required",
+          "shotIds"
+        ],
+        "properties": {
+          "factId": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "authoritativeValue": {},
+          "required": {
+            "type": "boolean"
+          },
+          "shotIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "shotId",
+          "locationId",
+          "factIds"
+        ],
+        "properties": {
+          "shotId": {
+            "type": "string"
+          },
+          "locationId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "factIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

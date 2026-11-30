@@ -1,0 +1,16 @@
+{
+  "repositoryVisibility": "PUBLIC",
+  "restrictedPathPrefixes": [
+    "private-media/",
+    "restricted-story/",
+    "secrets/"
+  ],
+  "neverCommit": [
+    "PAT",
+    "master-audio-unless-explicitly-public",
+    "restricted-story-media",
+    "private-final-video"
+  ],
+  "workingTreeScanOnly": true,
+  "historyScanningRequired": true
+}
