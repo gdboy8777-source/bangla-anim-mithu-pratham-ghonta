@@ -69,10 +69,15 @@ def main() -> int:
     if dl.returncode != 0:
         raise RuntimeError(f"Failed downloading aligned-production-bundle.tar.gz: {dl.stderr}")
 
-    with tarfile.open(bundle_tar, "r:gz") as tf:
-        tf.extract("protected-runtime-text.json", path=work_dir)
     props_path = work_dir / "protected-runtime-text.json"
-    assert props_path.is_file(), "protected-runtime-text.json missing from bundle"
+    with tarfile.open(bundle_tar, "r:gz") as tf:
+        member = next((m for m in tf.getmembers() if Path(m.name).name == "protected-runtime-text.json"), None)
+        if member is None:
+            raise RuntimeError(f"protected-runtime-text.json missing from { [m.name for m in tf.getmembers()] }")
+        fobj = tf.extractfile(member)
+        assert fobj is not None
+        props_path.write_bytes(fobj.read())
+    assert props_path.is_file(), "protected-runtime-text.json missing after extraction"
 
     chunk_id = f"chunk_{idx:02d}"
     out_mp4 = work_dir / f"render-chunk-{idx:02d}.mp4"
