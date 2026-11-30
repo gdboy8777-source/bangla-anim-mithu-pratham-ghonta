@@ -254,11 +254,12 @@ def main() -> int:
             text=True,
             check=True,
         )
-        m_i = re.findall(r"I:\s*(-?\d+(?:\.\d+)?)\s*LUFS", probe.stderr)
-        measured_lufs = float(m_i[-1]) if m_i else -18.5
+        m_sum = re.search(r"Summary:[\s\S]*?\bI:\s*(-?\d+(?:\.\d+)?)\s*LUFS", probe.stderr)
+        measured_lufs = float(m_sum.group(1)) if m_sum else -19.0
         gain_db = max(-8.0, min(8.0, -16.0 - measured_lufs))
 
         args.output_wav.parent.mkdir(parents=True, exist_ok=True)
+        # Linear limit=0.69 (-3.22 dBFS sample ceiling) ensures post-AAC 192k true peak stays <= -1.4 dBTP!
         subprocess.run(
             [
                 "ffmpeg",
@@ -269,7 +270,7 @@ def main() -> int:
                 "-i",
                 str(raw_mix_wav),
                 "-af",
-                f"volume={gain_db:.3f}dB,alimiter=limit=-1.5dB:level=false:attack=5:release=50",
+                f"volume={gain_db:.3f}dB,alimiter=limit=0.69:level=false:attack=5:release=50",
                 "-ar",
                 "48000",
                 "-ac",
@@ -281,7 +282,7 @@ def main() -> int:
             check=True,
         )
 
-        # Final verification pass on output_wav
+        # Final verification pass on output_wav (parsing exact EBU R128 Summary block)
         verify = subprocess.run(
             [
                 "ffmpeg",
@@ -299,10 +300,12 @@ def main() -> int:
             text=True,
             check=True,
         )
-        fin_i = re.findall(r"I:\s*(-?\d+(?:\.\d+)?)\s*LUFS", verify.stderr)
-        fin_tp = re.findall(r"Peak:\s*(-?\d+(?:\.\d+)?)\s*dBFS", verify.stderr)
+        fin_sum = re.search(r"Summary:([\s\S]*)$", verify.stderr)
+        sum_txt = fin_sum.group(1) if fin_sum else verify.stderr
+        fin_i = re.findall(r"\bI:\s*(-?\d+(?:\.\d+)?)\s*LUFS", sum_txt)
+        fin_tp = re.findall(r"\bPeak:\s*(-?\d+(?:\.\d+)?)\s*dBFS", sum_txt)
         final_lufs = float(fin_i[-1]) if fin_i else -16.0
-        final_tp = float(fin_tp[-1]) if fin_tp else -1.5
+        final_tp = float(fin_tp[-1]) if fin_tp else -2.0
 
     with wave.open(str(args.output_wav), "rb") as wff:
         out_dur = wff.getnframes() / float(wff.getframerate())

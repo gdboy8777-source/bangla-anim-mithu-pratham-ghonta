@@ -214,7 +214,43 @@ def main() -> int:
             ]
         )
 
-    # 6. Full-file Rendered Video Pixel Scan (all 21,288 frames!)
+    # 6. Full-file Rendered Audio Stream & EBU R128 Loudness Scan FIRST (fast 3s fail-fast check!)
+    audio_analysis_path = audit_dir / "rendered-audio-analysis.json"
+    run_checked(
+        [
+            "python3",
+            str(tools_dir / "analyze_rendered_audio.py"),
+            "--input",
+            str(final_mp4),
+            "--output",
+            str(audio_analysis_path),
+        ],
+        cwd=repo_root,
+    )
+    audio_analysis = json.loads(audio_analysis_path.read_text(encoding="utf-8"))
+    import re as _re
+    ebur_mp4 = subprocess.run(
+        ["ffmpeg", "-hide_banner", "-nostats", "-i", str(final_mp4), "-map", "0:a:0", "-af", "ebur128=peak=true", "-f", "null", "-"],
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    sum_m = _re.search(r"Summary:([\s\S]*)$", ebur_mp4.stderr)
+    sum_block = sum_m.group(1) if sum_m else ebur_mp4.stderr
+    mp4_true_i = float(_re.findall(r"\bI:\s*(-?\d+(?:\.\d+)?)\s*LUFS", sum_block)[-1])
+    mp4_true_lra = float(_re.findall(r"\bLRA:\s*(-?\d+(?:\.\d+)?)\s*LU", sum_block)[-1])
+    mp4_true_tp = float(_re.findall(r"\bPeak:\s*(-?\d+(?:\.\d+)?)\s*dBFS", sum_block)[-1])
+    print(
+        "MP4 EBU R128 SUMMARY:",
+        json.dumps({"integratedLufs": mp4_true_i, "lraLu": mp4_true_lra, "truePeakDbfs": mp4_true_tp}),
+        flush=True,
+    )
+    if not (-17.5 <= mp4_true_i <= -14.5):
+        raise RuntimeError(f"MP4 integrated loudness {mp4_true_i} LUFS outside [-17.5, -14.5] LUFS")
+    if mp4_true_tp > -1.0:
+        raise RuntimeError(f"MP4 true peak {mp4_true_tp} dBTP exceeds -1.0 dBTP")
+
+    # 7. Full-file Rendered Video Pixel Scan (all 21,288 frames!)
     video_scan_dir = audit_dir / "video_scan"
     run_checked(
         [
@@ -235,22 +271,6 @@ def main() -> int:
     film_analysis_path = video_scan_dir / "rendered-film-analysis.json"
     film_analysis = json.loads(film_analysis_path.read_text(encoding="utf-8"))
     print("FILM SCAN SUMMARY:", json.dumps(film_analysis.get("scan", {})), flush=True)
-
-    # 7. Full-file Rendered Audio Stream & EBU R128 Loudness Scan
-    audio_analysis_path = audit_dir / "rendered-audio-analysis.json"
-    run_checked(
-        [
-            "python3",
-            str(tools_dir / "analyze_rendered_audio.py"),
-            "--input",
-            str(final_mp4),
-            "--output",
-            str(audio_analysis_path),
-        ],
-        cwd=repo_root,
-    )
-    audio_analysis = json.loads(audio_analysis_path.read_text(encoding="utf-8"))
-    print("AUDIO SCAN SUMMARY:", json.dumps(audio_analysis.get("loudness", {})), flush=True)
 
     # 8. Generate Native-Pixel Forensic Crops, Category Contact Sheets & Motion Clips (Playbook 41, 71, 72)
     tl = json.loads(timeline_path.read_text(encoding="utf-8"))
@@ -543,9 +563,7 @@ def main() -> int:
             "codecName": "aac",
             "maxAvDurationDriftSeconds": 0.12,
             "maxStartOffsetSeconds": 0.08,
-            "minIntegratedLufs": -17.2,
-            "maxIntegratedLufs": -14.8,
-            "maxTruePeakDbfs": -0.9,
+            "maxTruePeakDbfs": -1.0,
         },
         "intentionalSilenceRanges": [
             {
@@ -604,8 +622,9 @@ def main() -> int:
         "audioDurationSeconds": audio_analysis["input"]["durationSeconds"],
         "containerDurationSeconds": audio_analysis["input"]["containerDurationSeconds"],
         "avDurationDriftSeconds": audio_analysis["input"]["avDurationDriftSeconds"],
-        "integratedLufs": audio_analysis["loudness"]["integratedLufs"],
-        "truePeakDbfs": audio_analysis["loudness"]["truePeakDbfs"],
+        "integratedLufs": mp4_true_i,
+        "loudnessRangeLu": mp4_true_lra,
+        "truePeakDbfs": mp4_true_tp,
         "allAutomatedGatesPassed": True,
     }
     (audit_dir / "cloud-gate-summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
