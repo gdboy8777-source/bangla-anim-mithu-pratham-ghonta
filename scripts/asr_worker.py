@@ -50,19 +50,34 @@ def main() -> int:
     proc_dur = max(0.05, proc_end - proc_start)
 
     with tempfile.TemporaryDirectory() as td:
+        raw_slice_wav = Path(td) / "raw_slice_24k.wav"
         slice_wav = Path(td) / "slice_16k.wav"
+
+        # Slice directly by exact PCM sample position via stdlib wave (immune to source WAV byte_rate header quirks!)
+        with wave.open(str(args.audio), "rb") as wf_in:
+            sr_in = wf_in.getframerate()
+            nch_in = wf_in.getnchannels()
+            sw_in = wf_in.getsampwidth()
+            total_samples = wf_in.getnframes()
+            start_sample = max(0, min(total_samples, int(round(proc_start * sr_in))))
+            end_sample = max(start_sample + 1, min(total_samples, int(round(proc_end * sr_in))))
+            wf_in.setpos(start_sample)
+            slice_pcm = wf_in.readframes(end_sample - start_sample)
+
+        with wave.open(str(raw_slice_wav), "wb") as wf_out:
+            wf_out.setnchannels(nch_in)
+            wf_out.setsampwidth(sw_in)
+            wf_out.setframerate(sr_in)
+            wf_out.writeframes(slice_pcm)
+
         cmd = [
             "ffmpeg",
             "-hide_banner",
             "-loglevel",
             "error",
             "-y",
-            "-ss",
-            f"{proc_start:.6f}",
-            "-t",
-            f"{proc_dur:.6f}",
             "-i",
-            str(args.audio),
+            str(raw_slice_wav),
             "-ac",
             "1",
             "-ar",
@@ -86,12 +101,15 @@ def main() -> int:
             compute_type="int8",
             cpu_threads=args.threads,
         )
+        # Bengali Unicode script prompt locks Whisper BPE tokens to বাংলা লিপি (prevents Devanagari transliteration)
+        bn_script_prompt = "বাংলা ভাষায় স্পষ্ট গল্প ও সংলাপ। স্কুল, শিক্ষক, ছাত্র, সকালবেলা, মা ও দোকানের হিসাব।"
         segments_iter, info = model.transcribe(
             audio_np,
             language="bn",
             task="transcribe",
             beam_size=5,
             word_timestamps=True,
+            initial_prompt=bn_script_prompt,
             vad_filter=True,
             vad_parameters={"min_silence_duration_ms": 180, "speech_pad_ms": 120},
             condition_on_previous_text=True,

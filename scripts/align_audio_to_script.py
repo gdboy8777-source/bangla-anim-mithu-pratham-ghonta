@@ -552,9 +552,9 @@ def main() -> int:
         hi = max(prev_end, next_start) + 0.04
         valley_sec = find_valley_sec(rms_db, max(0.0, lo), min(duration, hi), duration)
         cf = int(round(valley_sec * fps))
-        # Ensure minimum 24 frames (1.0s) per shot and strictly monotonic cuts
-        min_allowed = cut_frames[-1] + 24
-        max_allowed = duration_frames - 24 * (len(raw_shot_spans) - 1 - k)
+        # Ensure minimum 36 frames (1.5s at 24fps) per shot for V8 shot-rhythm gate and strictly monotonic cuts
+        min_allowed = cut_frames[-1] + 36
+        max_allowed = duration_frames - 36 * (len(raw_shot_spans) - 1 - k)
         cf = max(min_allowed, min(max_allowed, cf))
         cut_frames.append(cf)
     cut_frames.append(duration_frames)
