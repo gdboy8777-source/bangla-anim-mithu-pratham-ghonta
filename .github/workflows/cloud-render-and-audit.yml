@@ -11,6 +11,11 @@ on:
         description: "Numeric ID of unpublished draft release for rendered chunks and final artifacts"
         required: true
         type: string
+      skip_render_chunks:
+        description: "Reuse already-uploaded verified 20 chunks in work_release_id"
+        required: false
+        default: "false"
+        type: string
 
 permissions:
   contents: read
@@ -57,6 +62,7 @@ jobs:
   render-chunks:
     name: Parallel Remotion 1080p24 Chunk ${{ matrix.chunk }}
     needs: static-gates
+    if: ${{ inputs.skip_render_chunks != 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 35
     permissions:
@@ -112,7 +118,8 @@ jobs:
 
   assemble-and-audit:
     name: Lossless Concat, -16 LUFS Master Mix & Two-Wave/Five-Wave Forensic Audit
-    needs: render-chunks
+    needs: [static-gates, render-chunks]
+    if: ${{ always() && needs.static-gates.result == 'success' && (needs.render-chunks.result == 'success' || needs.render-chunks.result == 'skipped') }}
     runs-on: ubuntu-latest
     timeout-minutes: 35
     permissions:

@@ -234,6 +234,7 @@ def main() -> int:
     )
     film_analysis_path = video_scan_dir / "rendered-film-analysis.json"
     film_analysis = json.loads(film_analysis_path.read_text(encoding="utf-8"))
+    print("FILM SCAN SUMMARY:", json.dumps(film_analysis.get("scan", {})), flush=True)
 
     # 7. Full-file Rendered Audio Stream & EBU R128 Loudness Scan
     audio_analysis_path = audit_dir / "rendered-audio-analysis.json"
@@ -249,6 +250,7 @@ def main() -> int:
         cwd=repo_root,
     )
     audio_analysis = json.loads(audio_analysis_path.read_text(encoding="utf-8"))
+    print("AUDIO SCAN SUMMARY:", json.dumps(audio_analysis.get("loudness", {})), flush=True)
 
     # 8. Generate Native-Pixel Forensic Crops, Category Contact Sheets & Motion Clips (Playbook 41, 71, 72)
     tl = json.loads(timeline_path.read_text(encoding="utf-8"))
@@ -323,7 +325,7 @@ def main() -> int:
                 "description": "SHOT_019 exact 3 aluminium kettles + 1 glass biscuit jar + Mithu & Rehana",
                 "startFrame": int(shots_by_id["SHOT_019"]["startFrame"]) + 8,
                 "endFrame": min(int(shots_by_id["SHOT_019"]["endFrame"]) - 4, int(shots_by_id["SHOT_019"]["startFrame"]) + 56),
-                "roi": {"coordinateSpace": "normalized", "x": 0.16, "y": 0.28, "width": 0.56, "height": 0.58},
+                "roi": {"coordinateSpace": "pixels", "x": 300, "y": 300, "width": 1080, "height": 620},
                 "motionClip": True,
             },
             {
@@ -370,7 +372,7 @@ def main() -> int:
                 "description": "Active Bengali direct-dialogue speech bubble & clipped viseme mouth for Mithu",
                 "startFrame": max(0, dlg_frame_mithu - 12),
                 "endFrame": dlg_frame_mithu + 12,
-                "roi": {"coordinateSpace": "normalized", "x": 0.12, "y": 0.22, "width": 0.52, "height": 0.65},
+                "roi": {"coordinateSpace": "pixels", "x": 220, "y": 236, "width": 1000, "height": 700},
                 "motionClip": True,
             },
             {
@@ -378,7 +380,7 @@ def main() -> int:
                 "category": "dialogue_visemes",
                 "description": "Active Bengali direct-dialogue speech bubble & clipped viseme mouth for Teacher",
                 "frames": [dlg_frame_teacher],
-                "roi": {"coordinateSpace": "normalized", "x": 0.08, "y": 0.18, "width": 0.56, "height": 0.68},
+                "roi": {"coordinateSpace": "pixels", "x": 152, "y": 196, "width": 1072, "height": 736},
             },
             {
                 "id": "ev_15_hashem_grocery_arrangement",
