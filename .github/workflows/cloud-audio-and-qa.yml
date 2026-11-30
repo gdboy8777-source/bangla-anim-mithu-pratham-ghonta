@@ -112,9 +112,9 @@ jobs:
           path: |
             ~/.cache/pip
             ~/.cache/huggingface
-          key: faster-whisper-medium-v1-${{ runner.os }}
+          key: faster-whisper-medium-v2-${{ runner.os }}
           restore-keys: |
-            faster-whisper-medium-v1-
+            faster-whisper-medium-v2-
 
       - name: Install FFmpeg & faster-whisper
         run: |
@@ -122,7 +122,8 @@ jobs:
             sudo apt-get update -qq
             sudo apt-get install -y -qq --no-install-recommends ffmpeg
           fi
-          pip install --quiet faster-whisper==1.1.1
+          pip install --quiet faster-whisper==1.1.1 requests
+          python3 -c "from faster_whisper import WhisperModel; print('faster_whisper import OK')"
 
       - name: Run Bengali Word-Timestamp Extraction for Chunk ${{ matrix.chunk }}
         env:

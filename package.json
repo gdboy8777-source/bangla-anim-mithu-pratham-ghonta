@@ -1,0 +1,24 @@
+{
+  "name": "bangla-anim-mithu-pratham-ghonta",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pure-2D deterministic Remotion animation engine with Bengali phonological visemes and V8 forensic gates",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts MainFilm out/film.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.286",
+    "@remotion/renderer": "4.0.286",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.286"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.5",
+    "@types/react": "18.3.18",
+    "@types/react-dom": "18.3.5",
+    "typescript": "5.7.3"
+  }
+}
