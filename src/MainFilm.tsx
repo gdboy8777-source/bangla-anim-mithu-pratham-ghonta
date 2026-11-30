@@ -390,6 +390,12 @@ export const MainFilm: React.FC<MainFilmProps> = ({
             anchorX={bubbleAnchorX}
             anchorY={bubbleAnchorY}
             opacity={dialogueFade}
+            progress={
+              activeDialogue
+                ? (frame - activeDialogue.startFrame) /
+                  Math.max(1, activeDialogue.endFrame - activeDialogue.startFrame)
+                : 0
+            }
           />
         )}
 

@@ -1,5 +1,6 @@
 import React from 'react';
 import {clamp} from '../config/constants';
+import {estimateTextWidth, wrapToWidth} from './textFit';
 
 export interface DialogueBubbleProps {
   speakerId: string;
@@ -8,6 +9,8 @@ export interface DialogueBubbleProps {
   anchorX: number;
   anchorY: number;
   opacity: number;
+  /** 0..1 progress through the active dialogue span (drives page turns for long lines) */
+  progress?: number;
 }
 
 const SPEAKER_BADGE_BN: Record<string, string> = {
@@ -21,22 +24,22 @@ const SPEAKER_BADGE_BN: Record<string, string> = {
   narrator_mother: 'আম্মা',
 };
 
-function wrapBengaliLines(text: string, maxCharsPerLine = 34): string[] {
-  const words = text.trim().split(/\s+/).filter(Boolean);
-  if (words.length === 0) return [];
-  const lines: string[] = [];
-  let cur = '';
-  for (const w of words) {
-    const candidate = cur ? `${cur} ${w}` : w;
-    if (candidate.length > maxCharsPerLine && cur.length > 0) {
-      lines.push(cur);
-      cur = w;
-    } else {
-      cur = candidate;
-    }
+const MAX_LINES_PER_PAGE = 3;
+const BUBBLE_FONT_PX = 29;
+const BUBBLE_TEXT_MAX_W = 640;
+
+/**
+ * Split dialogue into pages of <= 3 wrapped lines (never truncates). Each page is shown for a
+ * share of the spoken span proportional to its character count, so captions track the voice.
+ */
+function paginateDialogue(text: string): {lines: string[]; weight: number}[] {
+  const all = wrapToWidth(text, BUBBLE_TEXT_MAX_W, BUBBLE_FONT_PX);
+  const pages: {lines: string[]; weight: number}[] = [];
+  for (let i = 0; i < all.length; i += MAX_LINES_PER_PAGE) {
+    const lines = all.slice(i, i + MAX_LINES_PER_PAGE);
+    pages.push({lines, weight: lines.join(' ').length});
   }
-  if (cur) lines.push(cur);
-  return lines.slice(0, 3);
+  return pages;
 }
 
 export const DialogueBubbleOverlay: React.FC<DialogueBubbleProps> = ({
@@ -46,15 +49,31 @@ export const DialogueBubbleOverlay: React.FC<DialogueBubbleProps> = ({
   anchorX,
   anchorY,
   opacity,
+  progress = 0,
 }) => {
   const trimmed = text.trim();
   if (!trimmed || opacity <= 0.01) return null;
 
-  const lines = wrapBengaliLines(trimmed, 34);
-  const maxLen = Math.max(...lines.map((l) => l.length), 10);
-  const boxW = clamp(maxLen * 19.5 + 84, 320, 780);
+  const pages = paginateDialogue(trimmed);
+  if (pages.length === 0) return null;
+  const totalWeight = pages.reduce((a, pg) => a + pg.weight, 0) || 1;
+  let pageIdx = 0;
+  let acc = 0;
+  for (let i = 0; i < pages.length; i++) {
+    acc += pages[i].weight / totalWeight;
+    pageIdx = i;
+    if (clamp(progress, 0, 0.9999) < acc) break;
+  }
+  const lines = pages[pageIdx].lines;
+  // Stable bubble size across all pages of one utterance (no jitter on page turn)
+  const maxLineW = Math.max(
+    ...pages.flatMap((pg) => pg.lines.map((l) => estimateTextWidth(l, BUBBLE_FONT_PX))),
+    160
+  );
+  const maxPageLines = Math.max(...pages.map((pg) => pg.lines.length));
+  const boxW = clamp(maxLineW + 76, 320, 780);
   const lineHeightPx = 44;
-  const boxH = 52 + lines.length * lineHeightPx;
+  const boxH = 52 + maxPageLines * lineHeightPx;
 
   // Safe-area clamping inside 1920x1080 [108..1812] x [68..960] (Playbook 67 & 78)
   const boxX = clamp(anchorX - boxW * 0.5, 108, 1812 - boxW);
@@ -132,6 +151,21 @@ export const DialogueBubbleOverlay: React.FC<DialogueBubbleProps> = ({
         </g>
       )}
 
+      {/* Page-turn dots for multi-page utterances */}
+      {pages.length > 1 && (
+        <g>
+          {pages.map((_, i) => (
+            <circle
+              key={i}
+              cx={boxX + boxW - 30 - (pages.length - 1 - i) * 16}
+              cy={boxY + boxH - 16}
+              r={4.5}
+              fill={i === pageIdx ? '#2A4D3E' : '#CFC6B4'}
+            />
+          ))}
+        </g>
+      )}
+
       {/* Bengali dialogue lines with generous matra/ascender/descender clearance */}
       {lines.map((ln, idx) => (
         <text
@@ -139,7 +173,7 @@ export const DialogueBubbleOverlay: React.FC<DialogueBubbleProps> = ({
           x={boxX + 34}
           y={boxY + 50 + idx * lineHeightPx}
           fill="#1B1F23"
-          fontSize={29}
+          fontSize={BUBBLE_FONT_PX}
           fontWeight={600}
           fontFamily={fontStack}
         >

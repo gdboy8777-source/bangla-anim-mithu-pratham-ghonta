@@ -235,17 +235,20 @@ export const LocationStage: React.FC<LocationStageProps> = ({
                 <text x={735} y={292} fontSize={31}>
                   অনুশীলনী ৩.২ — ঐকিক নিয়ম ও শতকরা হিসাব
                 </text>
-                <text x={735} y={356} fontSize={28} opacity={0.82}>
+                <text x={690} y={356} fontSize={28} opacity={0.82}>
                   প্রথম ঘণ্টা: সকাল ৯:০০ ঘটিকা
                 </text>
               </g>
             )}
             {blackboardMode === 'ALGEBRA_CLASS7' && (
               <g>
-                <text x={735} y={295} fontSize={32} fontWeight={600}>
-                  বীজগণিতীয় সূত্রাবলি: (ক + খ)² = ক² + ২কখ + খ²
+                <text x={690} y={272} fontSize={28} fontWeight={600}>
+                  বীজগণিতীয় সূত্র:
                 </text>
-                <text x={735} y={358} fontSize={27} opacity={0.85}>
+                <text x={720} y={332} fontSize={36} fontWeight={700} fill="#FFE9A6">
+                  (ক + খ)² = ক² + ২কখ + খ²
+                </text>
+                <text x={690} y={398} fontSize={27} opacity={0.85}>
                   উপস্থিতি ও বাড়ির কাজ যাচাই
                 </text>
               </g>

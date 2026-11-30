@@ -1,5 +1,6 @@
 import React from 'react';
 import {InsertCardType} from '../types/schema';
+import {fitFontSize, wrapToWidth} from '../components/textFit';
 
 export interface InsertOverlayProps {
   insertType: InsertCardType;
@@ -10,9 +11,10 @@ export interface InsertOverlayProps {
 }
 
 const DEFAULT_LABELS: Record<string, string[]> = {
-  ESSAY_DREAM: ['[রচনার খাতা]', '—'],
-  LEDGER_4ROWS: ['— ৬,৫০০/-', '— ১,৮০০/-', '— ২২০/-', '— ১৫০/-'],
-  LEDGER_CLASS7: ['দোকানের হিসাব', 'মজুরি', 'দুধ ও পাতা', 'বিস্কুট', 'স্যান্ডেল'],
+  ESSAY_DREAM: ['[রচনার খাতা]'],
+  // Row format: "<label>\t<amount in Bengali digits>" (amount optional)
+  LEDGER_4ROWS: ['—\t৬,৫০০', '—\t১,৮০০', '—\t২২০', '—\t১৫০'],
+  LEDGER_CLASS7: ['—', '—', '—', '—', '—'],
   FIRST_PAGE_PROMISE: ['[প্রথম পাতার লেখা]'],
 };
 
@@ -39,6 +41,9 @@ export const StoryInsertOverlay: React.FC<InsertOverlayProps> = ({
   const subtleFloat = Math.sin(frame * 0.08) * 1.5;
 
   const linesFor = (key: string): string[] => protectedLines[key] || DEFAULT_LABELS[key] || [];
+  /** Single-line text auto-shrunk so it never crosses the card edge */
+  const fit = (text: string, availW: number, preferred: number) => fitFontSize(text, availW, preferred, 15);
+  const pageW = boxW - 56;
 
   return (
     <g transform={`translate(${boxX}, ${boxY + subtleFloat}) scale(${pipScale})`}>
@@ -89,12 +94,12 @@ export const StoryInsertOverlay: React.FC<InsertOverlayProps> = ({
             </text>
           )}
           {insertType === 'ATTENDANCE_ABSENT_STREAK' && (
-            <text x={175} y={233} fill="#B82828" fontSize={27} fontWeight={700} fontFamily={fontStack}>
+            <text x={175} y={233} fill="#B82828" fontSize={fit('অনুপস্থিত — অনুপস্থিত — অনুপস্থিত', boxW - 56 - 175 - 30, 27)} fontWeight={700} fontFamily={fontStack}>
               অনুপস্থিত — অনুপস্থিত — অনুপস্থিত
             </text>
           )}
           {insertType === 'ATTENDANCE_BLACK_PRESENT' && (
-            <text x={175} y={233} fill="#182026" fontSize={30} fontWeight={800} fontFamily={fontStack}>
+            <text x={175} y={233} fill="#182026" fontSize={fit('উপস্থিত ✓ (কালো কালি)', boxW - 56 - 175 - 30, 30)} fontWeight={800} fontFamily={fontStack}>
               উপস্থিত ✓ (কালো কালি)
             </text>
           )}
@@ -185,7 +190,7 @@ export const StoryInsertOverlay: React.FC<InsertOverlayProps> = ({
           {['লাল চা (চিনি ছাড়া) — ১ কাপ', 'দুধ চা ও বিস্কুট — ২ কাপ', 'সকালের বাস স্টাফ — ৪ কাপ'].map((row, idx) => (
             <g key={idx}>
               <line x1={28} y1={125 + idx * 78} x2={boxW - 92} y2={125 + idx * 78} stroke="#B8A688" strokeWidth={1.6} />
-              <text x={36} y={114 + idx * 78} fill="#2F2419" fontSize={25} fontFamily={fontStack}>
+              <text x={36} y={114 + idx * 78} fill="#2F2419" fontSize={fit(row, boxW - 64 - 72, 25)} fontFamily={fontStack}>
                 {row}
               </text>
             </g>
@@ -207,36 +212,36 @@ export const StoryInsertOverlay: React.FC<InsertOverlayProps> = ({
           ))}
           <line x1={68} y1={16} x2={68} y2={boxH - 68} stroke="#DF8B8B" strokeWidth={1.8} />
 
-          {insertType === 'ESSAY_NOTEBOOK_DREAM' && (
-            <g>
-              {linesFor('ESSAY_DREAM').map((ln, idx) => (
-                <text
-                  key={idx}
-                  x={84}
-                  y={84 + idx * 60}
-                  fill={idx === 0 ? '#1E3F5A' : '#22282E'}
-                  fontSize={idx === 0 ? 27 : 25}
-                  fontWeight={idx === 0 ? 700 : 600}
-                  fontFamily={fontStack}
-                >
-                  {ln}
+          {insertType === 'ESSAY_NOTEBOOK_DREAM' && (() => {
+            const header = 'রচনা: বড় হয়ে আমি কী হতে চাই';
+            const bodyFont = placement === 'FULL_INSERT' ? 30 : 25;
+            const bodyLines = linesFor('ESSAY_DREAM').flatMap((ln) => wrapToWidth(ln, pageW - 84 - 48, bodyFont));
+            return (
+              <g fontFamily={fontStack}>
+                <text x={84} y={70} fill="#1E3F5A" fontSize={fit(header, pageW - 84 - 48, 28)} fontWeight={800}>
+                  {header}
                 </text>
-              ))}
-            </g>
-          )}
+                {bodyLines.map((ln, idx) => (
+                  <text key={idx} x={84} y={145 + idx * 60} fill="#22282E" fontSize={bodyFont} fontWeight={600}>
+                    {ln}
+                  </text>
+                ))}
+              </g>
+            );
+          })()}
 
           {insertType === 'SOLVED_HOMEWORK_PAGES' && (
             <g fill="#1F3452" fontFamily={fontStack}>
-              <text x={86} y={84} fontSize={27} fontWeight={700}>
+              <text x={86} y={84} fontSize={fit('বাড়ির কাজ — অনুশীলনী সম্পূর্ণ সমাধান ✓', pageW - 84 - 36, 27)} fontWeight={700}>
                 বাড়ির কাজ — অনুশীলনী সম্পূর্ণ সমাধান ✓
               </text>
-              <text x={86} y={146} fontSize={25}>
+              <text x={86} y={146} fontSize={fit('১) ঐকিক নিয়মে ক্রয়মূল্য = ১,২৫০ টাকা (সমাধানকৃত)', pageW - 84 - 36, 25)}>
                 ১) ঐকিক নিয়মে ক্রয়মূল্য = ১,২৫০ টাকা (সমাধানকৃত)
               </text>
-              <text x={86} y={206} fontSize={25}>
+              <text x={86} y={206} fontSize={fit('২) অবশিষ্ট ফেরত = ২,০০০ − ১,২৫০ = ৭৫০ টাকা ✓', pageW - 84 - 36, 25)}>
                 ২) অবশিষ্ট ফেরত = ২,০০০ − ১,২৫০ = ৭৫০ টাকা ✓
               </text>
-              <text x={86} y={266} fontSize={25}>
+              <text x={86} y={266} fontSize={fit('৩) শতকরা লাভ ও সুদের অংক — সকল ধাপ সঠিক ✓', pageW - 84 - 36, 25)}>
                 ৩) শতকরা লাভ ও সুদের অংক — সকল ধাপ সঠিক ✓
               </text>
             </g>
@@ -244,16 +249,16 @@ export const StoryInsertOverlay: React.FC<InsertOverlayProps> = ({
 
           {insertType === 'HALF_YEARLY_REPORT_92' && (
             <g fontFamily={fontStack}>
-              <text x={84} y={82} fill="#1E2B38" fontSize={27} fontWeight={700}>
+              <text x={84} y={82} fill="#1E2B38" fontSize={fit('অর্ধবার্ষিক পরীক্ষার ফলাফল (ষষ্ঠ শ্রেণি)', pageW - 84 - 36, 27)} fontWeight={700}>
                 অর্ধবার্ষিক পরীক্ষার ফলাফল (ষষ্ঠ শ্রেণি)
               </text>
-              <text x={84} y={146} fill="#1B5E3A" fontSize={30} fontWeight={800}>
+              <text x={84} y={146} fill="#1B5E3A" fontSize={fit('গণিত: ৯২ (দ্বিতীয় সর্বোচ্চ নম্বর)', pageW - 84 - 36, 30)} fontWeight={800}>
                 গণিত: ৯২ (দ্বিতীয় সর্বোচ্চ নম্বর)
               </text>
-              <text x={84} y={206} fill="#B82929" fontSize={25} fontWeight={700}>
+              <text x={84} y={206} fill="#B82929" fontSize={fit('বাংলা: ২টি পরীক্ষা অনুপস্থিত', pageW - 84 - 36, 25)} fontWeight={700}>
                 বাংলা: ২টি পরীক্ষা অনুপস্থিত
               </text>
-              <text x={84} y={266} fill="#B82929" fontSize={25} fontWeight={700}>
+              <text x={84} y={266} fill="#B82929" fontSize={fit('বিজ্ঞান: ১টি পরীক্ষা অনুপস্থিত', pageW - 84 - 36, 25)} fontWeight={700}>
                 বিজ্ঞান: ১টি পরীক্ষা অনুপস্থিত
               </text>
             </g>
@@ -261,16 +266,16 @@ export const StoryInsertOverlay: React.FC<InsertOverlayProps> = ({
 
           {insertType === 'FINAL_RESULT_96_THIRD' && (
             <g fontFamily={fontStack}>
-              <text x={84} y={82} fill="#1E2B38" fontSize={27} fontWeight={700}>
+              <text x={84} y={82} fill="#1E2B38" fontSize={fit('বার্ষিক পরীক্ষার চূড়ান্ত ফলাফল', pageW - 84 - 36, 27)} fontWeight={700}>
                 বার্ষিক পরীক্ষার চূড়ান্ত ফলাফল
               </text>
-              <text x={84} y={146} fill="#18633B" fontSize={32} fontWeight={800}>
+              <text x={84} y={146} fill="#18633B" fontSize={fit('গণিত: ৯৬', pageW - 84 - 36, 32)} fontWeight={800}>
                 গণিত: ৯৬
               </text>
-              <text x={84} y={206} fill="#1E4D7B" fontSize={29} fontWeight={800}>
+              <text x={84} y={206} fill="#1E4D7B" fontSize={fit('সম্মিলিত মেধাস্থান: তৃতীয় (৩য়)', pageW - 84 - 36, 29)} fontWeight={800}>
                 সম্মিলিত মেধাস্থান: তৃতীয় (৩য়)
               </text>
-              <text x={84} y={266} fill="#253038" fontSize={25} fontWeight={600}>
+              <text x={84} y={266} fill="#253038" fontSize={fit('উপস্থিতি: সকল পরীক্ষায় অংশগ্রহণ ✓', pageW - 84 - 36, 25)} fontWeight={600}>
                 উপস্থিতি: সকল পরীক্ষায় অংশগ্রহণ ✓
               </text>
             </g>
@@ -288,42 +293,87 @@ export const StoryInsertOverlay: React.FC<InsertOverlayProps> = ({
           <rect x={0} y={0} width={boxW - 68} height={boxH - 52} rx={8} fill="#EFE4CC" stroke="#6B4428" strokeWidth={5} />
           <rect x={0} y={0} width={22} height={boxH - 52} fill="#6B4428" />
 
-          {insertType === 'PERSONAL_EXPENSE_LEDGER_4ROWS' && (
-            <g fontFamily={fontStack}>
-              {linesFor('LEDGER_4ROWS').map((row, idx) => (
-                <g key={idx}>
-                  <line x1={40} y1={96 + idx * 74} x2={boxW - 96} y2={96 + idx * 74} stroke="#C2B193" strokeWidth={1.6} />
-                  <text x={48} y={84 + idx * 74} fill="#2C2117" fontSize={26} fontWeight={700}>
-                    {row}
-                  </text>
-                </g>
-              ))}
-            </g>
-          )}
+          {insertType === 'PERSONAL_EXPENSE_LEDGER_4ROWS' && (() => {
+            const ledW = boxW - 68;
+            const amountRightX = ledW - 70;
+            const labelMaxW = amountRightX - 48 - 190;
+            const rows = linesFor('LEDGER_4ROWS').map((r) => {
+              const [label, amount] = r.split('\t');
+              return {label: (label || '').trim(), amount: (amount || '').trim()};
+            });
+            const allFour = rows.length >= 4;
+            return (
+              <g fontFamily={fontStack}>
+                <text x={52} y={66} fill="#5A3A22" fontSize={28} fontWeight={800}>
+                  হিসাব
+                </text>
+                <line x1={40} y1={84} x2={ledW - 40} y2={84} stroke="#8E6B4A" strokeWidth={2.4} />
+                <line x1={amountRightX - 175} y1={92} x2={amountRightX - 175} y2={boxH - 80} stroke="#C99B8E" strokeWidth={1.6} />
+                {rows.map((row, idx) => {
+                  const baseY = 150 + idx * 82;
+                  return (
+                    <g key={idx}>
+                      <line x1={40} y1={baseY + 20} x2={ledW - 40} y2={baseY + 20} stroke="#C2B193" strokeWidth={1.6} />
+                      <text x={52} y={baseY} fill="#2C2117" fontSize={fit(row.label, labelMaxW, 32)} fontWeight={700}>
+                        {row.label}
+                      </text>
+                      {row.amount && (
+                        <text x={amountRightX} y={baseY} textAnchor="end" fill="#2C2117" fontSize={34} fontWeight={800}>
+                          ৳ {row.amount}
+                        </text>
+                      )}
+                    </g>
+                  );
+                })}
+                {allFour && (
+                  /* the small pencil mark beside the last line: wanting to save, not yet able */
+                  <path
+                    d={`M ${amountRightX + 18} ${150 + 3 * 82 - 18} l 14 10 l -6 4`}
+                    stroke="#6F5A49"
+                    strokeWidth={3}
+                    fill="none"
+                    strokeLinecap="round"
+                  />
+                )}
+              </g>
+            );
+          })()}
 
-          {insertType === 'CLASS7_UPDATED_LEDGER_HEADINGS' && (
-            <g fontFamily={fontStack}>
-              {linesFor('LEDGER_CLASS7').map((hd, idx) => (
-                <g key={idx}>
-                  <line x1={40} y1={82 + idx * 62} x2={boxW - 96} y2={82 + idx * 62} stroke="#C2B193" strokeWidth={1.5} />
-                  <text x={48} y={72 + idx * 62} fill="#2C2117" fontSize={25} fontWeight={700}>
-                    • {hd}
-                  </text>
-                </g>
-              ))}
-            </g>
-          )}
+          {insertType === 'CLASS7_UPDATED_LEDGER_HEADINGS' && (() => {
+            const ledW = boxW - 68;
+            const headings = linesFor('LEDGER_CLASS7');
+            return (
+              <g fontFamily={fontStack}>
+                <text x={52} y={66} fill="#5A3A22" fontSize={28} fontWeight={800}>
+                  হিসাব
+                </text>
+                <line x1={40} y1={84} x2={ledW - 40} y2={84} stroke="#8E6B4A" strokeWidth={2.4} />
+                <line x1={ledW - 245} y1={92} x2={ledW - 245} y2={boxH - 80} stroke="#C99B8E" strokeWidth={1.6} />
+                {headings.map((hd, idx) => {
+                  const baseY = 145 + idx * 74;
+                  return (
+                    <g key={idx}>
+                      <line x1={40} y1={baseY + 18} x2={ledW - 40} y2={baseY + 18} stroke="#C2B193" strokeWidth={1.5} />
+                      <text x={52} y={baseY} fill="#2C2117" fontSize={fit(`${idx + 1}. ${hd}`, ledW - 245 - 70, 31)} fontWeight={700}>
+                        {`${idx + 1}. ${hd}`}
+                      </text>
+                    </g>
+                  );
+                })}
+              </g>
+            );
+          })()}
 
           {insertType === 'LEDGER_FIRST_PAGE_PROMISE' && (
             <g fontFamily={fontStack}>
-              {linesFor('FIRST_PAGE_PROMISE').map((ln, idx) => (
+              {linesFor('FIRST_PAGE_PROMISE').flatMap((ln) => wrapToWidth(ln, boxW - 68 - 120, 40)).map((ln, idx) => (
                 <text
                   key={idx}
                   x={(boxW - 68) / 2 + 8}
-                  y={175 + idx * 58}
+                  y={(boxH - 52) / 2 - 10 + idx * 62}
                   textAnchor="middle"
                   fill="#4A2C18"
-                  fontSize={31}
+                  fontSize={40}
                   fontWeight={800}
                 >
                   {ln}
@@ -351,7 +401,7 @@ export const StoryInsertOverlay: React.FC<InsertOverlayProps> = ({
       )}
 
       {(insertType === 'BLISTER_FRESH_CLOSEUP' || insertType === 'BLISTER_SCAR_CLOSEUP') && (
-        <g transform={`translate(${boxW / 2}, ${boxH / 2 + 20})`}>
+        <g transform={`translate(${boxW / 2}, ${boxH / 2 + 10}) scale(1.75)`}>
           {/* Anatomical close-up of Mithu's right palm & index/middle fingers */}
           <path
             d="M -75 120 L -65 10 Q -62 -85 -38 -85 Q -18 -85 -18 -10 L -15 -98 Q 6 -102 10 -10 L 14 -82 Q 34 -82 34 -4 L 38 -58 Q 56 -55 54 15 L 48 120 Z"
@@ -361,13 +411,18 @@ export const StoryInsertOverlay: React.FC<InsertOverlayProps> = ({
           />
           {insertType === 'BLISTER_FRESH_CLOSEUP' ? (
             <g>
-              <ellipse cx={-28} cy={-48} rx={9} ry={13} fill="#DF6B53" stroke="#A83E2B" strokeWidth={2} />
-              <ellipse cx={-3} cy={-54} rx={8} ry={11} fill="#E68870" stroke="#A83E2B" strokeWidth={1.8} />
+              <ellipse cx={-28} cy={-48} rx={10} ry={13} fill="#DF6B53" stroke="#A83E2B" strokeWidth={2} />
+              <ellipse cx={-3} cy={-54} rx={9} ry={11} fill="#E68870" stroke="#A83E2B" strokeWidth={1.8} />
+              <ellipse cx={-31} cy={-53} rx={3} ry={4} fill="#FBE3D8" opacity={0.85} />
+              <ellipse cx={-6} cy={-58} rx={2.6} ry={3.4} fill="#FBE3D8" opacity={0.85} />
             </g>
           ) : (
             <g>
-              <path d="M -33 -48 Q -27 -53 -22 -47" stroke="#8C5B40" strokeWidth={2.4} fill="none" strokeLinecap="round" />
-              <path d="M -8 -54 Q -2 -58 3 -53" stroke="#8C5B40" strokeWidth={2.2} fill="none" strokeLinecap="round" />
+              {/* Healed burn: pale, glossy scar tissue patches with darker rims (no open wound) */}
+              <ellipse cx={-28} cy={-48} rx={10} ry={13} fill="#E2B595" stroke="#7E4F33" strokeWidth={1.8} />
+              <ellipse cx={-3} cy={-54} rx={9} ry={11} fill="#E6BD9F" stroke="#7E4F33" strokeWidth={1.6} />
+              <path d="M -33 -50 Q -28 -54 -23 -49" stroke="#F4D8C2" strokeWidth={2} fill="none" strokeLinecap="round" />
+              <path d="M -7 -56 Q -3 -59 1 -55" stroke="#F4D8C2" strokeWidth={1.8} fill="none" strokeLinecap="round" />
             </g>
           )}
         </g>

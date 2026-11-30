@@ -1078,8 +1078,12 @@ export const NarratorPovHands: React.FC<{
         </g>
       )}
       {gesture === 'WALK_BESIDE' && (
-        <g transform={`translate(${240 + Math.sin(frame * 0.24) * 14}, 995)`}>
-          <path d="M -90 110 Q -40 20 15 35 L 35 110 Z" fill="#E4EAEF" stroke="#B7C4CE" strokeWidth={2} />
+        <g transform={`translate(${200 + Math.sin(frame * 0.24) * 10}, ${1080 + Math.cos(frame * 0.24) * 6})`}>
+          {/* Narrator's forearm entering from lower-left: shirt sleeve, cuff, hand — reads clearly as POV */}
+          <path d="M -150 20 L -40 -150 L 25 -118 L -60 20 Z" fill="#DCE4EA" stroke="#9FB0BD" strokeWidth={2.5} strokeLinejoin="round" />
+          <path d="M -46 -142 L 22 -108 L 30 -124 L -36 -158 Z" fill="#C9D4DC" stroke="#9FB0BD" strokeWidth={2} />
+          <path d="M -34 -160 Q -20 -196 8 -200 Q 30 -198 36 -176 Q 38 -150 26 -128 Z" fill="#C48C63" stroke="#9B6743" strokeWidth={2.2} />
+          <path d="M 30 -170 Q 46 -176 44 -160 Q 40 -150 30 -148" fill="#C48C63" stroke="#9B6743" strokeWidth={2} />
         </g>
       )}
     </g>

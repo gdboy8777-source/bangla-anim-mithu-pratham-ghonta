@@ -186,6 +186,75 @@ def find_valley_sec(rms_db: np.ndarray, t_lo: float, t_hi: float, duration: floa
     return max(0.0, min(duration, min_idx / 100.0))
 
 
+
+# ---------------------------------------------------------------------------
+# Ledger inscription derivation: turn narrated amounts into notebook rows
+# ("<label>\t<Bengali-digit amount>") without inventing any number not spoken.
+# ---------------------------------------------------------------------------
+_BN_UNITS = {
+    "এক": 1, "দুই": 2, "তিন": 3, "চার": 4, "পাঁচ": 5, "ছয়": 6, "ছয়": 6, "সাত": 7, "আট": 8,
+    "নয়": 9, "নয়": 9, "দশ": 10, "বিশ": 20, "ত্রিশ": 30, "চল্লিশ": 40, "পঞ্চাশ": 50,
+    "ষাট": 60, "সত্তর": 70, "আশি": 80, "নব্বই": 90,
+}
+_BN_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+
+
+def _nfc(t: str) -> str:
+    import unicodedata
+    return unicodedata.normalize("NFC", t)
+
+
+def _parse_bn_number_words(tokens):
+    """Parse e.g. ['ছয়','হাজার','পাঁচশ'] -> 6500. Returns (value, consumed) or (None, 0)."""
+    units = {_nfc(k): v for k, v in _BN_UNITS.items()}
+    total, cur, used = 0, 0, 0
+    for tok in tokens:
+        tok = _nfc(tok)
+        if tok == _nfc("হাজার"):
+            total += (cur or 1) * 1000
+            cur = 0
+        elif tok.endswith("শ") and tok[:-1] in units:
+            cur += units[tok[:-1]] * 100
+        elif tok in units:
+            cur += units[tok]
+        else:
+            break
+        used += 1
+    if used == 0:
+        return None, 0
+    return total + cur, used
+
+
+def _format_bn_amount(v: int) -> str:
+    s = f"{v:,}"
+    return s.translate(_BN_DIGITS)
+
+
+def ledger_rows_from_sentences(sentences):
+    """'হাসপাতালের বাকি ছয় হাজার পাঁচশ টাকা' -> 'হাসপাতালের বাকি\t৬,৫০০'."""
+    rows = []
+    for sent in sentences:
+        toks = _nfc(sent).replace("।", " ").split()
+        if _nfc("টাকা") not in toks:
+            continue
+        taka_idx = toks.index(_nfc("টাকা"))
+        for start in range(taka_idx):
+            val, used = _parse_bn_number_words(toks[start:taka_idx])
+            if val is not None and start + used == taka_idx:
+                label = " ".join(toks[:start])
+                label = label.replace(_nfc("আম্মার জন্য "), _nfc("আম্মার "))
+                rows.append(f"{label}\t{_format_bn_amount(val)}")
+                break
+    return rows
+
+
+def ledger_headings_from_lines(heading_line: str, closing_line: str):
+    heads = [h.strip() for h in _nfc(heading_line).split("।") if h.strip()]
+    tail = _nfc(closing_line).rstrip("।").split(",")[-1].strip()
+    if tail:
+        heads.append(tail)
+    return heads
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--audio", required=True, type=Path)
@@ -656,17 +725,15 @@ def main() -> int:
             "ESSAY_DREAM": [
                 clause_text_by_id.get("L037_C2", ""),
             ],
-            "LEDGER_4ROWS": [
-                line_text_by_id.get("L069", ""),
-                line_text_by_id.get("L070", ""),
-                line_text_by_id.get("L071", ""),
-                line_text_by_id.get("L072", ""),
-            ],
-            "LEDGER_CLASS7": [
-                line_text_by_id.get("L136", ""),
-            ],
+            "LEDGER_4ROWS": ledger_rows_from_sentences(
+                line_text_by_id.get("L069", "").split("।") + [line_text_by_id.get("L071", "")]
+            ),
+            "LEDGER_CLASS7": ledger_headings_from_lines(
+                line_text_by_id.get("L136", ""), line_text_by_id.get("L137", "")
+            ),
+            # The inscription itself (L141), not the narration that introduces it (L140)
             "FIRST_PAGE_PROMISE": [
-                line_text_by_id.get("L140", ""),
+                line_text_by_id.get("L141", ""),
             ],
         },
     }
